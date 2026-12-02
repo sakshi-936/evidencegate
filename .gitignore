@@ -1,0 +1,23 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Data and models (never committed)
+data/
+models/
+*.faiss
+*.safetensors
+*.bin
+*.pt
+*.onnx
+
+# Secrets / local settings
+.env
+.streamlit/secrets.toml
+.claude/settings.local.json
+
+# NOTE: results/ is tracked on purpose: reported numbers live there.
