@@ -1,0 +1,27 @@
+experiment_name: week1_squad2_setup
+seed: 42
+
+data:
+  name: squad2_dev
+  url: https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json
+  raw_path: data/raw/squad2/dev-v2.0.json
+  processed_dir: data/processed/squad2
+  split:                     # used from Week 2
+    by: title                # split by article to avoid leakage
+    train: 0.6
+    val: 0.2
+    test: 0.2
+
+retrieval:                   # placeholders, used from Week 2
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2   # ~80 MB, fast on CPU
+  top_k: 5
+
+generation:                  # placeholders
+  ollama_model: llama3.2:3b
+  temperature: 0.0           # deterministic answers
+
+gate:                        # placeholders
+  nli_model: cross-encoder/nli-deberta-v3-xsmall            # small NLI model, CPU-friendly
+
+output:
+  results_dir: results

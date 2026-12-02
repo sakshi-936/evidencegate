@@ -1,0 +1,18 @@
+# Install CPU-only torch FIRST (saves ~2 GB of unused GPU libraries):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Then: pip install -r requirements.txt && pip install -e .
+# Exact installed versions are recorded in requirements-lock.txt (pip freeze).
+
+sentence-transformers>=3.0   # dense embeddings + NLI cross-encoder
+transformers>=4.40           # Hugging Face models underneath sentence-transformers
+faiss-cpu>=1.8               # fast vector nearest-neighbour search (CPU)
+rank-bm25>=0.2.2             # keyword (BM25) retrieval baseline
+ollama>=0.3                  # client for the local llama3.2:3b server
+numpy>=1.26                  # arrays
+pandas>=2.2                  # result tables / CSVs
+scikit-learn>=1.5            # logistic-regression gate, splits, metric helpers
+matplotlib>=3.8              # plots
+pyyaml>=6.0                  # experiment configs
+tqdm>=4.66                   # progress bars
+streamlit>=1.35              # demo app
+pytest>=8.0                  # tests
