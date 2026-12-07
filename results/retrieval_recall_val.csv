@@ -1,0 +1,2 @@
+experiment,split,n_questions,n_chunks,model,chunk_words,chunk_overlap,recall@1,recall@3,recall@5
+week2_retrieval_minilm,val,1087,1369,sentence-transformers/all-MiniLM-L6-v2,180,40,0.6541,0.8344,0.8841
