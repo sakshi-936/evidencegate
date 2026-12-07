@@ -158,3 +158,73 @@ a metric without re-running hours of AI answers.
 
 
 
+
+
+
+
+
+
+
+
+
+
+\## Week 2: M0 baseline result (no guard)
+
+
+
+I asked the local AI model (llama3.2:3b) 400 validation questions, half
+
+answerable and half trick questions. Each question came with the top 5
+
+paragraphs found by my retriever. The prompt told it to answer only from
+
+those paragraphs, or say "I don't know".
+
+
+
+\*\*When the answer WAS in the paragraphs (174 questions):\*\*
+
+\- It answered correctly 64% of the time (exact match), F1 = 0.74.
+
+\- It wrongly said "I don't know" only 5% of the time.
+
+
+
+\*\*When the answer was NOT in the paragraphs (226 questions):\*\*
+
+\- It still gave an answer 59% of the time. This is the hallucination rate.
+
+\- On trick questions (200): it made something up 62% of the time.
+
+\- When retrieval brought the wrong paragraphs (26): 38% of the time.
+
+
+
+\*\*What this means:\*\* The model is overconfident. Even when told to say
+
+"I don't know", it usually guesses when the evidence is missing.
+
+Trick questions fool it most, because they are written to look answerable,
+
+often with a tempting wrong answer in the paragraph. When the paragraphs are
+
+clearly off-topic, it admits it doesn't know more often. (Only 26 questions
+
+are in that group, so that number is just a hint.)
+
+
+
+\*\*Goal for my guards (M1-M5):\*\* Bring the 59% hallucination rate down,
+
+while keeping the 5% over-refusal rate low.
+
+
+
+\*\*Practical note:\*\* The full run made my laptop very hot and slowed it down
+
+(from 13 to 34 seconds per question). I stopped it with Ctrl+C after 439
+
+answers and used the first 400. My sampling design makes the first 400
+
+a valid balanced sample on its own. Next time I will run in shorter sessions.
+
