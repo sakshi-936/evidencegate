@@ -1,0 +1,46 @@
+experiment_name: week2_generation_m0
+seed: 42
+
+data:
+  name: squad2_dev
+  url: https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json
+  raw_path: data/raw/squad2/dev-v2.0.json
+  processed_dir: data/processed/squad2
+  split:
+    by: title                # same article-level split as week 2 retrieval
+    train: 0.6
+    val: 0.2
+    test: 0.2
+
+retrieval:
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 32
+  index_dir: data/processed/squad2/index_minilm
+
+generation:
+  model: llama3.2:3b
+  temperature: 0             # always pick the most likely token, so runs repeat
+  seed: 42                   # Ollama's own sampling seed, as a second guarantee
+  num_ctx: 4096              # context window; a smaller default could silently cut off passages
+  num_predict: 64            # max answer length in tokens; SQuAD answers are short
+  top_k_passages: 5
+  abstain_text: "I don't know"
+  prompt_template: |
+    Answer the question using only the passages below.
+    Reply with the shortest exact phrase from the passages that answers the question.
+    If the passages do not contain the answer, reply exactly: I don't know
+
+    Passages:
+    {passages}
+
+    Question: {question}
+    Answer:
+
+sample:
+  split: val                 # never test
+  size: 400                 # chosen after the timing run (--limit 10)
+
+run_dir: data/processed/runs/m0_val   # raw answers, gitignored
+
+output:
+  results_dir: results
