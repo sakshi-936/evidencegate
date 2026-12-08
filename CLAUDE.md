@@ -64,3 +64,5 @@ LEARNING.md         my own notes on what each part does
 
 \- Do not make git commits; I commit myself.
 
+\- After each milestone, propose an update to README.md (results tables, methods status, run commands) using only numbers from results/. I review and commit it myself.
+
