@@ -228,3 +228,23 @@ answers and used the first 400. My sampling design makes the first 400
 
 a valid balanced sample on its own. Next time I will run in shorter sessions.
 
+
+
+\*\*Final M0 (n = 600):\*\* hallucination 59.9% on 334 insufficient questions,
+
+over-refusal 4.9% on 266 sufficient ones, exact match 0.61 and F1 0.73.
+
+Almost the same as with 400 questions, so the finding is stable.
+
+Trick questions: 62.0% hallucination (n = 300).
+
+Retrieval misses: 41.2% (n = 34).
+
+
+
+\*\*Laptop heat lesson:\*\* The last 161 questions took only 9 minutes on a cool
+
+laptop (3.5 s each), compared with up to 34 s each when it had been running
+
+for hours and was overheating. Short runs on a cool laptop are much faster.
+
