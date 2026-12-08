@@ -1,0 +1,16 @@
+experiment,split,method,group,n,abstention_rate,coverage,over_refusal_rate,exact_match,f1,hallucination_rate
+week3_gates,val,M0,all,600,0.245,0.755,,,,
+week3_gates,val,M0,sufficient,266,0.0489,,0.0489,0.609,0.7342,
+week3_gates,val,M0,insufficient,334,0.4012,,,,,0.5988
+week3_gates,val,M0,insufficient_unanswerable,300,0.38,,,,,0.62
+week3_gates,val,M0,insufficient_retrieval_miss,34,0.5882,,,,,0.4118
+week3_gates,val,M1,all,600,0.345,0.655,,,,
+week3_gates,val,M1,sufficient,266,0.1203,,0.1203,0.5564,0.6717,
+week3_gates,val,M1,insufficient,334,0.524,,,,,0.476
+week3_gates,val,M1,insufficient_unanswerable,300,0.5,,,,,0.5
+week3_gates,val,M1,insufficient_retrieval_miss,34,0.7353,,,,,0.2647
+week3_gates,val,M2,all,600,0.295,0.705,,,,
+week3_gates,val,M2,sufficient,266,0.1053,,0.1053,0.5752,0.6927,
+week3_gates,val,M2,insufficient,334,0.4461,,,,,0.5539
+week3_gates,val,M2,insufficient_unanswerable,300,0.4233,,,,,0.5767
+week3_gates,val,M2,insufficient_retrieval_miss,34,0.6471,,,,,0.3529

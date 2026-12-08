@@ -1,0 +1,28 @@
+experiment_name: week3_gates
+seed: 42
+
+data:
+  url: https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json
+  raw_path: data/raw/squad2/dev-v2.0.json
+
+m0:
+  per_question_csv: results/week2_generation_m0_val_per_question.csv   # M0 answers + EM/F1, from score_generation.py
+  split: val                 # never test
+  abstain_text: "I don't know"
+
+retrieval:                   # must match week2_generation_m0.yaml so passages are identical
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 32
+  index_dir: data/processed/squad2/index_minilm
+  top_k_passages: 5
+
+gate:
+  nli_model: cross-encoder/nli-deberta-v3-xsmall   # small NLI model, CPU-friendly
+  nli_max_length: 512        # tokens per (passage, hypothesis) pair; 180-word chunks fit
+  torch_threads: 2           # fewer CPU threads = cooler laptop, slightly slower
+  pause_seconds: 0.0         # optional rest between questions; raise if the laptop gets hot
+  target_max_over_refusal: 0.10
+  n_folds: 2                 # cross-fit: pick t on one half, report on the other
+
+output:
+  results_dir: results

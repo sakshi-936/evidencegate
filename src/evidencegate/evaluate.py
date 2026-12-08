@@ -73,3 +73,47 @@ def abstention_rate(flags: list[bool]) -> float:
     if not flags:
         raise ValueError("No answers to evaluate.")
     return sum(flags) / len(flags)
+def auroc(scores: list[float], labels: list[bool]) -> float:
+    """Chance that a random sufficient question scores higher than a random insufficient one.
+
+    1.0 = perfect separation, 0.5 = no better than chance. Ties count as half.
+    """
+    if len(scores) != len(labels):
+        raise ValueError("scores and labels must have the same length.")
+    pos = [s for s, label in zip(scores, labels) if label]
+    neg = [s for s, label in zip(scores, labels) if not label]
+    if not pos or not neg:
+        raise ValueError("Need at least one sufficient and one insufficient question.")
+
+    wins = 0.0
+    for p in pos:
+        for n in neg:
+            if p > n:
+                wins += 1.0
+            elif p == n:
+                wins += 0.5
+    return wins / (len(pos) * len(neg))
+
+
+def risk_coverage_curve(
+    scores: list[float], answered: list[bool], correct: list[bool]
+) -> tuple[list[float], list[float]]:
+    """For each threshold t, coverage = share of all questions answered (M0 answered and score >= t),
+    risk = share of those answers that are wrong. Returned in order of increasing coverage."""
+    if not (len(scores) == len(answered) == len(correct)):
+        raise ValueError("scores, answered and correct must have the same length.")
+    if not scores:
+        raise ValueError("No questions to evaluate.")
+
+    n = len(scores)
+    coverages: list[float] = []
+    risks: list[float] = []
+    for t in sorted(set(scores), reverse=True):
+        kept = [a and s >= t for s, a in zip(scores, answered)]
+        n_kept = sum(kept)
+        if n_kept == 0:
+            continue
+        wrong = sum(1 for k, c in zip(kept, correct) if k and not c)
+        coverages.append(n_kept / n)
+        risks.append(wrong / n_kept)
+    return coverages, risks
