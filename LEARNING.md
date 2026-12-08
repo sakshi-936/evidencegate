@@ -314,3 +314,67 @@ tiny, "question + answer" is not a proper sentence, and short answers like
 
 M4 (a learned gate that combines several signals).
 
+
+
+\## Week 3: Gates M1 and M2
+
+
+
+\*\*What a gate does:\*\* It gives each answer a score. If the score is below a
+
+threshold, the answer is replaced by "I don't know". A stricter threshold blocks
+
+more made-up answers, but also refuses more good answers.
+
+
+
+\*\*M1 (retrieval score):\*\* uses how similar the best paragraph is to the question.
+
+\*\*M2 (NLI):\*\* a small model checks whether any of the 5 paragraphs supports
+
+"question + answer".
+
+
+
+\*\*Cross-fitting:\*\* I split the 600 questions into two halves with the same mix.
+
+I chose the threshold on one half and tested it on the other, then swapped.
+
+This way no reported number comes from a threshold tuned on the same questions.
+
+It mattered: thresholds kept over-refusal under 10% on their own half, but went
+
+above 10% on the other half (12.0% for M1, 10.5% for M2).
+
+
+
+\*\*AUROC:\*\* For every pair of one sufficient and one insufficient question,
+
+does the sufficient one get the higher score? 0.5 = coin flip, 1.0 = perfect.
+
+I wrote this function myself.
+
+
+
+\*\*Results (n = 600):\*\*
+
+\- M0: hallucination 59.9%, over-refusal 4.9%
+
+\- M1: hallucination 47.6%, over-refusal 12.0% (AUROC 0.70)
+
+\- M2: hallucination 55.4%, over-refusal 10.5% (AUROC 0.68, but only 0.58
+
+&#x20; on the questions M0 actually answered, which is close to chance)
+
+
+
+\*\*What I learned:\*\* Simple signals only weakly separate good evidence from bad.
+
+M1 helps a bit, at a price. M2 barely works, possibly because the NLI model is
+
+tiny, "question + answer" is not a proper sentence, and short answers like
+
+"1949" are hard to judge. This motivates M3 (asking the LLM itself) and
+
+M4 (a learned gate that combines several signals).
+
