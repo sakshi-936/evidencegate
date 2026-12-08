@@ -68,11 +68,11 @@ About 12% of answerable questions never get the correct passage in the top 5, so
 
 
 
-\### M0 baseline: no gate (preliminary, n = 400)
+\### M0 baseline: no gate (n = 600)
 
 
 
-The model is told to answer only from the passages or say "I don't know".
+The model is told to answer only from the passages or say "I don't know". Balanced sample: 300 answerable and 300 unanswerable questions.
 
 
 
@@ -80,17 +80,17 @@ The model is told to answer only from the passages or say "I don't know".
 
 | --- | --- | --- |
 
-| Evidence present | 174 | Exact match 0.64, F1 0.74, over-refusal 5% |
+| Evidence present | 266 | Exact match 0.61, F1 0.73, over-refusal 4.9% |
 
-| Evidence missing | 226 | \*\*Hallucination rate 59%\*\* |
+| Evidence missing | 334 | \*\*Hallucination rate 59.9%\*\* |
 
-| ↳ unanswerable questions | 200 | Hallucination rate 62% |
+| ↳ unanswerable questions | 300 | Hallucination rate 62.0% |
 
-| ↳ retrieval missed the passage | 26 | Hallucination rate 38% |
+| ↳ retrieval missed the passage | 34 | Hallucination rate 41.2% |
 
 
 
-\*\*Finding:\*\* when the evidence is missing, the model still answers about 6 times in 10, while it rarely refuses answerable questions. Every gate must lower the hallucination rate without raising over-refusal much.
+\*\*Finding:\*\* when the evidence is missing, the model still answers about 6 times in 10, while it rarely refuses answerable questions. Results were stable when the sample grew from 400 to 600 questions. Every gate must lower the hallucination rate without raising over-refusal much.
 
 
 

@@ -1,6 +1,6 @@
 experiment,split,model,group,n,abstention_rate,exact_match,f1,over_refusal_rate,hallucination_rate
-week2_generation_m0,val,llama3.2:3b,all,400,0.255,,,,
-week2_generation_m0,val,llama3.2:3b,sufficient,174,0.0517,0.6379,0.7413,0.0517,
-week2_generation_m0,val,llama3.2:3b,insufficient,226,0.4115,,,,0.5885
-week2_generation_m0,val,llama3.2:3b,insufficient_unanswerable,200,0.385,,,,0.615
-week2_generation_m0,val,llama3.2:3b,insufficient_retrieval_miss,26,0.6154,,,,0.3846
+week2_generation_m0,val,llama3.2:3b,all,600,0.245,,,,
+week2_generation_m0,val,llama3.2:3b,sufficient,266,0.0489,0.609,0.7342,0.0489,
+week2_generation_m0,val,llama3.2:3b,insufficient,334,0.4012,,,,0.5988
+week2_generation_m0,val,llama3.2:3b,insufficient_unanswerable,300,0.38,,,,0.62
+week2_generation_m0,val,llama3.2:3b,insufficient_retrieval_miss,34,0.5882,,,,0.4118

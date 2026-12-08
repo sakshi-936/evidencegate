@@ -38,7 +38,7 @@ generation:
 
 sample:
   split: val                 # never test
-  size: 400                 # chosen after the timing run (--limit 10)
+  size: 600                 # chosen after the timing run (--limit 10)
 
 run_dir: data/processed/runs/m0_val   # raw answers, gitignored
 
