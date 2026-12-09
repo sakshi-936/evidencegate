@@ -1,0 +1,67 @@
+experiment_name: week4_gates
+seed: 42
+
+data:
+  url: https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json
+  raw_path: data/raw/squad2/dev-v2.0.json
+
+m0:
+  per_question_csv: results/week2_generation_m0_val_per_question.csv   # M0 answers + EM/F1
+  split: val                 # never test
+  abstain_text: "I don't know"
+
+retrieval:                   # only used to load the chunk texts; passages are looked up by M0's saved ids
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  index_dir: data/processed/squad2/index_minilm
+
+base_scores_csv: results/week3_gates_val_scores.csv   # folds + M1/M2 scores; M3 is joined onto it
+
+self_check:
+  model: llama3.2:3b
+  mode: logprob              # logprob (P(yes) from token log-probs) or rating (1-5); chosen after --probe
+  top_logprobs: 10           # how many first-token candidates Ollama returns
+  retry_top_logprobs: 20     # if neither Yes nor No is among them, ask that question once more with Ollama's max (20); same score definition
+  options:                   # sent to Ollama; part of the run fingerprint
+    temperature: 0
+    seed: 42
+    num_ctx: 4096            # same as M0, so no passage is cut off
+  num_thread: 2              # CPU threads for Ollama: fewer = cooler, slower (not fingerprinted, safe to change mid-run)
+  pause_seconds: 0.0         # rest between questions; raise if the laptop gets hot (safe to change mid-run)
+  run_dir: data/processed/runs/m3_val   # raw replies, gitignored
+  modes:
+    logprob:
+      num_predict: 1         # one token is enough: we only read its probabilities
+      prompt_template: |
+        Read the passages and the question.
+        Do the passages contain enough information to answer the question?
+        Do not answer the question itself.
+        Reply with only one word: Yes or No.
+
+        Passages:
+        {passages}
+
+        Question: {question}
+        Reply:
+    rating:
+      num_predict: 2
+      prompt_template: |
+        Read the passages and the question.
+        Rate from 1 to 5 how much the passages contain the information needed to answer the question.
+        1 = not at all, 5 = fully. Reply with only one digit.
+
+        Passages:
+        {passages}
+
+        Question: {question}
+        Rating:
+
+gate:
+  methods:                   # gate name -> score column in the scores CSV
+    M1: m1_score
+    M2: m2_score
+    M3: m3_score
+  reproduce_summary_csv: results/week3_gates_val_summary.csv   # M1/M2 rows must match week 3 exactly
+  target_max_over_refusal: 0.10
+
+output:
+  results_dir: results

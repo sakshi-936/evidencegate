@@ -1,0 +1,7 @@
+experiment,split,method,held_out_fold,threshold,n_sufficient_tune,over_refusal_tune,n_sufficient_held_out,over_refusal_held_out
+week4_gates,val,M1,0,0.437558,133,0.0977,133,0.1429
+week4_gates,val,M1,1,0.422429,133,0.0977,133,0.0977
+week4_gates,val,M2,0,0.002271,133,0.0977,133,0.0902
+week4_gates,val,M2,1,0.002535,133,0.0977,133,0.1203
+week4_gates,val,M3,0,0.127514,133,0.0977,133,0.0602
+week4_gates,val,M3,1,0.215882,133,0.0977,133,0.1203

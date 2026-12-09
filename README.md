@@ -12,7 +12,7 @@ Can a lightweight evidence-sufficiency check, run before the model answers, redu
 ## Pipeline
 
 1. **Retrieve:** questions and passages are embedded with `all-MiniLM-L6-v2`; FAISS returns the top 5 passages.
-2. **Gate:** a sufficiency score decides whether the evidence is enough. If the score is below a threshold, the answer is replaced by "I don't know". M1 and M2 are evaluated; M3 to M5 are in progress.
+2. **Gate:** a sufficiency score decides whether the evidence is enough. If the score is below a threshold, the answer is replaced by "I don't know". M1 to M3 are evaluated; M4 and M5 are in progress.
 3. **Answer or abstain:** a local `llama3.2:3b` model (via Ollama) answers from the passages, or the system replies "I don't know".
 
 ## Data
@@ -68,6 +68,34 @@ How well each gate score separates "evidence present" from "evidence missing" (A
 
 **Finding:** M1 lowers hallucination by about 12 points and M2 by about 4.5 points. Both raise over-refusal on held-out questions above the 10% target (12.0% and 10.5%), even though each threshold met the target on the half it was chosen on. Both gate scores separate sufficient from insufficient evidence only weakly. On the questions the model actually answered, the NLI score is close to chance (AUROC 0.58). Neither lightweight gate reduces hallucination without raising over-refusal. No confidence intervals yet.
 
+### Week 4: gate M3, LLM self-check (n = 600, same M0 answers and passages)
+
+Before answering, the same `llama3.2:3b` model gets a separate prompt: "Do the passages contain enough information to answer the question? Reply Yes or No." The gate score is P(Yes) / (P(Yes) + P(No)), read from the probabilities of the model's first output token (temperature 0). The check never sees M0's answer. Thresholds are cross-fitted exactly as in week 3.
+
+| System | Hallucination (evidence missing, n = 334) | Over-refusal (evidence present, n = 266) | EM / F1 (evidence present) |
+| --- | --- | --- | --- |
+| M0: no gate | 59.9% | 4.9% | 0.61 / 0.73 |
+| M1: top-1 retrieval score | 47.6% | 12.0% | 0.56 / 0.67 |
+| M2: NLI entailment | 55.4% | 10.5% | 0.58 / 0.69 |
+| M3: LLM self-check | **46.4%** | **9.0%** | 0.58 / 0.70 |
+
+How well each gate score separates "evidence present" from "evidence missing" (AUROC):
+
+| Gate | All 600 questions | Only questions M0 answered (n = 453) |
+| --- | --- | --- |
+| M1 | 0.70 | 0.65 |
+| M2 | 0.68 | 0.58 |
+| M3 | **0.82** | **0.75** |
+
+![Risk-coverage curve, M1 to M3](results/week4_gates_val_risk_coverage.png)
+
+**Finding:** M3 is the first gate that lowers hallucination (by about 13.5 points) while keeping over-refusal within the 10% target (9.0%). Its score separates sufficient from insufficient evidence much better than M1 or M2, including on the questions the model actually answered (AUROC 0.75). The threshold is not fully stable: held-out over-refusal was 6.0% on one half and 12.0% on the other. M3 costs one extra LLM call per question. No confidence intervals yet.
+
+**Notes on the M3 setup:**
+
+- The prompt line "Do not answer the question itself." was added after a 5-question probe on the validation split. Without it, the model sometimes began answering instead of replying Yes or No.
+- One reply had neither Yes nor No among the top 10 first-token candidates. That question was asked again with the top 20 candidates; the score definition is unchanged.
+
 ## Methods
 
 | ID | Method | Status |
@@ -75,7 +103,7 @@ How well each gate score separates "evidence present" from "evidence missing" (A
 | M0 | No gate (baseline) | Done (week 2) |
 | M1 | Retrieval-score threshold | Done (week 3) |
 | M2 | NLI entailment check (`cross-encoder/nli-deberta-v3-xsmall`) | Done (week 3) |
-| M3 | LLM self-check | Planned |
+| M3 | LLM self-check (`llama3.2:3b`, P(Yes) from token log-probabilities) | Done (week 4) |
 | M4 | Learned gate (logistic regression on features) | Planned |
 | M5 | Re-retrieve, then gate | Planned |
 
@@ -100,6 +128,11 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe scripts\compute_gate_scores.py --config configs\week3_gates.yaml
 .\.venv\Scripts\python.exe scripts\evaluate_gates.py --config configs\week3_gates.yaml
 
+# Week 4 gate M3 (requires Ollama with llama3.2:3b; resumable)
+.\.venv\Scripts\python.exe scripts\compute_self_check.py --config configs\week4_gates.yaml --probe
+.\.venv\Scripts\python.exe scripts\compute_self_check.py --config configs\week4_gates.yaml
+.\.venv\Scripts\python.exe scripts\evaluate_gates.py --config configs\week4_gates.yaml
+
 # Tests
 .\.venv\Scripts\python.exe -m pytest -q
 ```
@@ -111,8 +144,8 @@ Every reported number is written to `results/` by a script, and every experiment
 ```
 configs/            one YAML file per experiment
 scripts/            download, index, generation, gate and scoring scripts
-src/evidencegate/   retrieval, generation, gates (M1, M2), sampling, splits and evaluation code
-tests/              pytest tests (95 passing)
+src/evidencegate/   retrieval, generation, gates (M1, M2, M3), sampling, splits and evaluation code
+tests/              pytest tests (113 passing)
 results/            CSV results and plots written by the scripts
 ```
 

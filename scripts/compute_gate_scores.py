@@ -26,6 +26,7 @@ from evidencegate.config import load_config
 from evidencegate.gate.nli import NLIGate, entailment_index, load_nli_model, make_hypothesis
 from evidencegate.gate.retrieval_score import RetrievalScoreGate
 from evidencegate.gate.threshold import assign_folds
+from evidencegate.m0 import load_m0
 from evidencegate.retrieve import MiniLMEncoder, RetrievedPassage, load_index, retrieve
 
 
@@ -35,20 +36,6 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--config", required=True, help="Path to experiment YAML config")
     parser.add_argument("--force", action="store_true", help="Recompute even if the scores file exists")
     return parser.parse_args()
-
-
-def load_m0(path: str | Path) -> pd.DataFrame:
-    """Read M0's per-question CSV; keep answers as text (an empty answer must not become NaN)."""
-    df = pd.read_csv(path, dtype={"answer": str, "retrieved_ids": str}, keep_default_na=False)
-    for col in ("is_impossible", "sufficient", "abstained"):
-        df[col] = df[col].astype(str).map({"True": True, "False": False})
-        if df[col].isna().any():
-            raise ValueError(f"Column {col!r} in {path} has values other than True/False.")
-    for col in ("exact_match", "f1"):
-        df[col] = pd.to_numeric(df[col].replace("", np.nan))
-    if df["id"].duplicated().any():
-        raise ValueError(f"Duplicate question ids in {path}.")
-    return df
 
 
 def check_same_passages(saved_ids: list[str], retrieved: list[list[RetrievedPassage]]) -> None:
