@@ -4,8 +4,7 @@
 
 A retrieval-augmented QA system answers questions from documents it retrieves. When those documents do not contain the answer, language models often answer anyway. EvidenceGate adds a gate between retrieval and generation that checks whether the retrieved passages are enough, and makes the system say "I don't know" when they are not.
 
-> Status: in progress (research project, December 2026 onwards)
-
+> Status: in progress. Project planned in November 2026; implementation started and code was first pushed to GitHub in December 2026.
 ## Research question
 
 Can a lightweight evidence-sufficiency check, run before the model answers, reduce confident wrong answers when the evidence is missing, without making the system refuse questions it could have answered?
@@ -121,7 +120,7 @@ results/            CSV results and plots written by the scripts
 
 - Joren et al., [Sufficient Context: A New Lens on Retrieval Augmented Generation Systems](https://arxiv.org/abs/2411.06037), ICLR 2025
 - Chen et al., [Benchmarking Large Language Models in Retrieval-Augmented Generation](https://arxiv.org/abs/2309.01431), AAAI 2024
-- Rajpurkar et al., Know What You Don't Know: Unanswerable Questions for SQuAD, ACL 2018
+- Rajpurkar et al., Know What You Don't Know: Unanswerable Questions forte SQuAD, ACL 2018
 
 ## Author
 
