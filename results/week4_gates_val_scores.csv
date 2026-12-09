@@ -1,0 +1,601 @@
+id,question,is_impossible,sufficient,answer,m0_abstained,exact_match,f1,fold,m1_score,m2_score,m3_score,m3_p_yes,m3_p_no,m3_raw
+5730040f947a6a140053cf4d,When was Al-Banna assassinated?,False,True,1949,False,1.0,1.0,0,0.671379,0.701084,0.937148,0.936309,0.062795,Yes
+5a63866968151a001a922336,What political party is strongest in Melbourne's poor regional areas?,True,False,I don't know,True,,,1,0.679972,0.037066,0.084276,0.084268,0.915645,No
+572ff86004bcaa1900d76f65,What exists between fundamentalist Islamism and reformist Islamism?,False,True,"the ""vanguard of change and Islamic reform""",False,0.0,0.0,1,0.577739,0.108385,0.921899,0.745229,0.063134,Yes
+5a823e6f31013a001a335330,What position was Walter Camp on Harvard's football team?,True,False,former,False,,,0,0.568591,0.039842,0.076103,0.076006,0.922724,No
+57096505ed30961900e84085,When is Sky going to introduce UHD broadcasts?,False,True,later in 2016.,False,1.0,1.0,0,0.568748,0.210706,0.364478,0.363771,0.63429,No
+5ad2456dd7d075001a428aa4,What is attracted to the poles of a powerful magnet?,True,False,liquid oxygen,False,,,0,0.342022,0.066535,0.853096,0.852965,0.146882,Yes
+5728e715ff5b5019007da914,What is a type of disobedience against the federal government?,False,True,I don't know,True,0.0,0.0,1,0.636262,0.003168,0.133736,0.133725,0.866192,No
+5ad21f6fd7d075001a4284a6,Who built on Philo of Pneumatica's work?,True,False,Leonardo da Vinci.,False,,,1,0.496381,0.920773,0.953166,0.868946,0.042696,Yes
+5727c0402ca10214002d9566,Common Sense Realism of what Scottish philosophers did Agassiz incorporate in his dual view of knowedge?,False,True,derived from,False,0.0,0.0,0,0.644889,0.076445,0.955797,0.955735,0.0442,Yes
+5a638a2468151a001a92234a,What are public banks in Victoria?,True,False,I don't know,True,,,1,0.50938,0.001921,0.003039,0.003039,0.996939,No
+57264e2f708984140094c1e5,What does the plos pathogen paper claim?,False,True,ends the debate,False,0.0,0.0,0,0.466081,0.093988,0.179482,0.179408,0.820179,No
+5a2ec431a83784001a7d2451,"In what year did the name ""black death"" spread into Germany?",True,False,1631,False,,,1,0.673732,0.026633,0.224344,0.224317,0.775564,No
+57264fe65951b619008f6fa1,What is the current status of the Haensch study?,False,True,I don't know,True,0.0,0.0,1,0.467787,0.001378,0.008746,0.008746,0.991247,No
+5ad24ce8d7d075001a428c0d,What is another term for the upper atmosphere?,True,False,Upper atmosphere,False,,,1,0.407449,0.003538,0.089451,0.089444,0.910472,No
+570d26efb3d812140066d490,How many electorates does the State of Victoria have?,False,True,Eight.,False,1.0,1.0,1,0.645902,0.771095,0.515839,0.511441,0.480033,Yes
+5a2c08aebfd06b001a5ae98b,What year did BSkyB remove Sky Italia?,True,False,I don't know,True,,,0,0.656875,0.000876,0.026886,0.026885,0.973082,No
+57302efe04bcaa1900d772f8,Where did HT fail to pull off a bloodless coup in 1974?,False,True,Egypt.,False,1.0,1.0,0,0.668655,0.003913,0.733066,0.452128,0.164635,Yes
+5a2ed0a0a83784001a7d24cf,How many people lived in Egypt at the start of the Black Death?,True,False,"About 100,000",False,,,1,0.588053,0.024284,0.082022,0.082004,0.917774,No
+5727cff1ff5b5019007d95c8,What is Harvard's total financial aid reserves?,False,True,$159 million,False,1.0,1.0,0,0.663691,0.016057,0.835559,0.83522,0.164374,Yes
+5a666b43846392001a1e1c10,What did George Carlin tell the city council to do in New Hampshire?,True,False,I don't know,True,,,0,0.342301,0.032538,0.091542,0.091201,0.905071,No
+57094b4f9928a814004714f9,What channel replaced Sky Travel?,False,True,Sky Three.,False,1.0,1.0,1,0.558273,0.551104,0.691705,0.606313,0.270236,Yes
+5ad262e2d7d075001a4290ce,What is R-OOC-R?,True,False,esters,False,,,1,0.267496,0.042698,0.156216,0.156133,0.84334,No
+571ce7f25efbb31900334e40,What part of the Earth is composed of mostly of silicates of iron and magnesium?,False,True,The Earth's mantle.,False,1.0,1.0,1,0.674147,0.771861,0.285041,0.282624,0.708896,No
+5acfe6eb77cf76001a6863cb,What does the inability to separate Islam from Islamism lead many in the Eest to support?,True,False,illiberal Islamic regimes,False,,,0,0.646692,0.882212,0.683797,0.678709,0.313849,Yes
+571c9348dd7acb1400e4c118,What welding process was demonstrated in 1901?,False,True,oxyacetylene welding,False,1.0,1.0,0,0.546771,0.34863,0.426817,0.426771,0.57312,No
+5acfedc577cf76001a68654c,What were the national elections in 1994 canceled by?,True,False,I don't know,True,,,1,0.381014,0.013455,0.055619,0.055611,0.944244,No
+5727aa413acd2414000de924,What organization did Harvard found in 1900?,False,True,Association of American Universities,False,1.0,1.0,0,0.682505,0.002135,0.365461,0.34607,0.60087,No
+5acfefcc77cf76001a6865aa,How many non-Muslims are in Greater London?,True,False,"152,775",False,,,1,0.616749,0.004756,0.406479,0.406277,0.593226,No
+57097d63ed30961900e84200,What were high court proceedings being held about?,False,False,Political question.,False,,,0,0.414782,0.104862,0.711424,0.664024,0.269349,Yes
+5a6395e668151a001a9223a1,What is the median temperature in the winter?,True,False,I don't know,True,,,1,0.544077,0.051969,0.15291,0.152884,0.846948,No
+571cca4add7acb1400e4c153,How long ago did oxygen reach 10% of its present level?,False,True,3–2.7 billion years ago.,False,0.0,0.75,0,0.661682,0.021905,0.949442,0.949409,0.050556,Yes
+5a2eb84ba83784001a7d2420,How did the Black Death travel down the Silk Road?,True,False,along,False,,,1,0.58174,0.002292,0.519124,0.519078,0.480833,Yes
+5728284e3acd2414000df5ce,What did Joseph Haas say in his email?,False,True,"""Wise up or die.""",False,1.0,1.0,1,0.313703,0.608492,0.40843,0.406567,0.588871,No
+5a665002846392001a1e1ab7,A constitutional impasse pertains to how a citizen relates to the state and what?,True,False,the law,False,,,1,0.426144,0.06738,0.667035,0.666128,0.332513,Yes
+5727213c708984140094da39,Gandhi often referenced Shelley's poem in his efforts to do what? ,False,True,to get one's political wishes on some other issue.,False,0.0,0.15384615384615383,0,0.696742,0.001646,0.859796,0.752668,0.122734,Yes
+5a66a156f038b7001ab0c074,Who passed out educational leaflets in courtrooms during the Vietnam War?,True,False,Fully Informed Jury Association activists,False,,,1,0.411433,0.119671,0.477557,0.475291,0.519964,No
+57096e1ced30961900e84102,When were the talks held for braodcast right to the Primier league for a five year period from the 1992 season?,False,True,In the autumn of 1991,False,0.0,0.8571428571428571,0,0.407079,0.040865,0.906701,0.906138,0.093241,Yes
+5a2ed136a83784001a7d24dc,Where is Biraben from?,True,False,I don't know,True,,,1,0.332242,0.023129,0.006813,0.006813,0.993153,No
+57302e45947a6a140053d22f,When did the four rightly guided Caliphs die?,False,True,I don't know,True,0.0,0.0,0,0.542725,0.021153,0.1582,0.158177,0.841678,No
+5a665142846392001a1e1abf,Who did the government refuse to pay?,True,False,A confused taxman,False,,,0,0.410745,0.143487,0.136764,0.13549,0.855196,No
+570d30fdfed7b91900d45ce5,How cold does this region of Victoria get in the winner?,False,True,15 °C (59 °F),False,1.0,1.0,1,0.655305,0.024794,0.127514,0.127509,0.87245,No
+5a823a7731013a001a33530c,How often do Oxford and Cambridge put aside their rivalry?,True,False,Every two years.,False,,,0,0.54615,0.348287,0.446975,0.446876,0.552903,No
+57097c8fed30961900e841f2,What did Alec Shelbrooke propose payments of benefits to be made on?,False,True,A Welfare Cash Card,False,1.0,1.0,1,0.542367,0.978094,0.928816,0.847322,0.064938,Yes
+5a2c30dabfd06b001a5aea2c,"Who reported that 17,000 customers received the service due to failed deliveries?",True,False,The BBC.,False,,,0,0.307803,0.017544,0.954972,0.950675,0.044825,Yes
+571cc6f85efbb31900334de5,What is the clarity of liquid oxygen?,False,True,A light sky-blue color,False,0.0,0.6666666666666666,0,0.629455,0.002685,0.87782,0.877733,0.122168,Yes
+5acfe95877cf76001a686441," Maududi was trained as a lawyer, but chose what religion for himself instead?",True,False,journalism,False,,,0,0.567153,0.005029,0.574615,0.572289,0.423663,Yes
+57264f18f1498d1400e8dbb0,What do the strains of y. pestis suggest abut the plague?,False,False,person to person,False,,,1,0.730159,0.002754,0.479826,0.479669,0.520004,No
+5a82294a31013a001a335273,What rank does the Early Action program have among all others?,True,False,I don't know,True,,,0,0.386388,0.006644,0.037678,0.037667,0.962032,No
+570d4a6bfed7b91900d45e15,What name was given to the western half of the colony?,False,True,New Holland.,False,1.0,1.0,0,0.433934,0.971471,0.605849,0.605155,0.393699,Yes
+5ad25d05d7d075001a428ed1,Why must DC electricity not be used?,True,False,"if AC is used, the gases in each limb consist of hydrogen and oxygen in the explosive ratio 2:1.",False,,,0,0.376649,0.005757,0.613788,0.561849,0.35353,Yes
+5727c55bff5b5019007d94cf,How was the school able to bring aboard the best talented students?,False,True,"He devised programs to identify, recruit, and support talented youth.",False,0.0,0.888888888888889,0,0.427077,0.002147,0.844914,0.841987,0.154548,Yes
+5ad2381dd7d075001a42882c,"When was the book, Sur, published?",True,False,I don't know,True,,,0,0.392565,0.003031,0.010407,0.010407,0.989575,No
+5727afa82ca10214002d93c5,In what year was the school renamed as Harvard College?,False,True,1639,False,1.0,1.0,0,0.729726,0.042403,0.567337,0.567163,0.432531,Yes
+5a63730568151a001a9222e0,Who is the current President of Victoria?,True,False,I don't know,True,,,0,0.633178,0.03023,0.017096,0.017095,0.982858,No
+57302e45947a6a140053d230,When was the Ottoman Caliphate abolished?,False,True,1924,False,1.0,1.0,1,0.586641,0.827786,0.908618,0.904933,0.091011,Yes
+5ad24b13d7d075001a428bcf,Why do animals use O2 for biological respiration?,True,False,Due to its energy content.,False,,,0,0.668318,0.003443,0.477911,0.477726,0.521886,No
+57094ca7efce8f15003a7dd9,When did BSkyB discontinue the Sky+ Box?,False,True,January 2010,False,1.0,1.0,1,0.757323,0.001246,0.763019,0.755467,0.234636,Yes
+5a638a2468151a001a92234c,What is covered by the state in addition to tuition?,True,False,I don't know,True,,,1,0.575641,0.014977,0.456222,0.455804,0.54328,No
+571cc6f85efbb31900334de7,What element is used as a coolant in the process of making liquid oxygen?,False,True,Liquid nitrogen.,False,1.0,1.0,1,0.669083,0.008972,0.959779,0.957915,0.040143,Yes
+5ad23eefd7d075001a4288da,"What was liquified in a stable state for the first time on March 22, 1883?",True,False,I don't know,True,,,1,0.446483,0.001054,0.002745,0.002745,0.997236,No
+572ffee1947a6a140053cf16,What year did Iqbal return to Lahore?,False,True,1908,False,1.0,1.0,0,0.638638,0.003683,0.870106,0.847861,0.126573,Yes
+5a63835a68151a001a92232f,What are the exceptions in the constitutions that fall under state responsibility?,True,False,I don't know,True,,,0,0.487213,0.00461,0.073266,0.073252,0.926564,No
+57265700dd62a815002e8211,Who fought in the great Northern war?,False,False,I don't know,True,,,0,0.49463,0.022539,0.078106,0.078086,0.921662,No
+5a636c5a68151a001a9222cb,What city is the capital of Australia?,True,False,Melbourne,False,,,1,0.588004,0.005336,0.182952,0.182899,0.816812,No
+571c9348dd7acb1400e4c114,What chemist managed to make enough liquid oxygen to use for study?,False,True,James Dewar,False,1.0,1.0,1,0.666759,0.364269,0.959754,0.959451,0.040234,Yes
+5a2ed0a0a83784001a7d24d3,What percentage of people in isolated areas of Europe died from the Black Death?,True,False,50%,False,,,0,0.677411,0.028142,0.658007,0.657956,0.341967,Yes
+572647935951b619008f6ecd,How many did this epidemic in China kill?,False,True,25 million,False,1.0,1.0,0,0.580634,0.001632,0.614912,0.613703,0.38433,Yes
+5a2ecfb1a83784001a7d24c9,Who discovered Y. pestis?,True,False,Alexandre Yersin,False,,,0,0.5769,0.051241,0.166857,0.166828,0.833,No
+572fffb1b2c2fd14005686fa,Iqbal worried that India's mostly Hindu population would do what to Muslim heritage and culture?,False,True,crowd out,False,1.0,1.0,1,0.595833,0.008525,0.969748,0.96912,0.030232,Yes
+5a2ecbe9a83784001a7d2498,In what year were the Black Death victims in East Smithfield discovered?,True,False,2011,False,,,0,0.466445,0.009269,0.019325,0.019322,0.980542,No
+571ccfbadd7acb1400e4c167,What is the source of oxygen production through electrocatalytic means?,False,True,Chemical catalysts,False,0.0,0.0,0,0.575433,0.008002,0.318902,0.311948,0.666245,No
+5a63835a68151a001a922330,"What document formed the Parliament of ""entrenched"" provisions?",True,False,The Victoria Constitution Act 1855.,False,,,0,0.463359,0.532945,0.657076,0.639878,0.333949,Yes
+570d2f5bfed7b91900d45cd0,On what is Victoria's constitution based ?,False,True,The 1855 colonial constitution.,False,1.0,1.0,1,0.721399,0.977735,0.973831,0.972878,0.026143,Yes
+5a6681d1f038b7001ab0bf04,Why does the government restrain itself when engaging in disobedience?,True,False,I don't know,True,,,1,0.625985,0.011739,0.030012,0.030009,0.969882,No
+5728e07e3acd2414000e00ea,Why would a person chose civil disobedience against specific laws?,False,False,a larger challenge to the legal system that permits those decisions to be taken,False,,,0,0.668278,0.014624,0.51696,0.516848,0.482934,Yes
+5a8235a931013a001a3352d7,Where is the American Library Association located?,True,False,I don't know,True,,,0,0.568901,0.001549,0.008039,0.008039,0.991951,No
+571cd11add7acb1400e4c16e,As a euphoric how is oxygen used in bars?,False,True,for a fee,False,0.0,0.0,1,0.584024,0.061806,0.699733,0.698845,0.299886,Yes
+5a637c6268151a001a922312,Who protested against Parliament taxes?,True,False,Miners,False,,,0,0.450325,0.019955,0.925515,0.923313,0.074307,Yes
+571ce7f25efbb31900334e3f,What geologic feature is composed of oxygen oxides?,False,True,oxygen compounds,False,0.0,0.0,0,0.659549,0.014536,0.896818,0.894769,0.102946,Yes
+5acfe89777cf76001a68640e, What type of movement is the non-Muslim Brotherhood?,True,False,"""vanguard of change and Islamic reform""",False,,,1,0.632294,0.001487,0.2234,0.213713,0.742928,No
+5728ec6a4b864d19001650ad,How did their lawyer suggest they would plea?,False,True,nolo contendere,False,1.0,1.0,0,0.593278,0.107645,0.581815,0.390884,0.280951,Yes
+5a8238f531013a001a3352f5,Since what year has the ARWU ranked academic performance?,True,False,Since 2003.,False,,,1,0.557427,0.029952,0.851739,0.851467,0.148214,Yes
+5728fb6a1d04691400778ef8,Why should someone not commit a crime when they are protesting?,False,True,to remind their countrymen of injustice,False,0.0,0.0,0,0.577975,0.053468,0.703299,0.693334,0.292497,Yes
+5acfee0a77cf76001a686556,How much of Iraq did the Taliban take over?,True,False,I don't know.,True,,,1,0.520438,0.002633,0.003715,0.003714,0.996272,No
+570966e0200fba1400367f51,What is Sky+ HD material broadcast using?,False,True,MPEG-4,False,1.0,1.0,0,0.690431,0.453043,0.602225,0.251996,0.166445,M
+5a820ebf31013a001a33516e,What is the circumference of Harvard Stadium?,True,False,I don't know,True,,,1,0.556418,0.00343,0.007457,0.007457,0.992525,No
+5728e07e3acd2414000e00eb,What is the goal of individual civil disobedience?,False,False,I don't know,True,,,1,0.65254,0.005201,0.142868,0.142715,0.856216,No
+5a82432131013a001a33536b,In what state is Yale located?,True,False,Connecticut,False,,,0,0.481074,0.002621,0.438515,0.38793,0.496715,No
+5728e8212ca10214002daa6d,What is a way you can show police officers civil disobedience ?,False,True,use the arrest as an opportunity to make an impression on the officers.,False,0.0,0.26666666666666666,1,0.636272,0.033003,0.392425,0.382517,0.592234,No
+5a8221dc31013a001a335232,Who does Cambridge say the expansion will benefit?,True,False,"the school, but surrounding community",False,,,0,0.470542,0.009048,0.594909,0.578238,0.393739,Yes
+571c3a685efbb31900334db3,Of what group in the periodic table is oxygen a member?,False,True,Chalcogen,False,1.0,1.0,0,0.671428,0.037774,0.999196,0.999189,0.000804,Yes
+5a2ebb5fa83784001a7d2447,In what year did the plague begin in the Middle East?,True,False,1338-39,False,,,0,0.693077,0.005552,0.124798,0.124778,0.875064,No
+57264845f1498d1400e8db0e,What contributed to the severity of the plague?,False,True,"war, famine, and weather",False,1.0,1.0,1,0.623479,0.001619,0.997953,0.997932,0.002047,Yes
+5a665870846392001a1e1af5,What did Ghandi mention about the right to abolish an unjust government in The Declaration of Independence?,True,False,"alter or abolish""",False,,,1,0.478783,0.004954,0.280504,0.280398,0.719224,No
+57264d58f1498d1400e8db7a,What is the mortality rate of the modern bubonic plague?,False,True,30–75%,False,1.0,1.0,1,0.699386,0.007335,0.845115,0.845079,0.154879,Yes
+5a81f28431013a001a334fb2,Where can tourists go when they visit Cambridge?,True,False,I don't know,True,,,0,0.465196,0.001032,0.282501,0.282034,0.716314,No
+5727cebc2ca10214002d96f4,What year is the earliest traces of the color Crimson at Harvard?,False,True,1858,False,1.0,1.0,1,0.665318,0.037864,0.808509,0.365762,0.086629,185
+5ad22b87d7d075001a428600,What was iron found to be made mostly of?,True,False,little,False,,,1,0.524486,0.016317,0.22967,0.218022,0.731262,No
+5728eef92ca10214002daab1,What is usually the goal of taking a plea bargain?,False,True,submit cheerfully to the highest penalty,False,0.0,0.12500000000000003,0,0.605011,0.161292,0.363282,0.363196,0.636566,No
+5a2c0fb8bfd06b001a5ae9b9,When was BSkyB's digital service unofficially launched?,True,False,1993,False,,,1,0.778489,0.001999,0.235569,0.233812,0.75873,No
+5727d88b4b864d1900163e60,What museum specializes in cultural history and civilizations of the Western Hemisphere?,False,True,Peabody Museum of Archaeology and Ethnology,False,1.0,1.0,0,0.609619,0.220069,0.961407,0.960908,0.038573,Yes
+5a2c07d5bfd06b001a5ae980,What has Sky UK Limited never been involved with?,True,False,I don't know,True,,,0,0.717635,0.001249,0.408878,0.39632,0.572967,No
+571c7abfdd7acb1400e4c0bc,What was the title of Philo's work?,False,True,Pneumatica,False,1.0,1.0,0,0.414386,0.000736,0.927433,0.926048,0.072459,Yes
+5a2eca47a83784001a7d2481,In what year was PloS Pathogens first published?,True,False,2010,False,,,0,0.543353,0.002651,0.025927,0.025925,0.97399,No
+572807802ca10214002d9bfc,Le grand concludes that an author's words offer only what they intended for them to imply regarding this type of terminology?,False,True,"""specific terminology has no more (or no less) meaning than the individual orator intends it to have.""",False,0.0,0.11764705882352941,0,0.413088,0.503562,0.411118,0.411029,0.588755,No
+5a82025a31013a001a3350b6,What happened after Henry Ware and Samuel Webber died?,True,False,the liberal Samuel Webber was appointed to the presidency of Harvard two years later,False,,,0,0.370733,0.00321,0.423017,0.422902,0.576826,No
+5728284e3acd2414000df5d1,What year did the the case go before the supreme court?,False,False,1976,False,,,1,0.489453,0.041964,0.261142,0.257169,0.727618,No
+5ad22cd0d7d075001a428619,"What did Joseph Priestley's August 4, 1774 experiment focus on?",True,False,dephlogisticated air,False,,,1,0.615952,0.002753,0.003832,0.003832,0.996116,No
+57096b66200fba1400367faa,What were NTL's services rebranded as?,False,True,Virgin Media,False,1.0,1.0,0,0.411,0.002168,0.961684,0.960023,0.03825,Yes
+5a6394b768151a001a922398,How high is Victoria's Mount Gippsland? ,True,False,I don't know,True,,,1,0.537764,0.003805,0.019164,0.019163,0.980799,No
+5727c55bff5b5019007d94ce,Who lead the school back to leading research institution in 2oth century?,False,False,I don't know,True,,,0,0.464517,0.001634,0.012836,0.012836,0.987137,No
+5ad24180d7d075001a428970,How is the dioxygen covalent bond explained?,True,False,a covalent double bond,False,,,1,0.594673,0.726191,0.983945,0.983862,0.016053,Yes
+5728d7c54b864d1900164f50,What type of civil disobedience is accompanied by aggression?,False,True,violent civil disobedience.,False,1.0,1.0,0,0.669583,0.336654,0.234455,0.233384,0.762048,No
+5a6394b768151a001a92239a,What is the Victoria state color?,True,False,I don't know,True,,,1,0.516156,0.00291,0.01007,0.010069,0.989924,No
+57264845f1498d1400e8db0c,What did the Mongol army throw in their catapults?,False,False,I don't know,True,,,0,0.428656,0.004115,0.0655,0.065485,0.934278,No
+5a2ed525a83784001a7d2504,How many times did the plague visit Baghdad?,True,False,two-thirds,False,,,1,0.683037,0.039758,0.596276,0.595952,0.403504,Yes
+5727d88b4b864d1900163e5e,How many museums comprise Harvard Art Museums?,False,True,Three.,False,1.0,1.0,1,0.759759,0.152664,0.838765,0.838077,0.161102,Yes
+5ad262e2d7d075001a4290cb,What compounds contain oxygen?,True,False,alcohols,False,,,1,0.719369,0.203927,0.996261,0.996254,0.003739,Yes
+57265285708984140094c25e,Was the bubonic plague spread faster or slower than modern bubonic plague?,False,True,faster,False,1.0,1.0,1,0.708102,0.016344,0.769378,0.769317,0.230604,Yes
+5a8224ea31013a001a335250,What did Forbes halt the construction of in 2008?,True,False,Allston Science Complex,False,,,0,0.395339,0.007427,0.185413,0.185273,0.813969,No
+570953a7efce8f15003a7e01,"What additional srevice did BSkyB offer besides HD channels that they claimed offered ""substantially more value""?",False,True,Interactive service branded Open.... now called Sky Active,False,0.0,0.0,1,0.731327,0.001462,0.247661,0.020123,0.06113,V
+5a2c08aebfd06b001a5ae989,What company was angry about the merger of Sky Television and British Satellite Broadcasting?,True,False,I don't know,True,,,0,0.715694,0.002215,0.042996,0.04292,0.955302,No
+57264c42dd62a815002e80c9,What did Paul-Louis Simond establish in 1898?,False,False,I don't know,True,,,0,0.405729,0.004096,0.006737,0.006737,0.99324,No
+5acfe9d477cf76001a68645f, Where was the non-Muslim Brotherhood founded?,True,False,I don't know,True,,,1,0.5659,0.004586,0.047993,0.04758,0.943807,No
+5726542ff1498d1400e8dc2c,Which areas were least vulnerable to disease?,False,True,"the majority of the Basque Country, the Kingdom of Poland, isolated parts of Belgium and the Netherlands, and isolated alpine villages throughout the continent.",False,0.0,0.1,0,0.488752,0.060425,0.969033,0.968508,0.03095,Yes
+5ad26530d7d075001a4291a0,When can partial oxygen be toxic?,True,False,At partial pressures more than 50 kilopascals (kPa).,False,,,0,0.675986,0.694928,0.979271,0.979252,0.020728,Yes
+5727dc473acd2414000dee43,What is the name of Harvard's basketball facility?,False,True,Lavietes Pavilion,False,1.0,1.0,1,0.706872,0.006185,0.929597,0.897019,0.067936,Yes
+5a8221dc31013a001a335230,Why has Cambridge purchased land in Allston?,True,False,I don't know,True,,,1,0.608121,0.007267,0.014115,0.014114,0.985855,No
+57096f37200fba1400367fe6,what is the fee range for accessing BSkyB's EPG?,False,True,"£15–100,000.",False,1.0,1.0,1,0.742213,0.02296,0.999686,0.99951,0.000314,Yes
+5a66938ff038b7001ab0bffa,By how much did the Navy increase the defendant's sentence?,True,False,40 days.,False,,,0,0.587483,0.044598,0.115804,0.115559,0.882326,No
+573010fab2c2fd14005687db,Who masterminded many terror attacks?,False,True,Osama bin Laden,False,1.0,1.0,1,0.480491,0.002271,0.126164,0.125868,0.871788,No
+5ad261bad7d075001a429051,Why does oxygen form bonds with all other types of elements?,True,False,Due to its electronegativity.,False,,,1,0.604716,0.019759,0.824462,0.824275,0.175499,Yes
+57094d489928a8140047150d,Who has design authority over all of the digital satellite receivers that are capable of using their service?,False,True,BSkyB,False,1.0,1.0,1,0.522196,0.006534,0.992345,0.992326,0.007655,Yes
+5a6647d2c2b11c001a425f1e,What did LeGrande write about grammatical niceties?,True,False,"""grammatical niceties""",False,,,1,0.450886,0.099848,0.956162,0.95615,0.043838,Yes
+571ccc00dd7acb1400e4c15e,What does photosynthesis release into the Earth's atmosphere?,False,True,oxygen,False,1.0,1.0,1,0.672692,0.016111,0.994996,0.994502,0.005001,Yes
+5ad2381dd7d075001a42882a,What is another term for vital air?,True,False,Azote,False,,,0,0.428425,0.012799,0.836864,0.692395,0.134974,Yes
+57300f8504bcaa1900d770d2,Whose occupation of Kuwait did the US military personal seek to put an end to?,False,True,Saddam Hussein's.,False,1.0,1.0,0,0.492717,0.003781,0.71198,0.703258,0.284492,Yes
+5a63888168151a001a922343,How many Victorians have a Buddha statue?,True,False,I don't know,True,,,1,0.416472,0.001496,0.010477,0.010477,0.989513,No
+57264b3edd62a815002e80ac,"What is the newer, more widely accepted theory behind the spread of the plague?",False,True,I don't know,True,0.0,0.0,1,0.673273,0.003678,0.020718,0.020715,0.979135,No
+5a637c6268151a001a92230e,When was there a armed protest at Eureka Stockade about mining taxes?,True,False,In 1854.,False,,,0,0.600776,0.342941,0.997954,0.997768,0.002046,Yes
+57302a3aa23a5019007fcecf,Thousands of madrasahs spawned what organization?,False,True,The Taliban.,False,1.0,1.0,0,0.575015,0.454569,0.877122,0.876961,0.122855,Yes
+5a668b33f038b7001ab0bf92,How many missles were at the nuclear test site?,True,False,I don't know,True,,,0,0.385664,0.002702,0.005544,0.005544,0.99445,No
+5728f50baf94a219006a9e58,Why would one want to give more punishment?,False,False,I don't know,True,,,1,0.597737,0.004916,0.365725,0.365354,0.633632,No
+5a668632f038b7001ab0bf44,Why do anarchists want to accept punishment?,True,False,I don't know,True,,,0,0.677834,0.018912,0.043904,0.0439,0.956012,No
+570d391fb3d812140066d577,In what direction does the mountain system extend?,False,False,I don't know,True,,,0,0.554927,0.043815,0.265822,0.265739,0.73395,No
+5acfee4777cf76001a68655f, What did the Taliban want to subject a small part of the country to?,True,False,"""an idealized and systematized version of conservative tribal village customs""",False,,,1,0.533566,0.232788,1.0,0.046357,0.0,Cons
+571c4132dd7acb1400e4c0b4,What effect did breathing Priestley's discovered gas have on the experiment's mouse?,False,True,A mouse was more active and lived longer while breathing it.,False,0.0,0.888888888888889,1,0.693416,0.003434,0.769748,0.769679,0.230231,Yes
+5a665338846392001a1e1acb,When do banks believe civil disobedience is justified?,True,False,"None, according to passage [1].",False,,,0,0.624364,0.001673,0.076239,0.075876,0.919365,No
+5730040f947a6a140053cf50,What Egyptian president jailed thousands of members of the Brotherhood?,False,True,Gamal Abdul Nasser,False,1.0,1.0,1,0.655851,0.141205,0.850485,0.748891,0.131655,Yes
+5a82237d31013a001a335246,How many students did Charles William Eliot teach throughout his tenure at Harvard?,True,False,I don't know,True,,,1,0.573899,0.005422,0.052543,0.052527,0.947179,No
+573027d6a23a5019007fcea1,What did the NIF try to unify Islamist opposition against?,False,True,the American attack on Iraq in the 1991 Gulf War.,False,0.0,0.6666666666666666,0,0.574603,0.71998,0.824786,0.824675,0.17519,Yes
+5a2c3595bfd06b001a5aea61,How many television and radio channels did the digital service get rid of?,True,False,I don't know,True,,,1,0.506604,0.001046,0.039712,0.039647,0.958712,No
+571c83f3dd7acb1400e4c0d9,What is the bond order of dioxygen molecules?,False,True,Two.,False,1.0,1.0,1,0.633284,0.971647,0.972148,0.972127,0.027852,Yes
+5ad252e6d7d075001a428d0e,What can reduce density of O2 in eutrophic water bodies?,True,False,The decay of organisms and other biomaterials.,False,,,1,0.726302,0.798684,0.955709,0.954467,0.044234,Yes
+57097141200fba1400367ffc,What was the one linear HD channel Virgin Media carried from November 2006 to July 2009?,False,True,BBC HD,False,1.0,1.0,0,0.803867,0.063753,0.908384,0.445455,0.044927,BBC
+5acfee0a77cf76001a686552,"Unsurprisingly, the mujahideen's victory with the Soviets in the 1980s succeeded to produce what?",True,False,justice and prosperity,False,,,0,0.619471,0.000652,0.182736,0.182691,0.817064,No
+5727c69d3acd2414000dec15,What was the trend of female student population from 1970s and deyond?,False,True,"Following the merger of Harvard and Radcliffe admissions in 1977, the proportion of female undergraduates steadily increased.",False,0.0,0.4827586206896552,1,0.551989,0.007248,0.043787,0.043781,0.956088,No
+5ad24ff3d7d075001a428ca4,What is the most abundant mass element in the Earth's biosphere? ,True,False,Oxygen,False,,,1,0.674481,0.039601,0.903725,0.903685,0.09627,Yes
+5727aec03acd2414000de992,What is the size of the school's endowment?,False,True,$37.6 billion,False,1.0,1.0,0,0.500487,0.349297,0.85244,0.851111,0.14733,Yes
+5a82001531013a001a3350a4,What profession did many graduates of Cambridge become in 1643?,True,False,clergymen,False,,,1,0.601432,0.005211,0.863114,0.862605,0.136806,Yes
+57302ad804bcaa1900d772b1,What was Zia-ul-Haq's official state ideology?,False,True,Islamism,False,1.0,1.0,1,0.686378,0.012111,0.998802,0.998505,0.001198,Yes
+5acfec9277cf76001a686506, What did al-Gama'a al-Islamiyya use to not get its way?,True,False,Violence,False,,,1,0.586684,0.00274,0.333859,0.319412,0.637314,No
+571cc5c45efbb31900334dde,When did O2 begin to acculturate in the atmosphere?,False,False,I don't know,True,,,1,0.624526,0.008113,0.033638,0.033635,0.966289,No
+5ad258b4d7d075001a428ddb,What is formula for the reactive oxygen ion?,True,False,O− 2,False,,,0,0.524546,0.0172,0.56715,0.56574,0.431774,Yes
+5727cd0f4b864d1900163d74,What additional benefits are there to surrounding community of expansion?,False,False,I don't know,True,,,0,0.37088,0.001943,0.4963,0.496133,0.50353,No
+5ad258b4d7d075001a428ddd,What began to accumulate 5.2 billion years ago?,True,False,I don't know,True,,,1,0.444247,0.005078,0.114906,0.114894,0.885003,No
+571c3a685efbb31900334db2,What is the atomic number of the element oxygen?,False,True,8,False,1.0,1.0,1,0.700839,0.020294,0.990404,0.990399,0.009596,Yes
+5a66a55af038b7001ab0c07e,Who decides if a law is moral?,True,False,The individual is the final judge of right and wrong.,False,,,0,0.428548,0.050554,0.07596,0.075956,0.923991,No
+5728202c4b864d19001644ef,Revolutionary civil disobedience towards culture is highlighted by example of who? ,False,True,Hungarians,False,0.0,0.0,0,0.68406,0.005556,0.136348,0.133315,0.844444,No
+5a637a8868151a001a922307,How many miners died from racism violence in 1854?,True,False,I don't know,True,,,1,0.53279,0.019953,0.033814,0.033812,0.966135,No
+572ff932a23a5019007fcbd9,What do progressive moderates of Islam seek to separate?,False,True,religion from politics,False,1.0,1.0,1,0.572936,0.019079,1.0,0.000954,0.0,Rel
+5ad24ce8d7d075001a428c0f,What was discovered in 2006 in regard to O4?,True,False,"It was proven in 2006 that this phase, created by pressurizing O 2 to 20 GPa, is in fact a rhombohedral O 8 cluster.",False,,,0,0.557856,0.04847,0.948057,0.948013,0.05194,Yes
+57282dfb4b864d190016466a,Name the other way that the Plowshares organization temporarily closed?,False,True,using sickles,False,0.0,0.4,1,0.471332,0.011747,0.563481,0.133124,0.103129,Using
+5acfee8977cf76001a686566,When was the regime in Pakistan accepted by General Zia-ul-Haq?,True,False,I don't know,True,,,1,0.724262,0.000879,0.066829,0.066806,0.932848,No
+573028fa04bcaa1900d7728a,When did the Democratic Republic of Afghanistan collapse?,False,True,In 1992.,False,0.0,0.6666666666666666,0,0.702373,0.094679,0.949906,0.762622,0.040218,Yes
+5ad265efd7d075001a4291d3,What is the partial pressure of O in breathing gas?,True,False,30 kPa.,False,,,1,0.637217,0.73496,0.862501,0.853516,0.136067,Yes
+5727d1c93acd2414000ded41,Why did Harvard end its early admission program?,False,True,because it was believed to disadvantage low-income and under-represented minority applicants.,False,0.0,0.8421052631578948,1,0.639816,0.002507,0.724678,0.724634,0.275305,Yes
+5a2ed42fa83784001a7d24f8,What was one of the allies of Russia in the Great Northern War?,True,False,I don't know,True,,,0,0.391769,0.001999,0.05892,0.058912,0.940945,No
+57264fe65951b619008f6fa3,What is thought to have happened to the y. pestis that caused the black death?,False,True,may no longer exist.,False,1.0,1.0,1,0.669019,0.018417,0.127045,0.127036,0.872896,No
+5a82325231013a001a3352bb,How much did students pay in total to go to Harvard in 2007?,True,False,$0,False,,,1,0.700978,0.102272,0.154563,0.154553,0.845385,No
+5728ec6a4b864d19001650ae,What type of sentences were the protesters given?,False,True,suspended,False,1.0,1.0,1,0.518354,0.00767,0.694485,0.549832,0.24188,Yes
+5a82325231013a001a3352b9,"What did families with incomes below $38,000 pay for tuition in 2009?",True,False,I don't know,True,,,1,0.615976,0.075908,0.029068,0.029067,0.970901,No
+5727d9c43acd2414000dee17,Starting in what year has Harvard topped the Academic Rankings of World Universities?,False,True,2003,False,1.0,1.0,1,0.800714,0.059881,0.826847,0.825255,0.172819,Yes
+5a666b43846392001a1e1c11,What happened to George Carlin after he sent the e-mail?,True,False,I don't know,True,,,1,0.347366,0.000883,0.00448,0.004479,0.995484,No
+571ce6655efbb31900334e38,What percentage of oxygen is usually supplied by a medical mask?,False,True,30%,False,0.0,0.0,1,0.673639,0.038602,0.597394,0.591614,0.398711,Yes
+5ad21ebdd7d075001a42848a,Who coined the name oxygen in 1774?,True,False,I don't know,True,,,0,0.723396,0.025514,0.011248,0.011248,0.988713,No
+570d30fdfed7b91900d45ce3,What is the weather type of Mallee and upper Wimmera?,False,True,Semi-desert,False,0.0,0.0,1,0.569718,0.07337,0.726754,0.726727,0.273236,Yes
+5a2c0fb8bfd06b001a5ae9bc,When did BSkyB decide to stop giving away free digiboxes?,True,False,May 1999,False,,,1,0.664552,0.004353,0.092372,0.092197,0.905906,No
+5728eb1a3acd2414000e01c6,Why is the need for acceptance of punishment needed?,False,True,I don't know,True,0.0,0.0,1,0.627807,0.010857,0.346039,0.345597,0.653127,No
+5a8257efe60761001a2eb1d3,What political scientist is one of the founders of the theory of neoliberalism?,True,False,I don't know,True,,,0,0.494903,0.005501,0.034703,0.034693,0.965015,No
+572ff626947a6a140053ce90,What goal does Islamism have when it comes to society and government?,False,True,the reordering of government and society in accordance with the Shari'a.,False,1.0,1.0,1,0.629825,0.699636,0.98836,0.988225,0.011639,Yes
+5acfe69177cf76001a6863c0, What did the non-Salafi movement put emphasis on?,True,False,"""sharia rather than the building of Islamic institutions""",False,,,0,0.508984,0.012601,0.168785,0.034123,0.168045,Non
+570d32e4fed7b91900d45d03,"Since students do not pay tuition, what do they have to pay for schooling in Victoria?",False,True,Some extra costs.,False,1.0,1.0,1,0.649463,0.005123,0.827204,0.574884,0.120089,Yes
+5a2ebaada83784001a7d2441,What was one of the countries that had isolated alpine villages?,True,False,Austria,False,,,1,0.34685,0.003971,0.431501,0.430541,0.567234,No
+570961aa200fba1400367f15,Who was the chief executive officer when the service began?,False,False,Warner Sinback,False,,,1,0.377844,0.00095,0.096339,0.096324,0.903516,No
+5a2c07d5bfd06b001a5ae97f,Sky UK Limited is now known by what name?,True,False,Sky UK Limited,False,,,1,0.780845,0.013955,0.632688,0.631141,0.366415,Yes
+571c9348dd7acb1400e4c115,In what year did Dewar experiment on liquid oxygen?,False,True,1891,False,1.0,1.0,1,0.688404,0.512314,0.065973,0.06596,0.933837,No
+5ad25bf3d7d075001a428e96,What involves delivering a gas stream that is 9% to 93% O2?,True,False,"passing a stream of clean, dry air",False,,,1,0.602038,0.004059,0.81504,0.812672,0.184423,Yes
+572ffc99947a6a140053cefa,How was Sadat rewarded by the Islamists for his attempts to bring Egypt into modern times and civilization?,False,True,In tacit exchange for political support in his struggle against leftists.,False,0.0,0.0,0,0.718714,0.004225,0.249595,0.249549,0.75027,No
+5a2ed354a83784001a7d24ee,How many people lived in Oslo at the start of the plague outbreak in 1654?,True,False,I don't know,True,,,1,0.742419,0.025688,0.026901,0.026901,0.973082,No
+57302700a23a5019007fce8b,What organization did General Gaafar al-Nimeiry invite members of to serve in his government?,False,True,General Gaafar al-Nimeiry invited members of the National Islamic Front to serve in his government.,False,0.0,0.35294117647058826,0,0.609525,0.981866,0.85815,0.632559,0.104561,Yes
+5acfecc577cf76001a686511, What organization is devoted to Jihad against Iraq?,True,False,Jamaat al-Tawhid wal-Jihad,False,,,0,0.679044,0.001163,0.326208,0.307821,0.635813,No
+5730088e947a6a140053cfaf,Who was it essential to Islam to imitate?,False,True,the Prophet Mohammad,False,1.0,1.0,1,0.526407,0.214345,0.866034,0.864719,0.133763,Yes
+5a63969068151a001a9223ab,Of what mountain system are the Omeo Alps a part?,True,False,I don't know,True,,,0,0.440894,0.00391,0.082707,0.082704,0.917255,No
+5727e0474b864d1900163f08,What tv host and writer went to Harvard?,False,False,I don't know,True,,,1,0.44646,0.001384,0.005026,0.005026,0.994855,No
+5a664314c2b11c001a425edc,Why does Sophocles defy Creon in the play?,True,False,She must obey her conscience rather than human law.,False,,,0,0.497172,0.109859,0.169656,0.169638,0.830257,No
+570d4a6bfed7b91900d45e16,Where was the location of the colonial government that administered the new colony?,False,True,Sydney.,False,1.0,1.0,1,0.508987,0.01941,0.725341,0.716992,0.271498,Yes
+5acfee8977cf76001a686569, What was Zia-ul-Haq supported for using Islamization to legitimize?,True,False,his means of seizing power,False,,,1,0.732439,0.003228,0.188831,0.188795,0.811015,No
+57271f125951b619008f8635,Sophocles demonstrated civil disobedience in a play that was called?,False,True,Antigone,False,1.0,1.0,1,0.613138,0.982015,0.568013,0.566923,0.431158,Yes
+5acfedc577cf76001a686549, Where was the FLIS formed?,True,False,I don't know,True,,,1,0.385661,0.002039,0.010839,0.010837,0.988931,No
+57264684708984140094c124,How did the black death make it to the Mediterranean and Europe?,False,True,via Oriental rat fleas living on the black rats that were regular passengers on merchant ships.,False,0.0,0.23529411764705882,1,0.699525,0.003068,0.924382,0.924333,0.075614,Yes
+5a2ecd6da83784001a7d24ac,In what year did the clergy enter England?,True,False,I don't know,True,,,0,0.46287,0.001443,0.021321,0.02132,0.978622,No
+571cde695efbb31900334e19,"Besides fats, fatty acids, and amino acids,what other organic compounds contain oxygen?",False,True,alcohols,False,0.0,0.0,1,0.72794,0.067312,0.963249,0.963084,0.036745,Yes
+5a6391c268151a001a92238d,"Besides cultural events, what other television programs does Victoria have?",True,False,I don't know,True,,,0,0.500555,0.001217,0.005647,0.005647,0.994342,No
+570d4606b3d812140066d61b,What percentage of Australia's dairy cattle are found in Victoria?,False,True,60%,False,1.0,1.0,0,0.644135,0.010888,0.995709,0.995704,0.004291,Yes
+5acfe95877cf76001a686443, Where did Maududi exert the least impact?,True,False,I don't know,True,,,1,0.467582,0.001052,0.182357,0.164371,0.736999,No
+571ccd9b5efbb31900334dfc,How much is the sieve method of gas production used?,False,True,90% to 93%,False,0.0,0.0,0,0.458082,0.006096,0.097322,0.097315,0.902619,No
+5acfe78477cf76001a6863ea,What did the non-Afghan veterans returning home not have in addition to their prestige?,True,False,"experience, ideology, and weapons",False,,,0,0.454684,0.002871,0.740864,0.07229,0.025285,Experience
+571cebc05efbb31900334e4a,"Rather than the fuel, what is oxygen to a fire?",False,True,the oxidant,False,1.0,1.0,0,0.660658,0.342828,0.969488,0.968906,0.030493,Yes
+5a2c0c2fbfd06b001a5ae99e,How much did Sky bid to lose the 4 broadcast packages?,True,False,£1.3bn,False,,,0,0.615428,0.025821,0.221293,0.221278,0.778653,No
+5728d6f02ca10214002da910,How has civil disobedience evolved in current times?,False,True,"It has become a code-word describing the activities of muggers, arsonists, draft evaders, campaign hecklers, campus militants, anti-war demonstrators, juvenile delinquents and political assassins.",False,0.0,0.5333333333333333,0,0.60967,0.904362,0.180439,0.180071,0.817888,No
+5a2c0c2fbfd06b001a5ae99f,What channel was never dropped from Sky?,True,False,I don't know,True,,,1,0.575945,0.000809,0.044259,0.044217,0.954842,No
+570960cf200fba1400367f05,What kind of service is the SkyDrive Service?,False,True,Cloud storage service,False,1.0,1.0,0,0.608736,0.003796,0.203601,0.199643,0.780918,No
+5ad265efd7d075001a4291d2,What measures at 1.4 kPa?,True,False,I don't know,True,,,1,0.419724,0.003643,0.0401,0.040092,0.959721,No
+57271f125951b619008f8637,What is the name of the current King of Thebes in the play?,False,True,I don't know,True,0.0,0.0,1,0.536486,0.003907,0.008722,0.008722,0.991237,No
+5acfec5577cf76001a686500,Who wrote a pamphlet outlining the non-radical ideas of the extremists?,True,False,Muhammad Abd al-Salaam Farag,False,,,1,0.529947,0.101592,0.2328,0.231423,0.762664,No
+57264f18f1498d1400e8dbaf,What strains of y. pestis were found in the mass graves?,False,True,Y. p. orientalis and Y. p. medievalis,False,1.0,1.0,1,0.648687,0.032326,0.871566,0.86887,0.128037,Yes
+5a2c3d73bfd06b001a5aea8b,When was NTL Telewest rebranded from Virgin Media?,True,False,2007,False,,,0,0.657786,0.049261,0.127648,0.127517,0.871454,No
+573020f7b2c2fd14005688fa,When did Hamas drive the PLO out of Gaza?,False,True,2007,False,1.0,1.0,1,0.674913,0.044528,0.957651,0.836567,0.036995,Yes
+5a2c3efbbfd06b001a5aea97,When were basic channels first introduced by BSkyB?,True,False,1993,False,,,0,0.724952,0.003041,0.101953,0.101935,0.897884,No
+570d44abb3d812140066d5fd,By August 2010 how many public schools did Victoria have?,False,True,"1,548",False,1.0,1.0,0,0.742724,0.471091,0.995786,0.995737,0.004214,Yes
+5a2eca47a83784001a7d2484,What scientific journal in France published a prior analysis of the Black Death?,True,False,PLoS Pathogens,False,,,1,0.611612,0.062205,0.067706,0.067469,0.92903,No
+5727aeac3acd2414000de988,How many individual libraries make up the main school library?,False,True,I don't know,True,0.0,0.0,0,0.575293,0.004691,0.074771,0.073669,0.9116,No
+5a2c0a5abfd06b001a5ae995, Who never saw highlights of most of the matches?,True,False,The BBC.,False,,,0,0.248261,0.001438,0.412134,0.304584,0.434458,No
+57097141200fba1400367ffa,what was NTL Telewest re-branded to in 2007?,False,True,Virgin Media,False,1.0,1.0,0,0.507578,0.051045,0.994926,0.813829,0.00415,Yes
+5a664447c2b11c001a425eee,What theme does Ghandi begin The Mask of Anarchy with?,True,False,The Mask of Anarchy,False,,,0,0.376733,0.00786,0.240798,0.240563,0.758461,No
+57264684708984140094c127,For how long did the plague stick around?,False,True,25 times,False,0.0,0.0,0,0.652553,0.009368,0.539679,0.539639,0.460286,Yes
+5a66978af038b7001ab0c02b,What plea was entered in the case the US v. Dougherty?,True,False,I don't know,True,,,0,0.516853,0.041813,0.030338,0.030331,0.969441,No
+573004bf947a6a140053cf58,The Brotherhood was the only opposition group in Egypt able to do what during elections?,False,True,field candidates,False,1.0,1.0,1,0.68336,0.002291,0.922135,0.92115,0.077782,Yes
+5a638ffe68151a001a922385,When will Ford start building electric cars?,True,False,I don't know,True,,,1,0.445253,0.001137,0.005034,0.005034,0.994963,No
+57302a3aa23a5019007fced1,The Taliban was so different from other moments that they could be more accurately described as being what?,False,True,Islamic fundamentalist or neofundamentalist.,False,1.0,1.0,1,0.523227,0.992249,0.900719,0.898906,0.099081,Yes
+5a2ed354a83784001a7d24f0,Who did Italy fight during the Thirty Years War?,True,False,I don't know,True,,,0,0.398261,0.002607,0.002915,0.002915,0.99708,No
+570d3468b3d812140066d544,When has Toyota said it will close its Victoria plant?,False,True,2017,False,1.0,1.0,1,0.682559,0.737869,0.83054,0.77234,0.157585,Yes
+5a665002846392001a1e1ab6,What group promotes using conflict to decide cases?,True,False,physician,False,,,0,0.423807,0.029537,0.382984,0.382445,0.616147,No
+57264b3edd62a815002e80ab,Who was the medical report written for?,False,True,The king of France.,False,1.0,1.0,0,0.464663,0.021017,0.871903,0.190967,0.028056,King
+5a2ecbe9a83784001a7d2497,What was Schuenemann's first name?,True,False,I don't know,True,,,0,0.32592,0.003175,0.008392,0.008392,0.991565,No
+570961aa200fba1400367f18,What platform caused BSkyB to end their analogue service?,False,True,The launch and expansion of the Sky Digital platform.,False,0.0,0.6,0,0.710496,0.004076,0.526889,0.526763,0.472997,Yes
+5a2c116ebfd06b001a5ae9c3,What was the percentage of households BSkyB never reached?,True,False,36%,False,,,1,0.617806,0.043332,0.518041,0.517873,0.481803,Yes
+5728d4c03acd2414000dffa2,What does civil disobedience protest against?,False,False,a constitutional defect,False,,,1,0.68216,0.593774,0.575965,0.571141,0.420484,Yes
+5ad22b87d7d075001a428602,What was a first clue that the phlogiston theory was correct?,True,False,I don't know,True,,,0,0.47674,0.00155,0.007678,0.007678,0.992285,No
+571a53d410f8ca1400304fe7,Oxygen exists in the atmosphere by way of what?,False,True,diatomic,False,0.0,0.0,1,0.690772,0.01052,0.911947,0.911833,0.088042,Yes
+5acfee8977cf76001a686568, What was Zia-ul-Haq's non-official state ideology?,True,False,Islamism,False,,,1,0.685804,0.034868,0.065867,0.06275,0.889935,No
+570d529fb3d812140066d6bd,On where are most tourist attractions focused in Victoria?,False,True,Most of these events are centred on Melbourne,False,0.0,0.2222222222222222,0,0.628775,0.695284,0.956841,0.954762,0.043065,Yes
+5acfedc577cf76001a68654a, When was the FLIS founded?,True,False,I don't know,True,,,1,0.365726,0.002829,0.01056,0.01056,0.989398,No
+570d2d68fed7b91900d45cbd,How much of Victoria's farmland grows hay?,False,True,"6,000 square kilometres (2,300 sq mi)",False,0.0,0.6666666666666666,1,0.661625,0.191012,0.728126,0.72751,0.271645,Yes
+5acfe73c77cf76001a6863d3, What does a writer for the International Crisis Group think the concept of political Islam is not a creation of?,True,False,Americans.,False,,,0,0.697542,0.008755,0.657783,0.65522,0.340883,Yes
+57097d63ed30961900e841fd,Does the new deal include Video on demand and High Definition?,False,True,I don't know,True,0.0,0.0,0,0.57154,0.043466,0.065577,0.065575,0.934401,No
+5a820c4931013a001a335145,How many acres of land is the State House situated on?,True,False,I don't know.,True,,,1,0.363293,0.002375,0.021516,0.021513,0.978328,No
+5727d6faff5b5019007d969b,How many total volumes are in the Harvard library system?,False,True,18 million,False,1.0,1.0,0,0.666378,0.037473,0.665396,0.664199,0.334002,Yes
+5a2c08aebfd06b001a5ae98a,Who is the UK's smallest digital subscription television company?,True,False,I don't know,True,,,0,0.563319,0.000756,0.00829,0.00829,0.991703,No
+571cca4add7acb1400e4c151,During which eon did free oxygen begin appearing in quantity?,False,True,Paleoproterozoic eon,False,1.0,1.0,1,0.680459,0.479334,0.938729,0.938586,0.061261,Yes
+5a8257efe60761001a2eb1d2,What British citizen stands with and supports liberal democrats?,True,False,I don't know,True,,,0,0.442921,0.002868,0.221005,0.22072,0.777991,No
+572ff760b2c2fd140056867a,What do radical Islamist organizations reject entirely?,False,True,democracy,False,1.0,1.0,1,0.594883,0.127044,0.968111,0.964404,0.031766,Yes
+5a2ec77ba83784001a7d2464,In what year did Alexandre Yersin discover the Yersinia pestis?,True,False,I don't know,True,,,1,0.65081,0.003489,0.020748,0.020747,0.979215,No
+5728df634b864d1900164fe2,What type of civil disobedience is commonly accepted?,False,True,Non-violent.,False,1.0,1.0,0,0.697044,0.047433,0.549973,0.429237,0.351232,Yes
+5a66893ff038b7001ab0bf75,What is a no contest plea the same as?,True,False,A plea of no contest.,False,,,1,0.51683,0.081808,0.781533,0.677731,0.18945,Yes
+571a4ead10f8ca1400304fe0,Philo of Byzantium ____ surmised that air converted to fire,False,True,that parts of the air in the vessel were converted into the classical element fire,False,0.0,0.0,1,0.689964,0.002221,0.849722,0.849243,0.150194,Yes
+5ad25d05d7d075001a428ed3,What do oxoacids evolve from?,True,False,I don't know,True,,,0,0.466173,0.003578,0.013886,0.013886,0.98609,No
+5727d6faff5b5019007d969d,"Where are America's oldest collection of maps, gazettes, and atlases housed?",False,True,Pusey Library.,False,1.0,1.0,1,0.559993,0.814602,0.990895,0.990745,0.009103,Yes
+5a823a7731013a001a33530b,What event does the Oxford-Cambridge rivalry culminate in?,True,False,the oldest continuous international amateur competition in the world.,False,,,0,0.537076,0.072444,0.433451,0.433006,0.565968,No
+571ccfbadd7acb1400e4c165,What does the electrolysis of water produce?,False,True,Oxygen gas,False,1.0,1.0,0,0.496384,0.049809,0.862931,0.862836,0.137054,Yes
+5a664612c2b11c001a425f0a,What had happened to Vice President Agnew's status in modern times?,True,False,become utterly debased,False,,,0,0.369968,0.078457,0.022043,0.021973,0.974846,No
+573010fab2c2fd14005687da,Where did a bloody civil war break out?,False,False,The Skirmish of the Brick Church,False,,,0,0.398141,0.006586,0.311489,0.30318,0.670143,No
+5a63981168151a001a9223b6,What entity is sponsored by V/Line in the Olympics?,True,False,I don't know,True,,,1,0.329963,0.002088,0.01793,0.017928,0.981963,No
+5726509bdd62a815002e815e,Who discussed Twigg's study in 2002?,False,True,"Samuel K. Cohn, Jr.",False,1.0,1.0,1,0.412738,0.041704,0.585451,0.331768,0.23492,Sam
+5a8235a931013a001a3352da,What is the status of the Harvard University Archives with undergraduates?,True,False,I don't know,True,,,0,0.562103,0.001672,0.055759,0.055755,0.944177,No
+570967c4ed30961900e840ba,When was Sky Digital launched?,False,True,1 October 1998,False,0.0,0.5,0,0.647701,0.007788,0.9913,0.991242,0.0087,Yes
+5a2c36c4bfd06b001a5aea6b,What band is fitted in the middle of the satellite dish?,True,False,9.75/10.600 GHz,False,,,1,0.440682,0.010006,0.103196,0.102547,0.891163,No
+57280f974b864d1900164373,When would a person be considered to be excising a constitutional impasse?,False,False,I don't know,True,,,0,0.412612,0.005784,0.097403,0.097396,0.902524,No
+5ad21ebdd7d075001a428489,When did Joseph Scheele discover oxygen?,True,False,I don't know,True,,,0,0.597926,0.005142,0.012617,0.012617,0.987358,No
+5728dddc2ca10214002da9d6,What book of the Bible discusses civil disobedience?,False,True,The Book of Exodus.,False,1.0,1.0,1,0.61444,0.115655,0.840372,0.815822,0.154965,Yes
+5a665002846392001a1e1ab3,What two public agencies conflict under the defnintion of civil disobedience?,True,False,two public agencies,False,,,1,0.624303,0.951082,0.361399,0.360927,0.637766,No
+570d4e6cb3d812140066d670,Who is the current Premier of Victoria?,False,True,Daniel Andrews.,False,1.0,1.0,1,0.699144,0.945937,0.99426,0.994234,0.005739,Yes
+5a6683d5f038b7001ab0bf21,What does someone diagnosed as a maniac need to decide  when dealing with police?,True,False,treat,False,,,0,0.366738,0.096302,0.382567,0.382483,0.617299,No
+573027d6a23a5019007fce9e,How did the party overthrow the elected government in 1989?,False,True,with the help of the military.,False,1.0,1.0,1,0.489086,0.671254,0.904825,0.900684,0.094739,Yes
+5a638a2468151a001a92234e,What government set standards do only select schools have to meet?,True,False,government-set curriculum standards,False,,,1,0.526818,0.005835,0.903128,0.902344,0.096788,Yes
+57096e1ced30961900e84105,Who was given the highlights of most of the matches?,False,True,The BBC.,False,1.0,1.0,0,0.276308,0.075987,0.992857,0.986281,0.007096,Yes
+5a2ec55da83784001a7d245b,In what city did the king of France live?,True,False,Paris,False,,,1,0.45744,0.002138,0.008969,0.008928,0.98648,No
+570d2556fed7b91900d45c47,Where is the Asian influence strongest in Victoria?,False,True,I don't know,True,0.0,0.0,1,0.414069,0.003866,0.037706,0.037705,0.962254,No
+5acfefcc77cf76001a6865ad,The perceived British policy of being hands off of its Muslim population has resulted in what derogatory term for France?,True,False,Londonistan,False,,,0,0.461615,0.003864,0.358821,0.358713,0.640985,No
+570d2556fed7b91900d45c49,Where was the 1857 riot?,False,True,Buckland Valley.,False,1.0,1.0,1,0.559384,0.023358,0.904902,0.890775,0.093613,Yes
+5a2ec82fa83784001a7d246d,When was Francis Aidan Gasquet born?,True,False,I don't know,True,,,0,0.395555,0.002811,0.014563,0.014563,0.985422,No
+5728202c4b864d19001644ec,What is it called when there is an active attempt to overthrow a government or belief system?,False,False,Ideological struggle,False,,,0,0.479716,0.011471,0.977879,0.965163,0.021833,Yes
+5a82237d31013a001a335243,When did The Harvard Crimson publish its first issue?,True,False,I don't know,True,,,0,0.527836,0.003286,0.091008,0.090991,0.908827,No
+571cbe35dd7acb1400e4c13e,From where would scientists like measure vegetation radiance?,False,True,from a satellite platform,False,0.0,0.8,1,0.647232,0.019748,0.889395,0.864744,0.10754,Yes
+5a2ebb5fa83784001a7d2448,Where did the residents of Antioch flee to due to the plague?,True,False,The north.,False,,,0,0.676491,0.368298,0.79539,0.760617,0.195665,Yes
+5730126ba23a5019007fcd0a,When did the Egyptian Islamic Jihad assassinate Anwar Sadat?,False,True,1981.,False,1.0,1.0,1,0.759962,0.007218,0.778323,0.777656,0.221487,Yes
+5a82370631013a001a3352e3,Who designed the Fogg Museum of Art?,True,False,Le Corbusier,False,,,0,0.547038,0.489335,0.0695,0.069272,0.927436,No
+5728e07e3acd2414000e00e9,What is a simple form of civil disobedience?,False,True,Non-revolutionary civil disobedience.,False,1.0,1.0,0,0.733506,0.910034,0.966844,0.81104,0.027813,Yes
+5a637f8768151a001a922319,How many representatives does each state have?,True,False,I don't know,True,,,0,0.439799,0.128715,0.049735,0.049711,0.949793,No
+572ffc99947a6a140053cef9,When did the so called gentlemen's agreement between Sadat and the Islamists break down?,False,True,1975,False,1.0,1.0,1,0.57711,0.006407,0.888104,0.875638,0.110326,Yes
+5acfeba077cf76001a6864c8, Whose puppet did Islamists support the Saudi regime of being?,True,False,the west,False,,,1,0.678429,0.033514,0.741137,0.741112,0.258854,Yes
+570d4c3bfed7b91900d45e32,What was the incident over taxes at Ballarat called?,False,True,The Eureka Stockade.,False,1.0,1.0,0,0.52737,0.879308,0.99572,0.99402,0.004273,Yes
+5acfe69177cf76001a6863be,What exists between fundamentalist Islamism and non-reformist Islamism?,True,False,"The ""vanguard of change and Islamic reform""",False,,,1,0.552022,0.112626,0.505026,0.467303,0.458001,Yes
+57096b66200fba1400367fa7,When did BSkyB announce it's intention to replace it's free-to-air digital channels?,False,True,8 February 2007,False,1.0,1.0,1,0.809718,0.034705,0.962556,0.934927,0.03637,Yes
+5acfebe477cf76001a6864d7,Where did American troops remain stationed after Saddam's win?,True,False,American troops remained stationed in the kingdom.,False,,,1,0.387346,0.100452,0.620004,0.42872,0.262759,Yes
+57264684708984140094c125,How much of the European population did the black death kill?,False,True,30–60%,False,1.0,1.0,1,0.707049,0.137597,0.916756,0.916711,0.08324,Yes
+5a2eb95ca83784001a7d2429,In what year did plague disease spread to Central Asia?,True,False,1338-39,False,,,0,0.767538,0.005546,0.439514,0.439409,0.560352,No
+5728e5224b864d1900165035,What type of goals are usually done skirting the law?,False,False,I don't know,True,,,1,0.467165,0.003193,0.384922,0.384464,0.614346,No
+5ad254a5d7d075001a428d25,What is oxygen-16 the lighter one of?,True,False,I don't know,True,,,0,0.609762,0.008198,0.267868,0.264282,0.722331,No
+570d2d68fed7b91900d45cbc,What percentage of farmland grows wheat?,False,True,More than 50%,False,0.0,0.5,0,0.557301,0.018425,0.441178,0.4409,0.558469,No
+5acfe5ce77cf76001a6863ae, What is the goal of non-Islamist groups like Hezbollah and Hamas?,True,False,abolish the state of Israel,False,,,1,0.618496,0.018128,0.068495,0.068485,0.931365,No
+570d30fdfed7b91900d45ce7,When was the heatwave in which Hopetoun recorded its highest temperature?,False,True,2009,False,1.0,1.0,0,0.546289,0.128117,0.536948,0.536856,0.462973,Yes
+5a8225de31013a001a335262,What was erected in South Africa by Duke Kent-Brown to protest Harvard?,True,False,I don't know,True,,,1,0.615609,0.001196,0.05118,0.051173,0.948701,No
+5728202c4b864d19001644ee,The Hungarians performed this civil disobedience under the direction of what person?,False,True,Ferenc Deák,False,1.0,1.0,0,0.579745,0.003697,0.076944,0.076928,0.922875,No
+5a638d2768151a001a922372,How many tonnes of potatoes does Victoria produce?,True,False,I don't know,True,,,1,0.589625,0.002474,0.003951,0.003951,0.996025,No
+572726c9708984140094da7e,What person argues that civil disobedience is used to describe everything?,False,True,Marshall Cohen,False,1.0,1.0,1,0.706065,0.101547,0.806568,0.194976,0.046759,Mar
+5acfe95877cf76001a686442,When did Maududi leave the Jamaat-e-Islami party?,True,False,1972,False,,,0,0.691276,0.00389,0.089729,0.08957,0.908658,No
+570d2d68fed7b91900d45cbf,How many tonnes of tomatoes does Victoria produce?,False,True,"121,200",False,1.0,1.0,1,0.624784,0.007134,0.959961,0.959834,0.040034,Yes
+5a82001531013a001a3350a1,What group was trained at Cambridge in 1643?,True,False,Leaders in the colony had attended the University of Cambridge.,False,,,1,0.554026,0.003181,0.929954,0.924057,0.069602,Yes
+57094ca7efce8f15003a7dda,What replaced the Sky+Box?,False,True,The Sky+ Box was limited to the standard Sky Box to Multiroom upgrade only.,False,0.0,0.14285714285714285,1,0.627815,0.001268,0.56106,0.554398,0.433728,Yes
+5acfedc577cf76001a68654b, One of FIS' agenda items was to force men to start doing what?,True,False,stay home.,False,,,0,0.342437,0.007152,0.87801,0.812169,0.112842,Yes
+571c7abfdd7acb1400e4c0ba,What early Greek wrote about experiments on air and combustion?,False,True,Philo of Byzantium.,False,1.0,1.0,0,0.760455,0.960324,0.967063,0.965019,0.032868,Yes
+5a2c40b8bfd06b001a5aea9f,What were local court proceedings being held about?,True,False,illegal occupation of the Seabrook Station Nuclear Power Plant,False,,,1,0.391688,0.030942,0.258034,0.257811,0.741327,No
+572654e2708984140094c2b8,What did Biraben say about the plague in Europe?,False,True,"According to Biraben, the plague was present somewhere in Europe in every year between 1346 and 1671.",False,0.0,0.896551724137931,1,0.606958,0.360635,0.979704,0.979676,0.020296,Yes
+5a2ed354a83784001a7d24ef,What percentage of Venice residents died of the plague in 1361?,True,False,22%,False,,,0,0.719264,0.09142,0.399808,0.399506,0.599739,No
+57094ca7efce8f15003a7dd8,WHat allows customers to get Sky+ functions if they do not subscribe to BSkyB's channels?,False,True,A monthly fee.,False,1.0,1.0,0,0.799282,0.002432,0.526008,0.525969,0.473957,Yes
+5acff00c77cf76001a6865b7, What position in the government was Robert Gates fired from?,True,False,I don't know,True,,,0,0.411176,0.044831,0.046978,0.046785,0.949104,No
+570960cf200fba1400367f01,"when did the English High court find Microsoft's use of the term ""SkyDrive"" infringed on Sky's right?",False,True,In July 2013.,False,1.0,1.0,0,0.776448,0.453211,0.957413,0.956641,0.042552,Yes
+5a2ed42fa83784001a7d24fa,What was the population of Stockholm?,True,False,Two-thirds.,False,,,0,0.482251,0.006352,0.580811,0.580772,0.419161,Yes
+571cdcb85efbb31900334e0e,What function do compounds like phenol and acetone serve in the manufacture of many other substances?,False,True,are used as feeder materials,False,0.0,0.7499999999999999,0,0.463194,0.032514,0.69642,0.696304,0.303529,Yes
+5a665b56846392001a1e1b1f,What do symbolic protests accomplish according to Julia Butterfly HIll?,True,False,They serve a propaganda purpose.,False,,,1,0.419811,0.632816,0.114674,0.114631,0.885,No
+571c83f3dd7acb1400e4c0dc,Of what does the covalent double bond result from ?,False,True,"sequential, low-to-high energy, or Aufbau, filling of orbitals",False,0.0,0.5,1,0.572321,0.836558,0.951652,0.835064,0.042425,Yes
+5ad254a5d7d075001a428d26,How much lighter is oxygen-18?,True,False,I don't know,True,,,1,0.530424,0.005666,0.024553,0.024552,0.975422,No
+5727aec03acd2414000de993,What river is located in the vicinity of the school?,False,False,I don't know.,True,,,0,0.358793,0.002184,0.055352,0.055194,0.941945,No
+5a2c31abbfd06b001a5aea35,What does disconnecting different Sky Q boxes enable them to do?,True,False,share recordings and other media,False,,,1,0.702029,0.002707,0.926958,0.9189,0.072408,Yes
+572ffabf04bcaa1900d76fa0,What does a writer for the International Crisis Group think the concept of political Islam is a creation of?,False,True,Americans.,False,1.0,1.0,1,0.676322,0.951991,0.677107,0.278266,0.132697,Americans
+5a2eba17a83784001a7d2435,Who else besides Genoa traded with Kaffa?,True,False,I don't know,True,,,0,0.297602,0.006956,0.033059,0.033058,0.96691,No
+5728fd3c3f37b31900477f2d,What should be the main goal of not using punishment in a just system?,False,True,It is a matter for the state (including the judges) to decide on utilitarian grounds whether to do so or not.,False,0.0,0.2424242424242424,0,0.638263,0.008987,0.356401,0.356314,0.643441,No
+5a665b56846392001a1e1b1d,How long did Julia Butterfly Hill live near a nuclear-missile installation?,True,False,I don't know,True,,,1,0.26321,0.001272,0.019654,0.019654,0.980318,No
+571ce5055efbb31900334e2a,Why is breathing oxygen in space craft not dangerous to health?,False,True,"Breathing pure O 2 in space applications, such as in some modern space suits, or in early spacecraft such as Apollo, causes no damage due to the low total pressures used.",False,0.0,0.23529411764705882,1,0.620655,0.019716,0.952661,0.952577,0.047335,Yes
+5a8224ea31013a001a33524d,What amount did Harvard cut from their 2012 financial aid reserve?,True,False,$159 million,False,,,1,0.738203,0.009043,0.015826,0.015826,0.984145,No
+57264c42dd62a815002e80c6,What was considered responsible for the black death as well as the epidemic in southern China?,False,True,Yersinia pestis,False,1.0,1.0,1,0.629868,0.679541,0.96828,0.965008,0.031612,Yes
+5a668ef8f038b7001ab0bfdf,How did the Camden 28 decide to submit themselves to the court after pleading guilty?,True,False,"They told the court, ""I am here to submit cheerfully to the highest penalty that can be inflicted upon me for what in law is a deliberate crime and what appears to me to be the highest duty of a citizen.""",False,,,1,0.535199,0.087372,0.429527,0.429227,0.570075,No
+573005b9947a6a140053cf6c,Secular Arab nationalism was blamed for both the defeat of Arab troops as well as what type of stagnation?,False,True,economic,False,1.0,1.0,0,0.806796,0.934649,0.882998,0.776789,0.102929,Yes
+5a2c31abbfd06b001a5aea36,What set top box can no longer display UHD broadcasts?,True,False,Sky Q Mini,False,,,0,0.495188,0.00112,0.109367,0.108946,0.887202,No
+5727213c708984140094da38,Inspired by Shelley what was the name of Gandhi's doctrine?,False,True,Satyagraha,False,1.0,1.0,0,0.719896,0.062591,0.939032,0.878911,0.057064,Yes
+5acfed9477cf76001a686541, How did the party overthrow the elected government in 1929?,True,False,I don't know,True,,,1,0.390447,0.0019,0.012085,0.012085,0.987881,No
+571cde695efbb31900334e16,In what type of molecules are oxygen found?,False,True,All biomolecules,False,0.0,0.6666666666666666,1,0.64993,0.025201,0.999774,0.999726,0.000226,Yes
+5a2eb84ba83784001a7d2422,What percentage of people died in Crimea of the Black Death?,True,False,30–60%,False,,,1,0.585726,0.005489,0.533936,0.532967,0.465218,Yes
+57302faa04bcaa1900d77312,What type of outlook do some of the Muslims in London have?,False,True,Strong Islamist outlook.,False,1.0,1.0,0,0.651597,0.961969,0.960951,0.959222,0.038979,Yes
+5a2c0a5abfd06b001a5ae994,How much did BSkyB pay to give up their rights for Premier League?,True,False,£304m,False,,,0,0.640366,0.026914,0.102229,0.102201,0.897521,No
+572ffe6fb2c2fd14005686f2,The Muslim Brotherhood's competence compares well against what type of local governments?,False,True,"incompetent, inefficient, or neglectful",False,1.0,1.0,1,0.606958,0.261963,0.871793,0.68497,0.100733,Yes
+5a6683d5f038b7001ab0bf1f,Why do some people find it hard to not talk to a tax agent?,True,False,a lack of understanding of the legal ramifications,False,,,1,0.27259,0.059259,0.761176,0.761126,0.238808,Yes
+572ff626947a6a140053ce8e,What is an Islamic revival movement?,False,True,Islamism,False,1.0,1.0,0,0.698164,0.135792,0.997146,0.996814,0.002853,Yes
+5a2c1622bfd06b001a5ae9dd,When did BSkyB announce it's intention to improve it's free-to-air digital channels?,True,False,On 8 February 2007,False,,,1,0.809973,0.012369,0.228656,0.227642,0.767926,No
+571cdcb85efbb31900334e0d,In what group of compounds is oxygen a necessary part?,False,True,nonmetal,False,0.0,0.0,1,0.677108,0.041139,0.973488,0.973368,0.026509,Yes
+5acfef5477cf76001a686584, When was the Ottoman Caliphate maintained?,True,False,1924,False,,,1,0.577936,0.074107,0.071401,0.071383,0.928369,No
+570d418dfed7b91900d45dc0,What is the upper house of the Parliament of Victoria called?,False,True,The Legislative Council.,False,1.0,1.0,1,0.623261,0.215577,0.889835,0.889605,0.110136,Yes
+5a2eced7a83784001a7d24b5,How long did it take to travel across Europe using primitive transport systems?,True,False,I don't know,True,,,1,0.395529,0.000968,0.100262,0.100249,0.899624,No
+5726516a708984140094c227,During which years was no census taken?,False,True,Between the time of publication of the Domesday Book and the year 1377.,False,1.0,1.0,1,0.399175,0.165661,0.619719,0.598116,0.367024,Yes
+5a664612c2b11c001a425f09,What had Vice President Agnew always suffered from? ,True,False,ambiguity,False,,,0,0.36757,0.898413,0.08511,0.085083,0.914601,No
+57264cc6dd62a815002e80e8,What is another plague thought to have spread the same way?,False,False,Ebola.,False,,,1,0.674686,0.00073,0.094114,0.094063,0.905402,No
+5a668ef8f038b7001ab0bfde,What did Ghandi decide to use so that everyone would have the same deal?,True,False,blind plea,False,,,0,0.263985,0.183919,0.334175,0.334049,0.665574,No
+570d529fb3d812140066d6bf,What event is held at Bells Beach in Victoria?,False,True,Bells Beach SurfClassic,False,0.0,0.5,0,0.607491,0.003073,0.805706,0.77873,0.187788,Yes
+5a637f8768151a001a92231c,In what month does the Victorian Parliament register voters?,True,False,I don't know,True,,,0,0.576867,0.01074,0.026113,0.026111,0.973838,No
+571c97e2dd7acb1400e4c11f,How is oxygen ranked as abundant in the universe?,False,True,"The third most abundant chemical element in the universe, after hydrogen and helium.",False,0.0,0.42857142857142855,1,0.718677,0.286838,0.90877,0.908481,0.091201,Yes
+5ad25553d7d075001a428d34,Where have Genesis geologists measured oxygen isotopes?,True,False,Genesis geologists,False,,,0,0.64368,0.189991,0.293634,0.291308,0.70077,No
+572fffb1b2c2fd14005686fd,What did Iqbal's Allahabad address inspire?,False,True,the Pakistan movement,False,1.0,1.0,1,0.697313,0.014787,0.932104,0.91906,0.066946,Yes
+5ad265efd7d075001a4291d1,Why was no damage caused by breathing pure O in space applications?,True,False,Breathing pure O 2 in space applications causes no damage due to the low total pressures used.,False,,,0,0.706452,0.767128,0.921418,0.921296,0.078571,Yes
+572ff626947a6a140053ce91,What have the two different Islamist movements been described as oscillating between?,False,True,"""two poles""",False,1.0,1.0,0,0.691775,0.356635,0.987201,0.972107,0.012603,Yes
+5ad265efd7d075001a4291d0,What damage was caused by breathing pure O in space applications?,True,False,No damage.,False,,,0,0.694744,0.600368,0.944317,0.94419,0.055675,Yes
+57264cc6dd62a815002e80e6,When did the second edition of Gasquet's book come out?,False,True,1908,False,1.0,1.0,0,0.429093,0.02967,0.709982,0.709841,0.289961,Yes
+5ad22a96d7d075001a4285dd,Who refined Robert Mayow's work?,True,False,I don't know,True,,,0,0.406706,0.002931,0.025574,0.02557,0.974272,No
+570d2af0fed7b91900d45c96,What city is the capital of Victoria?,False,True,Melbourne.,False,1.0,1.0,1,0.669487,0.020279,0.841072,0.840992,0.158913,Yes
+5a664314c2b11c001a425edb,Who does Sophocles defy?,True,False,Antigone,False,,,0,0.455079,0.143619,0.565991,0.565796,0.433859,Yes
+571c3a685efbb31900334db4,What type of compounds does oxygen most commonly form?,False,True,Compounds,False,0.0,0.6666666666666666,1,0.646293,0.019529,0.765846,0.765783,0.234134,Yes
+5acfea0677cf76001a686465, When was the Brotherhood first accepted in Egypt?,True,False,1928,False,,,0,0.581799,0.789557,0.088815,0.088782,0.910855,No
+5727e0474b864d1900163f0b,What famous civil rights leader called Harvard home?,False,False,I don't know,True,,,0,0.484164,0.001521,0.015593,0.01559,0.984224,No
+5a665549846392001a1e1ad7,What Book of the Bible is knowledge of the law traced back to?,True,False,The Book of Exodus.,False,,,1,0.412117,0.030307,0.872512,0.865674,0.126489,Yes
+571cda1bdd7acb1400e4c198,By what means is bulk oxygen shipped?,False,True,as a liquid in specially insulated tankers,False,0.0,0.6666666666666666,0,0.635174,0.030772,0.961055,0.947095,0.03838,Yes
+5a636c5a68151a001a9222ca,How populous is Melbourne compared to other Australian states?,True,False,is second,False,,,0,0.622561,0.037898,0.802997,0.80278,0.19695,Yes
+5727d6154b864d1900163e38,What percentage of total financial aid for undergraduates from Harvard was in the form of grants?,False,True,88%,False,1.0,1.0,1,0.768707,0.808489,0.586106,0.586047,0.413853,Yes
+5acfef1b77cf76001a68657b, When did Eastern forces invade Iraq?,True,False,I don't know,True,,,0,0.465536,0.009128,0.017112,0.017104,0.982417,No
+57097141200fba1400367ffd,what was the name of the other HD channel Virgin media could carry in the future?,False,True,Channel 4 HD,False,1.0,1.0,0,0.786277,0.012052,0.853983,0.729351,0.124707,Yes
+5acfe8e777cf76001a686422, What was Iqbal studying in Ireland?,True,False,I don't know,True,,,0,0.553731,0.001002,0.009389,0.009388,0.990592,No
+5727de862ca10214002d9861,What Columbia President went to Harvard?,False,False,I don't know,True,,,1,0.547231,0.006325,0.011394,0.011391,0.988326,No
+5a82325231013a001a3352ba,"What else were families with incomes below $38,000 not required to pay for in 2009?",True,False,room and board,False,,,0,0.487197,0.0649,0.53137,0.53127,0.468543,Yes
+571a4b0f10f8ca1400304fd6,What English chemist showed that fire only needed nitoaereus?,False,True,John Mayow,False,1.0,1.0,0,0.701368,0.006414,0.329616,0.329528,0.670206,No
+5acfecc577cf76001a686510,"Until 1987, what stance did the Muslim Brotherhood in Iraq take towards Israel?",True,False,"a ""quiescent"" stance",False,,,1,0.644257,0.03799,0.441281,0.441172,0.558582,No
+571cc8815efbb31900334df0,Why do polar water bodies support a higher amount of life?,False,True,due to their higher oxygen content.,False,1.0,1.0,1,0.552441,0.009395,0.971361,0.971321,0.028638,Yes
+5a822dc931013a001a335299,What two honors were given out more frequently in 2005?,True,False,60%,False,,,1,0.512987,0.023907,0.568924,0.553873,0.419671,Yes
+571cbe35dd7acb1400e4c13f,On what scale would scientists show measurements of vegetation?,False,True,from a satellite platform,False,0.0,0.0,0,0.562733,0.007306,0.675898,0.653333,0.313281,Yes
+5a638e4468151a001a922379,How many spotted dairy cows are there in Australia?,True,False,I don't know,True,,,1,0.595496,0.004024,0.002556,0.002556,0.997442,No
+5728e715ff5b5019007da916,What side effect of these type of protests is unfortunate?,False,False,harassment,False,,,0,0.402699,0.01395,0.527666,0.527212,0.471927,Yes
+5a665338846392001a1e1ac8,What two groups do trade unions think civil disobedience is justified against?,True,False,non-governmental agencies,False,,,0,0.58994,0.053094,0.214249,0.203078,0.744783,No
+571ccfbadd7acb1400e4c166,What type of electric current is needed for electrolysis?,False,True,DC,False,1.0,1.0,0,0.423641,0.010375,0.525337,0.523761,0.473239,Yes
+5ad24180d7d075001a428971,What is covalent bond a result of?,True,False,The filling of molecular orbitals.,False,,,1,0.444968,0.951015,0.836551,0.528667,0.103293,Yes
+5727e0474b864d1900163f0a,What is the name of world renowned cellist is a former Harvard student?,False,False,I don't know,True,,,0,0.483469,0.003518,0.005366,0.005366,0.994616,No
+5ad22a96d7d075001a4285de,What was the profession of John Boyle?,True,False,I don't know,True,,,0,0.455469,0.000633,0.038531,0.038528,0.961379,No
+572812e74b864d19001643d2,Thoreau mentions what type of person could corrupt a government system?,False,True,Elite politicians.,False,1.0,1.0,0,0.68318,0.223978,0.552157,0.551897,0.447632,Yes
+5a2c16e3bfd06b001a5ae9e9,What isn't required by customers to get Sky+ functions if they do not subscribe to BSkyB's channels?,True,False,a monthly fee,False,,,1,0.783747,0.001707,0.850838,0.849749,0.148972,Yes
+57281c594b864d19001644a3,What dictionary contains a non- violent definition?,False,True,Black's Law Dictionary.,False,1.0,1.0,0,0.570399,0.322548,0.922133,0.759426,0.064128,Yes
+5a664612c2b11c001a425f0c,What types of people were always involved in the court system?,True,False,"All people or entities that engage in economic activity, particularly the self-employed, or ""undertakings"" such as companies or firms, have a right to set up an enterprise without unjustified restrictions.",False,,,1,0.443036,0.017989,0.137413,0.137099,0.860617,No
+572807802ca10214002d9bf8,Who wrote that it is difficult to produce an all inclusive definition of civil disobedience?,False,True,LeGrande.,False,1.0,1.0,1,0.688704,0.64494,0.965039,0.900203,0.032613,Yes
+5a66978af038b7001ab0c02a,What is the main goal of trying to get jury nullification during trial?,True,False,to win an acquittal and avoid imprisonment or fine.,False,,,0,0.614952,0.079639,0.344656,0.3446,0.655238,No
+5728d9403acd2414000e001b,What does civil disobedience relate to?,False,True,A citizen's relation to the state and its laws.,False,1.0,1.0,1,0.787153,0.991348,0.974504,0.957973,0.025063,Yes
+5a820ebf31013a001a33516c,How wide of an area does the Charles River run through?,True,False,I don't know,True,,,1,0.449107,0.005657,0.002026,0.002026,0.997964,No
+571a52cb4faf5e1900b8a969,______ In both liquid and gas form can fastly result in an exlposion.,False,True,I don't know,True,0.0,0.0,1,0.42149,0.018442,0.476851,0.475275,0.52142,No
+5a82237d31013a001a335247,What did Eliot handing out The Harvard Crimson at a regatta do for the school in 1875?,True,False,bought,False,,,1,0.567508,0.021487,0.364366,0.363748,0.634557,No
+572ffe6fb2c2fd14005686f0,What type of assistance to out of town students is the Muslim Brotherhood known for?,False,True,"Providing shelters, educational assistance, free or low cost medical clinics, housing assistance to students from out of town, student advisory groups, facilitation of inexpensive mass marriage ceremonies to avoid prohibitively costly dowry demands, legal assistance, sports facilities, and women's groups.",False,0.0,0.4313725490196079,0,0.701237,0.851118,0.992225,0.992082,0.007774,Yes
+5a638d2768151a001a92236f,What percentage of farmland grows beans?,True,False,I don't know,True,,,1,0.501044,0.002306,0.008849,0.008849,0.991131,No
+572ffe6fb2c2fd14005686ef,What type of movement is the Muslim Brotherhood?,False,True,Reformist,False,0.0,0.0,1,0.623451,0.00526,0.745104,0.735435,0.251588,Yes
+5a6374de68151a001a9222e6,What kind of education does Victoria have?,True,False,Public and private schools.,False,,,1,0.506578,0.246941,0.979037,0.978919,0.020961,Yes
+571c8198dd7acb1400e4c0d1,What material's weight gain during rusting was an early clue that philogiston theory was wrong?,False,True,metals,False,1.0,1.0,1,0.496889,0.406799,0.966971,0.966855,0.033025,Yes
+5a668b33f038b7001ab0bf90,What was sponsored by Francis Heisler in August 1957?,True,False,A protest,False,,,1,0.2787,0.634255,0.042124,0.041879,0.952324,No
+5727db85ff5b5019007d96fe,In what year was a set of significant rule changes introduced including the forward pass?,False,True,1906,False,1.0,1.0,0,0.362022,0.156861,0.882169,0.879662,0.117497,Yes
+5a2c07d5bfd06b001a5ae983,Where did the headquarters relocate from?,True,False,The Polish United Workers' Party.,False,,,0,0.35541,0.005153,0.743328,0.599852,0.20713,Yes
+572ff932a23a5019007fcbd7,The idea that Islam can be apolitical isn't able to be embraced by whom?,False,True,"Scholars and observers who do not believe that Islam is merely a political ideology include Fred Halliday, John Esposito and Muslim intellectuals like Javed Ahmad Ghamidi.",False,0.0,0.21428571428571425,0,0.644832,0.135562,0.505923,0.332891,0.325097,Yes
+5a81f0f031013a001a334fa9,How large is the Allston neighborhood in Boston?,True,False,358-acre (145 ha),False,,,0,0.493805,0.042884,0.021746,0.021745,0.978167,No
+570d44abb3d812140066d5ff,How many students were enrolled in public schools in Victoria?,False,True,"540,800",False,1.0,1.0,0,0.778277,0.068118,0.997956,0.965961,0.001979,Yes
+5a666b43846392001a1e1c0f,What did George Carlin send to the city council in New Hampshire?,True,False,I don't know,True,,,0,0.350717,0.0324,0.003407,0.003407,0.99657,No
+571ce7f25efbb31900334e42,"Aside from oxides, what other compounds comprise a large portion of the Earth's crust?",False,True,various complex silicates,False,0.0,0.8,0,0.746365,0.006749,0.701139,0.701014,0.298808,Yes
+5acfee0a77cf76001a686554, What did the civil war leave the state of Iraq economy in?,True,False,I don't know,True,,,0,0.376037,0.001279,0.014339,0.014338,0.985626,No
+5728eb1a3acd2414000e01c8,What is the group called that does not agree with government at all?,False,True,Anarchists.,False,1.0,1.0,0,0.46158,0.018745,0.494711,0.438542,0.447919,No
+5a6659d3846392001a1e1b10,How was the event covered when Jews were arrested by tax collectors?,True,False,was not,False,,,1,0.479875,0.030671,0.229647,0.229639,0.770323,No
+57264991f1498d1400e8db31,Where did the residents of Antioch flee to?,False,True,The city's residents fled to the north.,False,1.0,1.0,0,0.444476,0.208494,0.811689,0.637004,0.147784,Yes
+5acfee8977cf76001a68656a,When was Zia-ul-Haq born?,True,False,I don't know,True,,,0,0.509873,0.001527,0.007238,0.007238,0.992734,No
+5728fd3c3f37b31900477f2e,Who decides the fate of protesters most of the time?,False,False,Local Justice of the Peace,False,,,0,0.498358,0.00714,0.073764,0.073697,0.925394,No
+5acfed0b77cf76001a686525,How many people did Hamas kill between 2010 to 2017?,True,False,I don't know,True,,,0,0.696632,0.00119,0.002304,0.002304,0.997695,No
+570966e0200fba1400367f50,Sky Movies and Sky Box office also include what optional soundtracks?,False,True,Dolby Digital,False,1.0,1.0,1,0.481599,0.004018,0.908438,0.598672,0.06034,Yes
+5ad25bf3d7d075001a428e94,What beds are nitrogen-saturated? ,True,False,nitrogen-saturated,False,,,0,0.319382,0.011679,0.609073,0.559129,0.35887,Yes
+570d418dfed7b91900d45dbe,How many seats does Victoria have in the Senate?,False,True,12,False,1.0,1.0,0,0.614289,0.265555,0.334688,0.334679,0.665293,No
+5a638a2468151a001a92234b,What organization runs the waste management in Victoria?,True,False,I don't know,True,,,0,0.368504,0.001011,0.014098,0.014092,0.985444,No
+570960cf200fba1400367f02,What year did BSkyB and Microsoft announce their settlement?,False,True,2013,False,1.0,1.0,0,0.559218,0.002181,0.933076,0.413567,0.029662,201
+5a669ee5f038b7001ab0c06a,What is one reason securing an amendment of the law is not recognized?,True,False,I don't know,True,,,0,0.426918,0.001289,0.357202,0.3571,0.642614,No
+572822233acd2414000df559,When was Thoreau's essay published?,False,True,After the end of the Mexican War.,False,1.0,1.0,0,0.422429,0.111491,0.229478,0.229465,0.770477,No
+5a668b33f038b7001ab0bf94,What sentence was Francis Heisler given when she was found guilty?,True,False,I don't know,True,,,1,0.434214,0.012085,0.01741,0.017406,0.982386,No
+5728fb6a1d04691400778ef9,For what reason would someone avoid crimes while protesting?,False,True,to maintain the spirit of protest,False,0.0,0.0,0,0.539965,0.103157,0.98645,0.97383,0.013377,Yes
+5acfec5577cf76001a6864fc,Who rejected the path of violence?,True,False,The Egyptian Islamic Jihad organization.,False,,,0,0.523927,0.013054,0.891219,0.886245,0.108174,Yes
+5727b8df3acd2414000dea9b,In what year was Henry Ware elected to chair?,False,True,1805,False,1.0,1.0,0,0.425396,0.103644,0.547418,0.547026,0.452258,Yes
+5a638d2768151a001a92236e,How much Victorian farmland is farmed in rye grass?,True,False,I don't know,True,,,0,0.641841,0.002786,0.005267,0.005267,0.994724,No
+571cc3dedd7acb1400e4c147,"In experiments, a bridge of what element can be built between poles of a magnet?",False,True,Liquid oxygen.,False,1.0,1.0,0,0.337137,0.504681,0.555696,0.555113,0.443839,Yes
+5a2c1397bfd06b001a5ae9c9,What did Alec Shelbrooke propose payments of benefits never be made on?,True,False,"""essentials""",False,,,1,0.547157,0.064489,0.39441,0.39438,0.605543,No
+570d2556fed7b91900d45c4a,How many miners died in the typhoid outbreak of 1854?,False,True,"Over 1,000 miners.",False,0.0,0.8,1,0.522667,0.090091,0.819962,0.819911,0.180027,Yes
+5a2ed525a83784001a7d2501,In what year did the residents of Baghdad first become affected by the plague?,True,False,1740-42,False,,,1,0.71322,0.001473,0.031791,0.031783,0.967951,No
+571ce6655efbb31900334e34,When can oxygen gas produce a toxic condition?,False,True,at elevated partial pressures,False,1.0,1.0,1,0.678483,0.027769,0.959278,0.959241,0.04072,Yes
+5a2c3d73bfd06b001a5aea8c,What did Virgin Media ignore while offering linear channels?,True,False,linear HD channels,False,,,0,0.692047,0.009418,0.758697,0.756595,0.240635,Yes
+571c7d55dd7acb1400e4c0c4,What did John Dalton think that all elements were in number present in compounds?,False,True,8,False,0.0,0.0,1,0.704941,0.216603,0.745075,0.744966,0.254887,Yes
+5ad26000d7d075001a428fb1,What type of reaction produces oxygen in plane cabins?,True,False,exothermic,False,,,0,0.663091,0.078224,0.919583,0.91865,0.080335,Yes
+571cc8815efbb31900334dee,Where on Earth is free oxygen found?,False,True,"Free oxygen gas was almost nonexistent in Earth's atmosphere before photosynthetic archaea and bacteria evolved, probably about 3.5 billion years ago.",False,0.0,0.07407407407407407,0,0.624367,0.056156,0.58224,0.581739,0.417401,Yes
+5acfedc577cf76001a686548,What does the acronym FISS stand for?,True,False,I don't know,True,,,1,0.277218,0.006699,0.041508,0.041506,0.958429,No
+571cde695efbb31900334e1a,In what calcium containing body part is oxygen a part?,False,True,Calcium phosphate and hydroxylapatite.,False,0.0,0.0,1,0.562756,0.402721,0.951358,0.911889,0.046625,Yes
+5a82025a31013a001a3350b5,In what year did Henry Ware die?,True,False,I don't know,True,,,0,0.372588,0.001057,0.009127,0.009127,0.990819,No
+5728284e3acd2414000df5cd,What was Joseph Haas arrested for?,False,True,"Sending an email to the Lebanon, New Hampshire city councilors stating, ""Wise up or die.""",False,0.0,0.761904761904762,0,0.421899,0.947568,0.626698,0.624976,0.372276,Yes
+5acfe91c77cf76001a68643a, What did Iqbal's Allahabad address not inspire?,True,False,Indian involvement in World War I,False,,,1,0.680503,0.00349,0.216199,0.214211,0.776596,No
+5728d5793acd2414000dffb4,Antigone was a play made by whom?,False,True,Sophocles.,False,1.0,1.0,0,0.658428,0.269254,0.591167,0.567569,0.392513,Yes
+5a820c4931013a001a335147,Who were formerly housed at Sever Hall?,True,False,I don't know,True,,,0,0.39747,0.005986,0.004915,0.004915,0.995075,No
+57302a3aa23a5019007fced2,What did the Taliban want to subject the entire country to?,False,True,"""an idealized and systematized version of conservative tribal village customs""",False,1.0,1.0,1,0.543334,0.943457,1.0,0.001531,0.0,Sh
+5a8203d431013a001a3350c1,What did Plato's perspective on science combine?,True,False,observation and intuition,False,,,1,0.461555,0.023128,0.924212,0.890484,0.073023,Yes
+5727db85ff5b5019007d96fc,What was the first year that Yale and Harvard played football?,False,True,I don't know,True,0.0,0.0,0,0.632191,0.006137,0.063959,0.063955,0.935988,No
+5a665747846392001a1e1aec,What does Black's Law Dictionary say that rebellion doesn't have to be?,True,False,non-violent,False,,,1,0.620278,0.113986,0.759101,0.664937,0.211016,Yes
+57265642f1498d1400e8dc69,The black plague ravaged Europe for three years followed by what country?,False,True,Russia.,False,1.0,1.0,0,0.790341,0.112482,0.158743,0.15752,0.834773,No
+5ad25dd3d7d075001a428f00,What is the cryogenic and chemical compound storage method?,True,False,high pressure oxygen tanks,False,,,1,0.498688,0.033071,0.975394,0.975376,0.024606,Yes
+57302efe04bcaa1900d772f7,Who specifically does HT target to change the opinion of?,False,True,Muslim public opinion,False,0.0,0.0,1,0.437558,0.003591,0.646497,0.502357,0.274688,Yes
+5a63888168151a001a922344,How many Victorians are Muslim?,True,False,"152,775",False,,,0,0.620111,0.025183,0.246133,0.246055,0.753627,No
+5730208fa23a5019007fcded,"Until 1987, what stance did the Muslim Brotherhood in Palestine take towards Israel?",False,True,"a ""quiescent"" stance",False,0.0,0.6666666666666666,1,0.712825,0.896196,0.995736,0.995657,0.004263,Yes
+5ad23e1bd7d075001a4288b5,What did Dalton assume about OH?,True,False,the simplest atomic ratios,False,,,1,0.556842,0.029139,0.254072,0.254028,0.745796,No
+570d2f5bfed7b91900d45ccf,When did Victoria enact its constitution?,False,True,1975,False,1.0,1.0,1,0.702454,0.94087,0.713386,0.703565,0.282669,Yes
+5ad266d0d7d075001a4291ee,What can happen when breathing 26% O2 at 62 m?,True,False,I don't know,True,,,1,0.57797,0.011559,0.028559,0.028558,0.971394,No
+57300137b2c2fd140056871a,Where did Maududi exert the most impact?,False,True,His writing.,False,0.0,0.8,0,0.480439,0.930646,0.539435,0.530808,0.453199,Yes
+5acfe9d477cf76001a68645e,When was the non-Muslim Brotherhood founded?,True,False,I don't know,True,,,0,0.592781,0.010243,0.012806,0.012805,0.987154,No
+572ffbaa947a6a140053cee6,When did Western governments support fledgling Islamists?,False,True,During the 1970s and sometimes later.,False,0.0,0.5714285714285715,0,0.624076,0.010744,0.678955,0.678887,0.321014,Yes
+5a665b56846392001a1e1b20,What company was Bedau a part of while breaking the law by bringing medicine to Iraq?,True,False,I don't know,True,,,1,0.450952,0.03899,0.022389,0.02233,0.975041,No
+57264845f1498d1400e8db0a,Who introduced plague to Europe?,False,True,Genoese traders.,False,1.0,1.0,1,0.716066,0.312513,0.461438,0.459922,0.536794,No
+5ad23e1bd7d075001a4288b6,What did Joseph Louis von Humboldt and Alexander Gay-Lussac show about water?,True,False,that water is formed of two volumes of hydrogen and one volume of oxygen.,False,,,0,0.407504,0.856152,0.79897,0.798823,0.200993,Yes
+5728facd4b864d1900165171,What is a secondary goal of pleading not guilty?,False,True,win an acquittal and avoid imprisonment or fine,False,0.0,0.8333333333333333,1,0.542422,0.012921,0.639907,0.639152,0.359669,Yes
+5acfeee177cf76001a686570,What type of group is The non-Islamic State?,True,False,I don't know,True,,,0,0.658655,0.001587,0.356325,0.356268,0.643572,No
+57097d63ed30961900e841fc,What were the annual carriage fees for the channels?,False,True,£30m,False,1.0,1.0,0,0.533248,0.006268,0.996667,0.995014,0.003327,Yes
+5a63772268151a001a9222f2,What name was given to the western half of Wales?,True,False,New Holland,False,,,1,0.514695,0.427941,0.017355,0.017215,0.974709,No
+570967c4ed30961900e840bd,How many television and radio channels could the new digital service carry?,False,True,Hundreds.,False,1.0,1.0,1,0.543141,0.002817,0.909122,0.908958,0.090862,Yes
+5a8224ea31013a001a33524e,How much did Forbes donate to charity in 2009?,True,False,I don't know,True,,,1,0.486347,0.002623,0.007892,0.007892,0.992075,No
+57264c42dd62a815002e80c7,Where and when did the investigation of the plague pathogen begin?,False,True,"In 1894, Hong Kong.",False,0.0,1.0,1,0.676372,0.017517,0.900438,0.900382,0.099555,Yes
+5a2ecd6da83784001a7d24a9,In what year did the plague begin in England?,True,False,1349,False,,,1,0.749087,0.10119,0.128043,0.128025,0.871835,No
+57094d489928a8140047150e,What is the name brand of the personal video recorder that BSkyB offers?,False,True,Sky+,False,1.0,1.0,1,0.659425,0.044727,0.129384,0.129349,0.870383,No
+5ad21f6fd7d075001a4284a7,What nationality was Leonardo da Vinci?,True,False,Italian,False,,,1,0.355934,0.001853,0.876438,0.83656,0.11794,Yes
+57092322efce8f15003a7db4,What is the name of the United Kingdom operation for BSkyB?,False,True,Sky UK Limited,False,1.0,1.0,1,0.525679,0.085709,0.625091,0.623141,0.37374,Yes
+5ad26000d7d075001a428fae,Who sometimes have supplemental O supplies?,True,False,People who climb mountains or fly in non-pressurized fixed-wing aircraft.,False,,,1,0.522041,0.972086,0.968702,0.968648,0.031296,Yes
+570d4606b3d812140066d61d,To where is most of the abalone and lobster caught in Victorian waters shipped?,False,True,Most of the abalone and rock lobster is exported to Asia.,False,0.0,0.18181818181818182,0,0.59598,0.151599,0.745237,0.738329,0.252402,Yes
+5a2c3d73bfd06b001a5aea8d,What was the one linear SD channel Virgin Media carried from November 2006 to July 2009?,True,False,BBC HD,False,,,0,0.648241,0.041946,0.10042,0.10029,0.89841,No
+5728ebcb3acd2414000e01dc,Which reason is given sometimes to plead not guilty involving these matters?,False,True,I don't know,True,0.0,0.0,0,0.620172,0.071065,0.887868,0.88751,0.112086,Yes
+5a63969068151a001a9223ac,In what direction does the river system extend?,True,False,North.,False,,,0,0.489715,0.231938,0.58396,0.583884,0.415987,Yes
+572818f54b864d190016446e,Stephen Eilmann demonstrates covert law breaking in Nazi Germany.   Citizen's illegally had been doing what? ,False,True,had been doing what?,False,0.0,0.0,1,0.454066,0.042138,0.785652,0.649056,0.177081,Yes
+5ad24b13d7d075001a428bce,What has a bond length of 498 kJ·mol−1?,True,False,I don't know,True,,,0,0.383452,0.008114,0.562426,0.562196,0.437394,Yes
+5728fd3c3f37b31900477f2f,What should the punishment rely on instead in a just society?,False,True,utilitarian grounds,False,0.0,0.0,1,0.655577,0.003827,0.670618,0.67056,0.329353,Yes
+5acfeb2577cf76001a6864b3,When did the Iranian government not get a resurgence?,True,False,2006,False,,,0,0.568798,0.022555,0.221539,0.221492,0.778295,No
+571ccd9b5efbb31900334df8,What mechanism can be used to make oxygen?,False,True,DC electricity,False,0.0,0.0,0,0.639256,0.074957,0.993137,0.992112,0.006856,Yes
+5a66a156f038b7001ab0c072,What does indirect civil disobedience protest a law by doing?,True,False,doing,False,,,1,0.657725,0.085054,0.548317,0.283771,0.233759,Yes
+570d26efb3d812140066d492,What is the term of office for each house member?,False,True,Four years.,False,1.0,1.0,0,0.493597,0.494402,0.445027,0.444993,0.554932,No
+5ad21646d7d075001a4283c4,What element has an atomic symbol of O?,True,False,Oxygen.,False,,,1,0.620064,0.09569,0.985133,0.985128,0.014867,Yes
+570d391fb3d812140066d578,What is the temperature in the highest portion of the mountain range in winter?,False,True,below 0 °C (32 °F).,False,1.0,1.0,1,0.613082,0.015868,0.652932,0.652869,0.347035,Yes
+5a6381d868151a001a922323,Who sets the judicial agenda in Victoria?,True,False,"The Premier, with cabinet.",False,,,1,0.531966,0.005998,0.484567,0.484489,0.515349,No
+5728fb6a1d04691400778ef6,Why should disobedience by the general public be avoided?,False,True,any great amount of it would undermine the law,False,1.0,1.0,1,0.60174,0.020575,0.765961,0.759364,0.232023,Yes
+5a636ede68151a001a9222d2,What is the term for the original Aboriginal people of Canberra?,True,False,I don't know,True,,,1,0.545554,0.00352,0.027924,0.027924,0.972055,No
+57271c235951b619008f860f,Where was the location of the 2003 Rose revolution?,False,True,Georgia.,False,1.0,1.0,1,0.386331,0.00703,0.394777,0.394683,0.605078,No
+5a6647d2c2b11c001a425f1f,What are you surrounded with if trying to study about violence in society?,True,False,Violence in society.,False,,,1,0.437613,0.033731,0.735041,0.732774,0.264142,Yes
+571cac5d5efbb31900334dd3,What type of process was involved the the depletion of the Sun's oxygen 16?,False,True,unknown process,False,1.0,1.0,1,0.590112,0.029527,0.677782,0.676939,0.321817,Yes
+5acfe99177cf76001a686455, Maududi believed that Islam needed what to not be established?,True,False,Islamic state,False,,,0,0.715061,0.007904,0.201036,0.201027,0.798929,No
+5728d6f02ca10214002da90e,"In modern times, what is said about civil disobedience?",False,False,Non-violence is included in Black's Law Dictionary's definition of civil disobedience.,False,,,0,0.738776,0.038836,0.749767,0.749039,0.249991,Yes
+5ad25b1cd7d075001a428e67,What eon took place between 3.3 and 2.0 billion years ago?,True,False,I don't know,True,,,0,0.568403,0.004386,0.03886,0.038858,0.961108,No
+5727aec03acd2414000de995,What is the name of the area that the main campus is centered in Cambridge?,False,True,Harvard Yard,False,1.0,1.0,1,0.555675,0.002615,0.53622,0.536011,0.463599,Yes
+5a2ed246a83784001a7d24e7,What percentage of the population died in the 1625 outbreak of the Black Death?,True,False,10-15%,False,,,0,0.685846,0.020913,0.137917,0.137901,0.861988,No
+5728ec6a4b864d19001650ac,What was the result of the disobedience protesting the nuclear site?,False,True,"They were found ""guilty""",False,0.0,0.28571428571428575,1,0.457132,0.008043,0.809069,0.808697,0.190844,Yes
+5a2c16e3bfd06b001a5ae9e8,When did Sky launch a TV advertising campaign target towards men?,True,False,I don't know,True,,,0,0.49859,0.000897,0.02989,0.029886,0.969987,No
+57096505ed30961900e84082,What is the name of Sky Q's broadband router?,False,True,Sky Q Hub,False,1.0,1.0,0,0.651654,0.022929,0.868073,0.863652,0.131255,Yes
+5acfee4777cf76001a68655d, Where did rejection from governmental and religious groups come from?,True,False,I don't know,True,,,1,0.462396,0.002404,0.163852,0.162807,0.830818,No
+57097b50200fba1400368051,What was happening to subscriber numbers in other areas of europe?,False,True,grew,False,0.0,0.0,1,0.409417,0.005913,0.562128,0.562028,0.437795,Yes
+5ad23eefd7d075001a4288db,"Who liquified oxygen in a stable state on March 22, 1883?",True,False,I don't know,True,,,0,0.659714,0.002465,0.003998,0.003998,0.995984,No
+57094a79efce8f15003a7dc4,What year was Setanta Sports awarded Primeier Leage rights to broadcast?,False,True,2006,False,1.0,1.0,0,0.503398,0.009613,0.090823,0.090548,0.906423,No
+5a2ecd6da83784001a7d24ab,What is the Domesday Book about?,True,False,I don't know,True,,,0,0.489653,0.005524,0.052665,0.052643,0.946944,No
+571ce5055efbb31900334e2b,What is the oxygen partial pressure of space suits?,False,True,30 kPa (1.4 times normal),False,0.0,0.9090909090909091,0,0.760829,0.070081,0.974472,0.974179,0.02552,Yes
+5acff00c77cf76001a6865b4,How long as the Canadian government been actively engaged in efforts to counter Islamism?,True,False,I don't know,True,,,0,0.438596,0.001318,0.00099,0.00099,0.999009,No
+5728d9403acd2414000e001c,What does not constitute as civil disobedience?,False,True,breaking the law for self-gratification,False,0.0,0.0,0,0.807854,0.060047,0.917339,0.797139,0.07183,Yes
+5acfeba077cf76001a6864c5, Whose occupation of Kuwait did Iraq military personal seek to put an end to?,True,False,Saddam Hussein's occupation of Kuwait.,False,,,1,0.521326,0.012257,0.612992,0.451443,0.285015,Yes
+571c83f3dd7acb1400e4c0d8,How is dioxygen most simply described?,False,True,as a covalent double bond,False,0.0,0.8571428571428571,0,0.553782,0.908357,0.983929,0.983238,0.01606,Yes
+5a2ed525a83784001a7d2502,How many people lived in Constantinople in 1701?,True,False,Thirty-seven.,False,,,1,0.421118,0.032879,0.049996,0.049995,0.949984,No
+571ce6655efbb31900334e35,At what point does oxygen toxicity begin to happen?,False,True,more than 50 kilopascals (kPa),False,0.0,0.888888888888889,1,0.588727,0.018209,0.826738,0.826349,0.173181,Yes
+5a2ed354a83784001a7d24ed,What percentage of the population of Paris died of the plague in 1466?,True,False,"40,000",False,,,1,0.754947,0.480435,0.492802,0.492769,0.507164,No
+5727afa82ca10214002d93c2,In what year was the school formed?,False,False,I don't know,True,,,0,0.480202,0.000862,0.027593,0.027229,0.959575,No
+5acfeb5f77cf76001a6864bc, What did the conflict galvanize non-Muslims around the world to do?,True,False,send aid,False,,,1,0.548277,0.005953,0.423273,0.415017,0.565478,No
+571cb27fdd7acb1400e4c136,During what type of climate is oxygen 18 in seawater at higher levels?,False,True,lower,False,0.0,0.6666666666666666,0,0.657084,0.022057,0.901818,0.901806,0.098181,Yes
+5a2ed136a83784001a7d24db,Where is Geoffrey Parker from?,True,False,I don't know,True,,,0,0.293009,0.007553,0.0049,0.0049,0.995055,No
+57300ec0947a6a140053d007,"How effective was the military use of the ""Afghan Arabs""?",False,True,"The military effectiveness of these ""Afghan Arabs"" was marginal.",False,0.0,0.2222222222222222,1,0.623199,0.804768,0.21571,0.21561,0.783927,No
+5a2ed0a0a83784001a7d24d2,What percentage of monks and priests died from the Black Death?,True,False,At least 60%,False,,,1,0.55688,0.047249,0.49189,0.490192,0.506357,No
+573020f7b2c2fd14005688f9,What did Hamas win in the January 2006 legislative election?,False,True,the majority of the seats,False,1.0,1.0,0,0.695109,0.020413,0.998431,0.997396,0.001567,Yes
+5a2c3ca9bfd06b001a5aea85,What can BSkyB veto the presence of channels on?,True,False,Their EPG.,False,,,0,0.67549,0.101909,0.137017,0.136986,0.862785,No
+5727afa82ca10214002d93c3,What organization arranged to founding of school?,False,False,American Baptist Education Society,False,,,1,0.496213,0.054715,0.837382,0.543467,0.105541,Yes
+5a63866968151a001a922337,What party is strongest in Melbourne's financial district?,True,False,I don't know,True,,,1,0.632703,0.002471,0.076721,0.076698,0.923012,No
+57264c42dd62a815002e80ca,What was the bubonic plague mechanism reliant on?,False,True,two populations of rodents,False,1.0,1.0,0,0.661889,0.887721,0.965167,0.899144,0.03245,Yes
+5a664447c2b11c001a425eef,What would Henry David Thoreau quote to audiences in India?,True,False,The Mask of Anarchy,False,,,1,0.505119,0.157167,0.968197,0.966929,0.031761,Yes
+5730005db2c2fd1400568703,Who was an important figure in the twentieth-century Islamic revival in India?,False,True,Sayyid Abul Ala Maududi.,False,1.0,1.0,0,0.590652,0.964828,0.959069,0.956567,0.040824,Yes
+5a668d4ef038b7001ab0bfc4,What does being a Conservative do to the seriousness of a protest?,True,False,Switches suddenly to a spirit of subservience.,False,,,0,0.441077,0.528767,0.147064,0.146812,0.851473,No
+5728dddc2ca10214002da9d3,What is necessary to disobey?,False,True,publicly announced,False,0.0,0.0,0,0.538396,0.004489,0.42937,0.429111,0.570286,No
+5acfed5277cf76001a686531, Where did Turabi place students apathetic to his views?,True,False,university and military academy,False,,,0,0.399738,0.001646,0.225062,0.029166,0.100424,University
+57264991f1498d1400e8db2e,What effect did the plague have on the Middle East?,False,True,serious depopulation,False,0.0,0.3076923076923077,1,0.654382,0.003275,0.905921,0.9059,0.094077,Yes
+5acfea9277cf76001a68648e, What declined when Arab nationalism suffered?,True,False,Secular,False,,,0,0.695618,0.099407,0.980403,0.904594,0.018081,Yes
+57300137b2c2fd1400568718,"Though trained as a lawyer, what profession did Maududi pursue instead?",False,True,journalism,False,1.0,1.0,1,0.492115,0.104155,0.66442,0.002723,0.001375,Journal
+5a2c0e0dbfd06b001a5ae9b0,Whose satellites were never broadcast as free-to-air?,True,False,Eutelsat's,False,,,1,0.486145,0.002625,0.060272,0.060262,0.939562,No
+571c91c8dd7acb1400e4c10c,What part the composition of the Earth's atmosphere is comprised of oxygen?,False,True,20.8%,False,0.0,0.0,1,0.708758,0.015871,0.730791,0.730717,0.269182,Yes
+5a63981168151a001a9223b4,Who owns the rail cars in Victoria?,True,False,I don't know,True,,,1,0.610976,0.02165,0.006876,0.006876,0.993097,No
+571ce9bddd7acb1400e4c1a4,Who did a pressurized oxygen cabin fire kill?,False,True,The Apollo 1 crew.,False,1.0,1.0,0,0.585877,0.950077,0.352233,0.33478,0.61567,No
+5a6381d868151a001a922324,Who can be in the Victorian law enforcement?,True,False,I don't know,True,,,0,0.371862,0.008775,0.102139,0.102118,0.897675,No
+571cd88ddd7acb1400e4c190,What gas does the airline exothermic reaction produce?,False,True,Oxygen.,False,1.0,1.0,1,0.508806,0.643733,0.873693,0.856586,0.123833,Yes
+5a66978af038b7001ab0c028,What defense was used by Steven Barkan?,True,False,technical defense,False,,,0,0.38675,0.263062,0.137561,0.137535,0.862278,No
+57096505ed30961900e84083,What are the Sky Q mini set top boxes able to connect to?,False,True,A Wi-Fi or Power-line connection.,False,0.0,0.0,0,0.784042,0.018902,0.96432,0.894744,0.033106,Yes
+5a2eced7a83784001a7d24b3,How was the Black Death spread in Europe?,True,False,via Oriental rat fleas living on black rats that were regular passengers on merchant ships.,False,,,0,0.737452,0.012135,0.593162,0.593071,0.406775,Yes
+570d28bdb3d812140066d4a5,Which party is strongest in Victoria's northwestern and eastern regions?,False,True,The Nationals.,False,1.0,1.0,0,0.593529,0.318981,0.87469,0.851707,0.122017,Yes
+5a6398fd7f3c80001a150af1,What gauge of rail lines are used in small fright operators?,True,False,"1,600 mm",False,,,1,0.601103,0.165833,0.733851,0.733743,0.26611,Yes
+5728e8212ca10214002daa6f,What reasons cause failure of the disobedience with authorities?,False,False,I don't know,True,,,0,0.583815,0.005148,0.350163,0.349857,0.64927,No
+5a668b33f038b7001ab0bf91,Where did Francis Heisler plan to have her protest?,True,False,I don't know,True,,,1,0.386104,0.002393,0.019877,0.019861,0.979318,No
+57280f974b864d1900164372,How is civil disobedience typically defined in connection of the citizen's?,False,True,relation to the state and its laws,False,1.0,1.0,1,0.858097,0.989457,0.846774,0.846709,0.153214,Yes
+5a82370631013a001a3352e5,What glass flowers exhibit is included in the Busch-Reisinger Museum?,True,False,Blaschka Glass Flowers,False,,,1,0.534637,0.013161,0.75729,0.75647,0.242447,Yes
+57300137b2c2fd140056871b,Where did Maududi's books place Islam?,False,True,in a modern context,False,0.0,0.8,0,0.677462,0.016485,0.87729,0.877147,0.12269,Yes
+5a6394b768151a001a922397,What is the snowiest peak in Victoria?,True,False,Mount Bogong.,False,,,1,0.607668,0.513452,0.080564,0.080549,0.919263,No
+571cc3dedd7acb1400e4c149,What kind of field is necessary to produce a magnet effect in oxygen molecules?,False,True,magnetic,False,1.0,1.0,0,0.658989,0.018885,0.834027,0.827007,0.164576,Yes
+5a665870846392001a1e1af4,What does an individual conscience not have to be?,True,False,the voice of the people,False,,,1,0.55722,0.064435,0.653764,0.574776,0.304404,Yes
+571a4d1a4faf5e1900b8a95b,The symbol for mercuric oxide is?,False,False,I don't know,True,,,0,0.432213,0.013038,0.020282,0.020282,0.979711,No
+5acfeb2577cf76001a6864b4, Who stated he did not want Israel to vanish?,True,False,President Mahmoud Ahmadinejad,False,,,1,0.433765,0.13476,0.547768,0.136383,0.112597,Mah
+57282dfb4b864d190016466c,When large groups of people all boycott a system or don't pay taxes it can be considered?,False,False,Civil disobedience.,False,,,0,0.353522,0.051809,0.693208,0.69315,0.306766,Yes
+5a2eccc9a83784001a7d249f,Who first came up with the bubonic plague theory?,True,False,I don't know,True,,,1,0.808465,0.00294,0.027059,0.027011,0.97121,No
+570d2c20fed7b91900d45ca7,What is the term for the original Aboriginal people of Victoria?,False,True,Koori,False,1.0,1.0,0,0.533018,0.004474,0.74661,0.746539,0.253366,Yes
+5a2c40b8bfd06b001a5aeaa1,Which company still offers Video On Demand and HD?,True,False,Virgin Media,False,,,0,0.579465,0.010095,0.257214,0.257071,0.742372,No
+57271c235951b619008f860b,What is it called when people in society rebel against laws they think are unfair?,False,True,Civil disobedience.,False,1.0,1.0,0,0.504718,0.10071,0.991613,0.991465,0.008386,Yes
+5ad2685dd7d075001a429278,What type of fire killed the Apollo 1 crew?,True,False,The fire that killed the Apollo 1 crew.,False,,,0,0.574876,0.346891,0.568346,0.568031,0.431415,Yes
+57264991f1498d1400e8db2f,When had the plague reached Alexandria?,False,True,By autumn 1347.,False,0.0,0.8,0,0.767609,0.03488,0.989709,0.989692,0.010291,Yes
+5acfea4977cf76001a686476, What status has the Brotherhood obtained in the non-Islamic world?,True,False,I don't know,True,,,1,0.54363,0.004362,0.040246,0.040239,0.959604,No
+572825a92ca10214002d9efe,Civil disobedients have chosen many different kinds of what type of behaviors?,False,True,different kinds of illegal acts.,False,0.0,0.5714285714285715,0,0.562623,0.113077,0.906439,0.738113,0.076186,Yes
+5a8251c231013a001a3353f2,What actor starred in The Men in Black?,True,False,I don't know,True,,,1,0.342281,0.000433,0.021153,0.021152,0.978788,No
+572812e74b864d19001643d1,What did Thoreau ask a public figure the taxman to do?,False,True,Resign.,False,1.0,1.0,0,0.584268,0.48434,0.68595,0.677639,0.310245,Yes
+5a638e4468151a001a92237b,What percentage of Australia's veal is comes from Victoria?,True,False,I don't know,True,,,1,0.549323,0.004192,0.01218,0.01218,0.987814,No
+5728eb1a3acd2414000e01c9,Anarchists do not want to accept punishment for what reason?,False,True,They don't believe in the legitimacy of any government.,False,0.0,0.9333333333333333,0,0.698894,0.080428,0.971047,0.96107,0.028656,Yes
+5a2ed246a83784001a7d24e6,What was the population of Europe in 1665?,True,False,I don't know,True,,,0,0.537413,0.030899,0.08293,0.082924,0.917014,No
+570d418dfed7b91900d45dbf,What is the lower house of the Victorian parliament called?,False,True,The Legislative Assembly.,False,1.0,1.0,0,0.557595,0.185637,0.986276,0.986119,0.013722,Yes
+5a66978af038b7001ab0c029,What kind of press coverage is there when defendants plead not guilty?,True,False,more,False,,,1,0.537775,0.030072,0.612199,0.612122,0.387752,Yes
+570d4e6cb3d812140066d671,How are Victorian cabinet members chosen?,False,True,I don't know,True,0.0,0.0,1,0.523392,0.043874,0.148673,0.148433,0.849952,No
+5acfed0b77cf76001a686524,What organization has stopped being a major disruptive force in Palestine?,True,False,I don't know,True,,,1,0.593295,0.008348,0.011588,0.011585,0.988129,No
+572825a92ca10214002d9f02,What was the outcome of living in the California Redwood tree?,False,False,I don't know,True,,,1,0.381608,0.002056,0.019035,0.019034,0.980924,No
+5a665747846392001a1e1aed,What is the result of rebellion according to Black's Law Dictionary?,True,False,The defects justifying rebellion must be much more serious than those justifying disobedience.,False,,,1,0.541113,0.838552,0.513642,0.458094,0.433761,Yes
+5727d0f73acd2414000ded14,What South African Vice Consul did Harvard students blockade the speech of? ,False,True,Duke Kent-Brown,False,1.0,1.0,0,0.561776,0.016752,0.779417,0.779279,0.220545,Yes
+5ad24eb1d7d075001a428c64,What is red in both the liquid and solid states?,True,False,Liquid and solid O 2 are clear substances with a light sky-blue color caused by absorption in the red.,False,,,0,0.431746,0.030794,0.678185,0.677455,0.321468,Yes
+571cb010dd7acb1400e4c12b,By what process is singlet oxygen made in the tropophere?,False,True,by the photolysis of ozone by light of short wavelength.,False,0.0,0.9411764705882353,0,0.655826,0.026323,0.640956,0.640783,0.358947,Yes
+5ad251d6d7d075001a428ce8,What does respiration release into the atmosphere?,True,False,into the atmosphere,False,,,0,0.573072,0.008014,0.416165,0.4155,0.582902,No
+57094a79efce8f15003a7dc5,How many of the six total packages available to broadcasters was Setanta awarded?,False,True,Two.,False,1.0,1.0,1,0.582196,0.408039,0.627503,0.604951,0.359109,Yes
+5ad22b87d7d075001a428603,Who was iron thought to have a lot of?,True,False,very,False,,,1,0.294311,0.006238,0.186646,0.186339,0.812013,No
+570d391fb3d812140066d576,Of what mountain system are the Victorian Alps a part?,False,True,The Great Dividing Range.,False,1.0,1.0,0,0.514245,0.025118,0.97992,0.979895,0.02008,Yes
+5a2c0e0dbfd06b001a5ae9af,What platform helped BSkyB to avoid ending their analogue service?,True,False,Sky Digital,False,,,0,0.719738,0.003903,0.312341,0.312231,0.687418,No
+571a53d410f8ca1400304fe5,Silicates of magnesium and iron make up of the Earth's ___,False,True,mantle,False,1.0,1.0,1,0.614962,0.049666,0.0,0.0,0.009804,M
+5acfeb5f77cf76001a6864bb, What was the Soviet Union trying to motivate with its army?,True,False,overthrow their imperialist leaders.,False,,,1,0.421369,0.008654,0.612621,0.612273,0.387159,Yes
+571caac55efbb31900334dc9,What minor amount of liquid oxygen was produced by early French experimenters?,False,True,a few drops,False,1.0,1.0,0,0.641283,0.002535,0.215882,0.215864,0.784051,No
+5a63772268151a001a9222f4,Who feared that Holland might establish their own settlement?,True,False,The French.,False,,,1,0.487972,0.404413,0.613581,0.613453,0.386338,Yes

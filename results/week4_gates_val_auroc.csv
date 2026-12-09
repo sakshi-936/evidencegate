@@ -1,0 +1,4 @@
+experiment,split,method,auroc_all,n_sufficient_all,n_insufficient_all,auroc_m0_answered,n_sufficient_m0_answered,n_insufficient_m0_answered
+week4_gates,val,M1,0.6966,266,334,0.6527,253,200
+week4_gates,val,M2,0.6816,266,334,0.5818,253,200
+week4_gates,val,M3,0.8239,266,334,0.7528,253,200

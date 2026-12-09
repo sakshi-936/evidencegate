@@ -378,3 +378,79 @@ tiny, "question + answer" is not a proper sentence, and short answers like
 
 M4 (a learned gate that combines several signals).
 
+
+
+
+
+\## Week 4: Gate M3 (LLM self-check)
+
+
+
+\*\*What M3 does:\*\* Before trusting the answer, I ask Llama a separate question:
+
+"Do these passages contain enough information to answer the question? Yes or No."
+
+The score is the chance of "Yes" compared with "No" (from the model's token
+
+probabilities). M3 never sees M0's answer, so it is a true check before answering.
+
+
+
+\*\*Probe findings (5 questions):\*\*
+
+\- The 1-5 rating version was useless: Llama said "3" to almost everything.
+
+&#x20; Small models tend to sit on the fence with ratings.
+
+\- The Yes/No probability version worked, but sometimes Llama started answering
+
+&#x20; the question instead of saying Yes/No. Adding "Do not answer the question
+
+&#x20; itself." to the prompt fixed it. I made this one change after looking at
+
+&#x20; 5 validation questions, before seeing any M3 results.
+
+
+
+\*\*Speed:\*\* about 3 seconds per question, because Llama only outputs one word.
+
+M0 needed up to 64 words per answer, which is much slower.
+
+
+
+\*\*Week 4 results (n = 600):\*\*
+
+\- M3: hallucination 46.4%, over-refusal 9.0%, EM 0.58 / F1 0.70
+
+\- AUROC 0.82 on all questions (0.75 on the questions M0 answered),
+
+&#x20; compared with about 0.70 for M1 and M2.
+
+\- M3 is the only gate that stayed under the 10% over-refusal limit on
+
+&#x20; held-out questions. It blocks the most made-up answers and keeps more
+
+&#x20; correct ones than M1.
+
+
+
+\*\*What I learned:\*\* Asking the model itself whether the evidence is enough
+
+works much better than retrieval similarity or a small NLI model. This
+
+matches the Google "Sufficient Context" paper. But the model still makes up
+
+an answer 46% of the time when evidence is missing, so next I will combine
+
+M1, M2 and M3 in a learned gate (M4).
+
+
+
+\*\*One odd case:\*\* 1 of 600 replies had neither Yes nor No in the top 10
+
+candidates (the model started answering, "Sh..." for "Sharia"). Instead of
+
+inventing a score, I asked that one again and looked at the top 20.
+
+The rule is written in the config.
+

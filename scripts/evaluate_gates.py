@@ -1,9 +1,12 @@
-"""Evaluate M0 (no gate), M1 (retrieval score) and M2 (NLI) with cross-fit thresholds.
+"""Evaluate M0 (no gate) and the gates listed in the config (M1, M2, M3, ...) with cross-fit thresholds.
 
 Usage:
-    python scripts/evaluate_gates.py --config configs/week3_gates.yaml
+    python scripts/evaluate_gates.py --config configs/week3_gates.yaml   # M1, M2
+    python scripts/evaluate_gates.py --config configs/week4_gates.yaml   # M1, M2, M3
 
-Reads results/<experiment>_<split>_scores.csv (from compute_gate_scores.py).
+Reads results/<experiment>_<split>_scores.csv (from compute_gate_scores.py or compute_self_check.py).
+gate.methods maps gate name -> score column (default M1, M2). If gate.reproduce_summary_csv
+is set, gates already in that file must get the same numbers again.
 Thresholds: for each fold k, pick the highest t with over-refusal <= target on the
 OTHER folds, apply it to fold k, then pool. No reported number comes from a
 threshold tuned on the same questions. All metrics come from evaluate.py.
@@ -32,10 +35,11 @@ from evidencegate.config import load_config
 from evidencegate.evaluate import abstention_rate, auroc, risk_coverage_curve
 from evidencegate.gate.threshold import choose_threshold, gated_abstentions
 
-GATES: dict[str, str] = {"M1": "m1_score", "M2": "m2_score"}
-LABELS: dict[str, str] = {"M0": "M0: no gate", "M1": "M1: top-1 retrieval score", "M2": "M2: NLI entailment"}
-COLORS: dict[str, str] = {"M1": "#257de0", "M2": "#f47230"}   # categorical slots 1, 2 (dataviz reference palette)
-STYLES: dict[str, str] = {"M1": "-", "M2": "--"}               # second cue besides color
+DEFAULT_GATES: dict[str, str] = {"M1": "m1_score", "M2": "m2_score"}   # used when the config lists no methods
+LABELS: dict[str, str] = {"M0": "M0: no gate", "M1": "M1: top-1 retrieval score", "M2": "M2: NLI entailment",
+                          "M3": "M3: LLM self-check"}
+COLORS: dict[str, str] = {"M1": "#257de0", "M2": "#f47230", "M3": "#00b894"}   # categorical slots 1-3 (dataviz reference palette)
+STYLES: dict[str, str] = {"M1": "-", "M2": "--", "M3": ":"}                     # second cue besides color
 INK, INK_2, GRID = "#191919", "#666666", "#e6e6e6"
 
 
@@ -46,15 +50,18 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def load_scores(path: str | Path) -> pd.DataFrame:
-    """Read the scores CSV with strict True/False columns and text answers."""
+def load_scores(path: str | Path, score_cols: list[str]) -> pd.DataFrame:
+    """Read the scores CSV with strict True/False columns and text answers; gate scores must be present."""
     df = pd.read_csv(path, dtype={"answer": str}, keep_default_na=False)
     for col in ("is_impossible", "sufficient", "m0_abstained"):
         df[col] = df[col].astype(str).map({"True": True, "False": False})
         if df[col].isna().any():
             raise ValueError(f"Column {col!r} in {path} has values other than True/False.")
-    for col in ("exact_match", "f1", "m1_score", "m2_score"):
+    for col in ("exact_match", "f1", *score_cols):
         df[col] = pd.to_numeric(df[col].replace("", np.nan))
+    for col in score_cols:
+        if df[col].isna().any():
+            raise ValueError(f"Gate score column {col!r} in {path} has missing values.")
     return df
 
 
@@ -125,24 +132,45 @@ def check_m0_reproduced(m0_rows: list[dict[str, Any]], week2_summary: Path) -> N
                 raise ValueError(f"M0 {row['group']} {col}: {row[col]} here vs {old.loc[row['group'], col]} in week 2.")
 
 
+def check_gates_reproduced(summary: pd.DataFrame, previous_summary: Path) -> list[str]:
+    """Stop if any method also in an earlier summary CSV got different numbers; return the methods checked.
+
+    Same scores, folds and threshold rule must give the same results, so adding a
+    new gate cannot have changed the old ones.
+    """
+    old = pd.read_csv(previous_summary)
+    cols = ["n", "abstention_rate", "coverage", "over_refusal_rate", "exact_match", "f1", "hallucination_rate"]
+    checked = sorted(set(old["method"]) & set(summary["method"]))
+    for m in checked:
+        a = summary[summary["method"] == m].set_index("group")[cols]
+        b = old[old["method"] == m].set_index("group")[cols]
+        if not a.index.equals(b.index) or not np.allclose(a.to_numpy(float), b.to_numpy(float), atol=1e-4,
+                                                          equal_nan=True):
+            raise ValueError(f"{m} numbers differ from {previous_summary}.")
+    return checked
+
+
 def plot_risk_coverage(curves: dict[str, tuple[list[float], list[float]]],
-                       points: dict[str, tuple[float, float]], target: float, path: Path) -> None:
+                       points: dict[str, tuple[float, float]], target: float, n: int, path: Path) -> None:
     """Risk-coverage curves for the gates, M0 as one point, and the cross-fit operating points."""
     fig, ax = plt.subplots(figsize=(7, 4.6), dpi=150)
-    label_offsets = {"M1": (0, -22), "M2": (0, 14)}   # one below, one above: points sit close together
+    # Points sit close together, so each gets a short tag; the legend explains what the dots are.
+    label_offsets = {"M1": (-16, 6), "M2": (-4, 10), "M3": (-2, -16)}
     for m, (cov, risk) in curves.items():
         ax.plot(cov, risk, STYLES[m], color=COLORS[m], linewidth=2, label=LABELS[m])
         c, r = points[m]
         ax.plot(c, r, "o", markersize=9, color=COLORS[m], markeredgecolor="white", markeredgewidth=2, zorder=4)
-        ax.annotate(f"{m}, threshold for ≤{target:.0%} over-refusal", (c, r), xytext=label_offsets[m],
-                    textcoords="offset points", color=INK, fontsize=8, ha="right")
+        ax.annotate(m, (c, r), xytext=label_offsets[m], textcoords="offset points", color=INK, fontsize=8,
+                    ha="center")
     c, r = points["M0"]
     ax.plot(c, r, "D", markersize=8, color=INK, markeredgecolor="white", markeredgewidth=2, zorder=5,
             label=LABELS["M0"])
+    ax.plot([], [], "o", markersize=8, color=INK_2, markeredgecolor="white", markeredgewidth=2,
+            label=f"Dots: gate at its cross-fit threshold (≤{target:.0%} over-refusal target)")
     ax.annotate("M0", (c, r), xytext=(8, -4), textcoords="offset points", color=INK, fontsize=9)
     ax.set_xlabel("Coverage (share of all questions answered)", color=INK_2)
     ax.set_ylabel("Risk (share of answers that are wrong)", color=INK_2)
-    ax.set_title("Risk vs coverage on validation (n = 600): lower is better", color=INK, fontsize=11, loc="left")
+    ax.set_title(f"Risk vs coverage on validation (n = {n}): lower is better", color=INK, fontsize=11, loc="left")
     ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
     ax.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
     ax.set_xlim(0, 1)
@@ -169,7 +197,8 @@ def main() -> None:
         raise ValueError("Refusing to run experiments on the test split.")
     results_dir = Path(config["output"]["results_dir"])
     prefix = results_dir / f"{config['experiment_name']}_{m0_cfg['split']}"
-    df = load_scores(f"{prefix}_scores.csv")
+    gates: dict[str, str] = dict(gate_cfg.get("methods") or DEFAULT_GATES)
+    df = load_scores(f"{prefix}_scores.csv", list(gates.values()))
     target = float(gate_cfg["target_max_over_refusal"])
     m0 = df["m0_abstained"].tolist()
     correct = (df["sufficient"] & (df["exact_match"] == 1.0)).tolist()   # any answer to insufficient = wrong
@@ -179,20 +208,23 @@ def main() -> None:
     m0_rows = summarize(df, m0)
     per_q = Path(m0_cfg["per_question_csv"])
     check_m0_reproduced(m0_rows, per_q.with_name(per_q.name.replace("_per_question", "_summary")))
-    for col in GATES.values():
+    for col in gates.values():
         assert gated_abstentions(df[col].tolist(), m0, -math.inf) == m0
 
     threshold_rows = []
-    for m, col in GATES.items():
+    for m, col in gates.items():
         systems[m], log = crossfit_abstentions(df, col, target)
         threshold_rows += [{"method": m, **row} for row in log]
 
     summary = pd.DataFrame([{"method": m, **row} for m, flags in systems.items() for row in summarize(df, flags)])
+    reproduced = []
+    if gate_cfg.get("reproduce_summary_csv"):
+        reproduced = check_gates_reproduced(summary, Path(gate_cfg["reproduce_summary_csv"]))
 
     answered = [not a for a in m0]
     labels = df["sufficient"].tolist()
     auroc_rows = []
-    for m, col in GATES.items():
+    for m, col in gates.items():
         sub = [i for i, a in enumerate(answered) if a]
         auroc_rows.append({
             "method": m, "auroc_all": round(auroc(df[col].tolist(), labels), 4),
@@ -202,7 +234,7 @@ def main() -> None:
             "n_insufficient_m0_answered": sum(not labels[i] for i in sub),
         })
 
-    curves = {m: risk_coverage_curve(df[col].tolist(), answered, correct) for m, col in GATES.items()}
+    curves = {m: risk_coverage_curve(df[col].tolist(), answered, correct) for m, col in gates.items()}
     points = {m: operating_point(flags, correct) for m, flags in systems.items()}
     curve_rows = [{"method": m, "kind": "curve", "coverage": round(c, 4), "risk": round(r, 4)}
                   for m, (cov, risk) in curves.items() for c, r in zip(cov, risk)]
@@ -212,6 +244,8 @@ def main() -> None:
     thresholds, aurocs, curve_df = pd.DataFrame(threshold_rows), pd.DataFrame(auroc_rows), pd.DataFrame(curve_rows)
     pd.set_option("display.width", 200)
     print("M0 reproduces the week-2 numbers. Cross-fit target: over-refusal <=", target)
+    if reproduced:
+        print(f"{', '.join(reproduced)} reproduce {gate_cfg['reproduce_summary_csv']}.")
     for frame in (summary, thresholds, aurocs):
         print(frame.to_string(index=False))
     for frame in (summary, thresholds, aurocs, curve_df):
@@ -221,7 +255,7 @@ def main() -> None:
     thresholds.to_csv(f"{prefix}_thresholds.csv", index=False)
     aurocs.to_csv(f"{prefix}_auroc.csv", index=False)
     curve_df.to_csv(f"{prefix}_risk_coverage.csv", index=False)
-    plot_risk_coverage(curves, points, target, Path(f"{prefix}_risk_coverage.png"))
+    plot_risk_coverage(curves, points, target, len(df), Path(f"{prefix}_risk_coverage.png"))
     print(f"Wrote {prefix}_{{summary,thresholds,auroc,risk_coverage}}.csv and {prefix}_risk_coverage.png")
 
 
