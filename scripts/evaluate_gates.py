@@ -1,8 +1,9 @@
-"""Evaluate M0 (no gate) and the gates listed in the config (M1, M2, M3, ...) with cross-fit thresholds.
+"""Evaluate M0 (no gate) and the gates listed in the config (M1, M2, M3, M4, ...) with cross-fit thresholds.
 
 Usage:
     python scripts/evaluate_gates.py --config configs/week3_gates.yaml   # M1, M2
     python scripts/evaluate_gates.py --config configs/week4_gates.yaml   # M1, M2, M3
+    python scripts/evaluate_gates.py --config configs/week5_gates.yaml   # M1-M3 + learned M4, M4-full
 
 Reads results/<experiment>_<split>_scores.csv (from compute_gate_scores.py or compute_self_check.py).
 gate.methods maps gate name -> score column (default M1, M2). If gate.reproduce_summary_csv
@@ -11,16 +12,22 @@ Thresholds: for each fold k, pick the highest t with over-refusal <= target on t
 OTHER folds, apply it to fold k, then pool. No reported number comes from a
 threshold tuned on the same questions. All metrics come from evaluate.py.
 
+gate.learned lists logistic-regression gates (name -> feature columns). For each fold k
+the model is trained on the other folds; its threshold comes from inner out-of-fold
+scores within those folds, so fold k is never used to train or to pick the threshold.
+
 Writes:
     results/<experiment>_<split>_summary.csv          M0/M1/M2 x groups: n, hallucination, over-refusal, EM, F1, coverage
     results/<experiment>_<split>_thresholds.csv       per method and fold: threshold, over-refusal on tune and held-out halves
     results/<experiment>_<split>_auroc.csv            AUROC of each gate score (sufficient vs insufficient)
     results/<experiment>_<split>_risk_coverage.csv    curve points per gate, plus operating points
     results/<experiment>_<split>_risk_coverage.png    the plot
+    results/<experiment>_<split>_learned_weights.csv  learned gates only: standardized weight per feature and fold
 """
 
 import argparse
 import math
+from functools import partial
 from pathlib import Path
 from typing import Any
 
@@ -33,13 +40,16 @@ import pandas as pd
 
 from evidencegate.config import load_config
 from evidencegate.evaluate import abstention_rate, auroc, risk_coverage_curve
-from evidencegate.gate.threshold import choose_threshold, gated_abstentions
+from evidencegate.gate.learned import fit_gate, gate_weights, score_gate
+from evidencegate.gate.threshold import choose_threshold, crossfit_learned, gated_abstentions
 
 DEFAULT_GATES: dict[str, str] = {"M1": "m1_score", "M2": "m2_score"}   # used when the config lists no methods
 LABELS: dict[str, str] = {"M0": "M0: no gate", "M1": "M1: top-1 retrieval score", "M2": "M2: NLI entailment",
-                          "M3": "M3: LLM self-check"}
-COLORS: dict[str, str] = {"M1": "#257de0", "M2": "#f47230", "M3": "#00b894"}   # categorical slots 1-3 (dataviz reference palette)
-STYLES: dict[str, str] = {"M1": "-", "M2": "--", "M3": ":"}                     # second cue besides color
+                          "M3": "M3: LLM self-check", "M4": "M4: learned (M1-M3 scores)",
+                          "M4-full": "M4-full: learned (8 features, ablation)"}
+COLORS: dict[str, str] = {"M1": "#257de0", "M2": "#f47230", "M3": "#00b894",   # categorical slots 1-5
+                          "M4": "#f2a600", "M4-full": "#ee7fac"}               # (dataviz reference palette)
+STYLES: dict[str, str] = {"M1": "-", "M2": "--", "M3": ":", "M4": "-", "M4-full": "-."}   # second cue besides color
 INK, INK_2, GRID = "#191919", "#666666", "#e6e6e6"
 
 
@@ -155,13 +165,15 @@ def plot_risk_coverage(curves: dict[str, tuple[list[float], list[float]]],
     """Risk-coverage curves for the gates, M0 as one point, and the cross-fit operating points."""
     fig, ax = plt.subplots(figsize=(7, 4.6), dpi=150)
     # Points sit close together, so each gets a short tag; the legend explains what the dots are.
-    label_offsets = {"M1": (-16, 6), "M2": (-4, 10), "M3": (-2, -16)}
+    # Tags sit away from the cluster of dots, each with a thin leader line back to its dot.
+    label_offsets = {"M1": (-34, 34), "M2": (6, 40), "M3": (-60, -34), "M4": (-90, -6), "M4-full": (8, -44)}
     for m, (cov, risk) in curves.items():
         ax.plot(cov, risk, STYLES[m], color=COLORS[m], linewidth=2, label=LABELS[m])
         c, r = points[m]
         ax.plot(c, r, "o", markersize=9, color=COLORS[m], markeredgecolor="white", markeredgewidth=2, zorder=4)
         ax.annotate(m, (c, r), xytext=label_offsets[m], textcoords="offset points", color=INK, fontsize=8,
-                    ha="center")
+                    ha="center", va="center",
+                    arrowprops={"arrowstyle": "-", "color": INK_2, "linewidth": 0.6, "shrinkA": 2, "shrinkB": 5})
     c, r = points["M0"]
     ax.plot(c, r, "D", markersize=8, color=INK, markeredgecolor="white", markeredgewidth=2, zorder=5,
             label=LABELS["M0"])
@@ -182,7 +194,7 @@ def plot_risk_coverage(curves: dict[str, tuple[list[float], list[float]]],
     for side in ("left", "bottom"):
         ax.spines[side].set_color(INK_2)
     ax.tick_params(colors=INK_2)
-    ax.legend(frameon=False, loc="upper left", labelcolor=INK, fontsize=9)
+    ax.legend(frameon=False, loc="lower right", labelcolor=INK, fontsize=8)
     fig.tight_layout()
     fig.savefig(path)
     plt.close(fig)
@@ -198,7 +210,9 @@ def main() -> None:
     results_dir = Path(config["output"]["results_dir"])
     prefix = results_dir / f"{config['experiment_name']}_{m0_cfg['split']}"
     gates: dict[str, str] = dict(gate_cfg.get("methods") or DEFAULT_GATES)
-    df = load_scores(f"{prefix}_scores.csv", list(gates.values()))
+    learned: dict[str, list[str]] = {m: list(spec["features"]) for m, spec in (gate_cfg.get("learned") or {}).items()}
+    feature_cols = sorted({f for feats in learned.values() for f in feats} - set(gates.values()))
+    df = load_scores(f"{prefix}_scores.csv", list(gates.values()) + feature_cols)
     target = float(gate_cfg["target_max_over_refusal"])
     m0 = df["m0_abstained"].tolist()
     correct = (df["sufficient"] & (df["exact_match"] == 1.0)).tolist()   # any answer to insufficient = wrong
@@ -211,10 +225,19 @@ def main() -> None:
     for col in gates.values():
         assert gated_abstentions(df[col].tolist(), m0, -math.inf) == m0
 
-    threshold_rows = []
+    threshold_rows, weight_rows = [], []
+    gate_scores: dict[str, list[float]] = {m: df[col].tolist() for m, col in gates.items()}
     for m, col in gates.items():
         systems[m], log = crossfit_abstentions(df, col, target)
         threshold_rows += [{"method": m, **row} for row in log]
+    for m, feats in learned.items():
+        gate_scores[m], systems[m], log, w = crossfit_learned(
+            df[feats].to_numpy(float), df["sufficient"].tolist(), m0, df["fold"].tolist(), target,
+            inner_folds=int(gate_cfg["learned_inner_folds"]), seed=int(config["seed"]),
+            fit=partial(fit_gate, seed=int(config["seed"]), C=float(gate_cfg["learned_C"])),
+            score=score_gate, weights=partial(gate_weights, feature_names=feats))
+        threshold_rows += [{"method": m, **row} for row in log]
+        weight_rows += [{"method": m, **row} for row in w]
 
     summary = pd.DataFrame([{"method": m, **row} for m, flags in systems.items() for row in summarize(df, flags)])
     reproduced = []
@@ -224,17 +247,17 @@ def main() -> None:
     answered = [not a for a in m0]
     labels = df["sufficient"].tolist()
     auroc_rows = []
-    for m, col in gates.items():
+    for m, scores in gate_scores.items():
         sub = [i for i, a in enumerate(answered) if a]
         auroc_rows.append({
-            "method": m, "auroc_all": round(auroc(df[col].tolist(), labels), 4),
+            "method": m, "auroc_all": round(auroc(scores, labels), 4),
             "n_sufficient_all": sum(labels), "n_insufficient_all": len(labels) - sum(labels),
-            "auroc_m0_answered": round(auroc([df[col].iloc[i] for i in sub], [labels[i] for i in sub]), 4),
+            "auroc_m0_answered": round(auroc([scores[i] for i in sub], [labels[i] for i in sub]), 4),
             "n_sufficient_m0_answered": sum(labels[i] for i in sub),
             "n_insufficient_m0_answered": sum(not labels[i] for i in sub),
         })
 
-    curves = {m: risk_coverage_curve(df[col].tolist(), answered, correct) for m, col in gates.items()}
+    curves = {m: risk_coverage_curve(scores, answered, correct) for m, scores in gate_scores.items()}
     points = {m: operating_point(flags, correct) for m, flags in systems.items()}
     curve_rows = [{"method": m, "kind": "curve", "coverage": round(c, 4), "risk": round(r, 4)}
                   for m, (cov, risk) in curves.items() for c, r in zip(cov, risk)]
@@ -242,19 +265,25 @@ def main() -> None:
                    for m, (c, r) in points.items()]
 
     thresholds, aurocs, curve_df = pd.DataFrame(threshold_rows), pd.DataFrame(auroc_rows), pd.DataFrame(curve_rows)
+    weights_df = pd.DataFrame(weight_rows)
     pd.set_option("display.width", 200)
     print("M0 reproduces the week-2 numbers. Cross-fit target: over-refusal <=", target)
     if reproduced:
         print(f"{', '.join(reproduced)} reproduce {gate_cfg['reproduce_summary_csv']}.")
     for frame in (summary, thresholds, aurocs):
         print(frame.to_string(index=False))
-    for frame in (summary, thresholds, aurocs, curve_df):
+    if learned:
+        print(weights_df.pivot_table(index="feature", columns=["method", "held_out_fold"], values="weight",
+                                     sort=False).to_string())
+    for frame in (summary, thresholds, aurocs, curve_df, *([weights_df] if learned else [])):
         frame.insert(0, "experiment", config["experiment_name"])
         frame.insert(1, "split", m0_cfg["split"])
     summary.to_csv(f"{prefix}_summary.csv", index=False)
     thresholds.to_csv(f"{prefix}_thresholds.csv", index=False)
     aurocs.to_csv(f"{prefix}_auroc.csv", index=False)
     curve_df.to_csv(f"{prefix}_risk_coverage.csv", index=False)
+    if learned:
+        weights_df.to_csv(f"{prefix}_learned_weights.csv", index=False)
     plot_risk_coverage(curves, points, target, len(df), Path(f"{prefix}_risk_coverage.png"))
     print(f"Wrote {prefix}_{{summary,thresholds,auroc,risk_coverage}}.csv and {prefix}_risk_coverage.png")
 

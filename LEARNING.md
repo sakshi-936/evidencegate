@@ -454,3 +454,75 @@ inventing a score, I asked that one again and looked at the top 20.
 
 The rule is written in the config.
 
+
+
+\## Week 5: Gate M4 (learned logistic regression)
+
+
+
+\*\*What M4 does:\*\* It combines the guard scores into one better score using
+
+logistic regression. It learns one weight per input, adds them up, and turns
+
+the total into a probability that the evidence is sufficient.
+
+I wrote the training and scoring functions myself (fit\_gate, score\_gate,
+
+gate\_weights in learned.py).
+
+
+
+\*\*Standardising:\*\* Before training, each input is rescaled to the same spread.
+
+Then each weight means "how much the odds of sufficient go up when this input
+
+goes up by one typical step", so the weights can be compared.
+
+The scaler is inside the pipeline, so training and scoring always scale the
+
+same way.
+
+
+
+\*\*Leak-free threshold:\*\* For each half, M4 is trained on the other half.
+
+Inside that training half, 5 small models score the questions they did not
+
+see, and the threshold is chosen from those scores. Only then is the held-out
+
+half scored. The held-out half is never used to train or to tune.
+
+
+
+\*\*Results (n = 600):\*\*
+
+\- M4 (M1-M3 scores): hallucination 43.7%, over-refusal 8.3%, AUROC 0.83
+
+&#x20; (0.77 on questions M0 answered). Best so far.
+
+\- M4-full (8 features): 45.8% / 7.9%. The 5 extra features added noise.
+
+
+
+\*\*Learned weights:\*\* The LLM self-check (M3) matters most, about twice as much
+
+as anything else. Retrieval similarity (M1) is second: weak alone, but it adds
+
+different information. NLI (M2) adds very little.
+
+
+
+\*\*Lessons:\*\*
+
+\- Simpler can be better: 3 inputs beat 8 (the ablation showed this).
+
+\- If a weight changes sign between the two halves, don't read meaning into it.
+
+\- The gains are small (about 9 fewer wrong answers out of 334) and there are
+
+&#x20; no confidence intervals yet, so this is promising, not proven.
+
+\- I chose the 3-score version on validation; the test split (week 6) will
+
+&#x20; give the fair final check.
+

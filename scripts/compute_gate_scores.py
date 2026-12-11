@@ -27,7 +27,7 @@ from evidencegate.gate.nli import NLIGate, entailment_index, load_nli_model, mak
 from evidencegate.gate.retrieval_score import RetrievalScoreGate
 from evidencegate.gate.threshold import assign_folds
 from evidencegate.m0 import load_m0
-from evidencegate.retrieve import MiniLMEncoder, RetrievedPassage, load_index, retrieve
+from evidencegate.retrieve import MiniLMEncoder, RetrievedPassage, check_same_passages, load_index, retrieve
 
 
 def parse_args() -> argparse.Namespace:
@@ -36,14 +36,6 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--config", required=True, help="Path to experiment YAML config")
     parser.add_argument("--force", action="store_true", help="Recompute even if the scores file exists")
     return parser.parse_args()
-
-
-def check_same_passages(saved_ids: list[str], retrieved: list[list[RetrievedPassage]]) -> None:
-    """Stop if re-retrieval does not give the exact passages (and order) M0 saw."""
-    bad = [i for i, (s, r) in enumerate(zip(saved_ids, retrieved)) if s.split("|") != [p.chunk_id for p in r]]
-    if bad:
-        raise ValueError(f"{len(bad)} questions retrieved different passages than M0 (first row: {bad[0]}). "
-                         "Index or retrieval settings changed since M0 was run.")
 
 
 def count_truncated(model_name: str, df: pd.DataFrame, retrieved: list[list[RetrievedPassage]], max_len: int) -> int:

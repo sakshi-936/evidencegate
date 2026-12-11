@@ -1,0 +1,37 @@
+experiment_name: week5_gates
+seed: 42
+
+data:
+  url: https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json
+  raw_path: data/raw/squad2/dev-v2.0.json
+
+m0:
+  per_question_csv: results/week2_generation_m0_val_per_question.csv   # M0 answers + EM/F1
+  split: val                 # never test
+  abstain_text: "I don't know"
+
+retrieval:                   # must match week2_generation_m0.yaml so passages are identical (checked)
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 32
+  index_dir: data/processed/squad2/index_minilm
+  top_k_passages: 5
+
+base_scores_csv: results/week4_gates_val_scores.csv   # folds + M1/M2/M3 scores; M4 features are added to it
+
+gate:
+  methods:                   # single-score gates: name -> score column (threshold from the other fold)
+    M1: m1_score
+    M2: m2_score
+    M3: m3_score
+  learned:                   # logistic-regression gates: threshold from inner out-of-fold scores of the training half
+    M4:                      # main M4 (chosen on validation): only the three existing gate scores
+      features: [m1_score, m2_logit, m3_logit]
+    M4-full:                 # ablation: the three gate scores + five cheap retrieval features
+      features: [m1_score, m2_logit, m3_logit, ret_gap, ret_mean5, n_articles5, answer_in_passages, q_overlap_top1]
+  learned_inner_folds: 5     # inner CV inside each training half, for the threshold
+  learned_C: 1.0             # L2 strength (fixed, not tuned)
+  reproduce_summary_csv: results/week4_gates_val_summary.csv   # M0-M3 rows must match week 4 exactly
+  target_max_over_refusal: 0.10
+
+output:
+  results_dir: results

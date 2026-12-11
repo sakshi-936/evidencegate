@@ -88,3 +88,13 @@ def retrieve(
         ]
         results.append(passages)
     return results
+
+
+def check_same_passages(saved_ids: list[str], retrieved: list[list[RetrievedPassage]]) -> None:
+    """Stop if re-retrieval does not give the exact passages (and order) saved as "id1|id2|..." strings."""
+    if len(saved_ids) != len(retrieved):
+        raise ValueError(f"{len(saved_ids)} saved rows but {len(retrieved)} retrieved rows.")
+    bad = [i for i, (s, r) in enumerate(zip(saved_ids, retrieved)) if s.split("|") != [p.chunk_id for p in r]]
+    if bad:
+        raise ValueError(f"{len(bad)} questions retrieved different passages than M0 (first row: {bad[0]}). "
+                         "Index or retrieval settings changed since M0 was run.")

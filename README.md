@@ -12,7 +12,7 @@ Can a lightweight evidence-sufficiency check, run before the model answers, redu
 ## Pipeline
 
 1. **Retrieve:** questions and passages are embedded with `all-MiniLM-L6-v2`; FAISS returns the top 5 passages.
-2. **Gate:** a sufficiency score decides whether the evidence is enough. If the score is below a threshold, the answer is replaced by "I don't know". M1 to M3 are evaluated; M4 and M5 are in progress.
+2. **Gate:** a sufficiency score decides whether the evidence is enough. If the score is below a threshold, the answer is replaced by "I don't know". M1 to M4 are evaluated; M5 is in progress.
 3. **Answer or abstain:** a local `llama3.2:3b` model (via Ollama) answers from the passages, or the system replies "I don't know".
 
 ## Data
@@ -96,6 +96,50 @@ How well each gate score separates "evidence present" from "evidence missing" (A
 - The prompt line "Do not answer the question itself." was added after a 5-question probe on the validation split. Without it, the model sometimes began answering instead of replying Yes or No.
 - One reply had neither Yes nor No among the top 10 first-token candidates. That question was asked again with the top 20 candidates; the score definition is unchanged.
 
+### Week 5: gate M4, learned logistic regression (n = 600, same M0 answers and passages, no new LLM calls)
+
+M4 combines existing signals with logistic regression. Features are standardised; L2 regularisation with C = 1.0 is fixed, not tuned. Two variants were compared:
+
+- **M4 (main):** the M1, M2 and M3 scores (M2 and M3 as logits).
+- **M4-full (ablation):** the same three scores plus five cheap retrieval features: top-1 minus top-2 retrieval score, mean top-5 score, number of distinct articles in the top 5, whether M0's answer occurs in the passages, and question-word overlap with the top passage.
+
+Cross-fit as before, with one change to avoid leakage: each half's threshold comes from 5-fold out-of-fold scores inside the training half, so the held-out half is never used to train a model or to pick a threshold.
+
+| System | Hallucination (evidence missing, n = 334) | Over-refusal (evidence present, n = 266) | EM / F1 (evidence present) |
+| --- | --- | --- | --- |
+| M0: no gate | 59.9% | 4.9% | 0.61 / 0.73 |
+| M1: top-1 retrieval score | 47.6% | 12.0% | 0.56 / 0.67 |
+| M2: NLI entailment | 55.4% | 10.5% | 0.58 / 0.69 |
+| M3: LLM self-check | 46.4% | 9.0% | 0.58 / 0.70 |
+| M4: learned, M1-M3 scores (main) | **43.7%** | 8.3% | 0.59 / 0.71 |
+| M4-full: learned, 8 features (ablation) | 45.8% | 7.9% | 0.59 / 0.72 |
+
+How well each gate score separates "evidence present" from "evidence missing" (AUROC; learned gates scored by the model not trained on each question):
+
+| Gate | All 600 questions | Only questions M0 answered (n = 453) |
+| --- | --- | --- |
+| M1 | 0.70 | 0.65 |
+| M2 | 0.68 | 0.58 |
+| M3 | 0.82 | 0.75 |
+| M4 | **0.83** | **0.77** |
+| M4-full | 0.83 | 0.76 |
+
+Learned weights of M4 (standardised: change in log-odds of "sufficient" per one standard deviation of the feature; one value per cross-fit half, from `results/week5_gates_val_learned_weights.csv`):
+
+| Feature | Half 0 | Half 1 |
+| --- | --- | --- |
+| M3 score (logit) | 1.07 | 1.43 |
+| M1 score | 0.54 | 0.55 |
+| M2 score (logit) | 0.21 | 0.34 |
+
+![Risk-coverage curve, M1 to M4](results/week5_gates_val_risk_coverage.png)
+
+**Finding:** Combining the gate scores gives a small gain over M3 alone. M4 lowers hallucination from 46.4% to 43.7% (2.7 points) at 8.3% over-refusal, within the 10% target. The LLM self-check carries the most weight, then the top-1 retrieval score; NLI adds the least. The extra retrieval features do not help: M4-full is slightly worse than M4, and some of its extra weights change sign between halves. Held-out over-refusal per half was 7.5% and 9.0% for M4 (M3: 6.0% and 12.0%). The differences are a few questions (one point of hallucination is about 3.3 questions), and there are no confidence intervals yet.
+
+**Choice of main M4:** the three-score version was chosen as the main M4 on the validation split, because it is simpler and did better than M4-full. It will be checked once on the test split in week 6; the test split has not been used so far.
+
+**Note on the M4 setup:** thresholds come from inner models trained on 80% of each training half, while the final model uses 100%, so its scores may be slightly shifted from the ones the threshold was picked on.
+
 ## Methods
 
 | ID | Method | Status |
@@ -104,7 +148,7 @@ How well each gate score separates "evidence present" from "evidence missing" (A
 | M1 | Retrieval-score threshold | Done (week 3) |
 | M2 | NLI entailment check (`cross-encoder/nli-deberta-v3-xsmall`) | Done (week 3) |
 | M3 | LLM self-check (`llama3.2:3b`, P(Yes) from token log-probabilities) | Done (week 4) |
-| M4 | Learned gate (logistic regression on features) | Planned |
+| M4 | Learned gate: logistic regression on the M1-M3 scores (an 8-feature variant, M4-full, was an ablation) | Done (week 5); test-split check in week 6 |
 | M5 | Re-retrieve, then gate | Planned |
 
 ## Run it (Windows)
@@ -133,6 +177,10 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe scripts\compute_self_check.py --config configs\week4_gates.yaml
 .\.venv\Scripts\python.exe scripts\evaluate_gates.py --config configs\week4_gates.yaml
 
+# Week 5 gate M4 (uses the saved scores; no Ollama needed)
+.\.venv\Scripts\python.exe scripts\compute_features.py --config configs\week5_gates.yaml
+.\.venv\Scripts\python.exe scripts\evaluate_gates.py --config configs\week5_gates.yaml
+
 # Tests
 .\.venv\Scripts\python.exe -m pytest -q
 ```
@@ -144,8 +192,8 @@ Every reported number is written to `results/` by a script, and every experiment
 ```
 configs/            one YAML file per experiment
 scripts/            download, index, generation, gate and scoring scripts
-src/evidencegate/   retrieval, generation, gates (M1, M2, M3), sampling, splits and evaluation code
-tests/              pytest tests (113 passing)
+src/evidencegate/   retrieval, generation, gates (M1 to M4), sampling, splits and evaluation code
+tests/              pytest tests (134 passing)
 results/            CSV results and plots written by the scripts
 ```
 
