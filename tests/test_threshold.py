@@ -5,8 +5,8 @@ import math
 import numpy as np
 import pytest
 
-from evidencegate.gate.threshold import (assign_folds, choose_threshold, crossfit_learned, gated_abstentions,
-                                         out_of_fold_scores)
+from evidencegate.gate.threshold import (assign_folds, choose_threshold, crossfit_learned,
+                                         fit_learned_with_threshold, gated_abstentions, out_of_fold_scores)
 
 SUFF_SCORES = [0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3, 0.2, 0.1, 0.05]   # 10 sufficient questions
 
@@ -130,6 +130,20 @@ def test_crossfit_learned_scores_every_row_once_and_is_deterministic() -> None:
         t = log[folds[i]]["threshold"]
         assert flag == (m0[i] or scores[i] < t)
     assert _run(_Spy(), X, suff, m0, folds)[1] == flags
+
+
+def test_fit_learned_with_threshold_uses_out_of_fold_scores_then_all_rows() -> None:
+    # Week 6: train on all validation rows; threshold from inner out-of-fold scores of those rows.
+    X, suff, m0, _ = _toy_problem()
+    spy = _Spy()
+    model, t, oof = fit_learned_with_threshold(X, np.array(suff), m0, 0.10, inner_folds=5, seed=3,
+                                               fit=spy.fit, score=spy.score)
+    assert model == "model"
+    assert len(spy.trained_on) == 6                                   # 5 inner models + 1 final
+    assert all(len(ids) < len(suff) for ids in spy.trained_on[:5])    # inner models leave rows out
+    assert spy.trained_on[5] == set(range(len(suff)))                 # final model sees every row
+    assert oof == pytest.approx(X[:, 1].tolist())
+    assert t == choose_threshold(X[:, 1].tolist(), suff, m0, 0.10)
 
 
 def test_out_of_fold_scores_cover_every_row() -> None:

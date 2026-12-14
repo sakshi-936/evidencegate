@@ -27,6 +27,7 @@ from evidencegate.gate.nli import NLIGate, entailment_index, load_nli_model, mak
 from evidencegate.gate.retrieval_score import RetrievalScoreGate
 from evidencegate.gate.threshold import assign_folds
 from evidencegate.m0 import load_m0
+from evidencegate.protocol import guard_split, stage_path
 from evidencegate.retrieve import MiniLMEncoder, RetrievedPassage, check_same_passages, load_index, retrieve
 
 
@@ -35,6 +36,8 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--config", required=True, help="Path to experiment YAML config")
     parser.add_argument("--force", action="store_true", help="Recompute even if the scores file exists")
+    parser.add_argument("--allow-test-split", action="store_true",
+                        help="Required to score the test split (protocol must be committed)")
     return parser.parse_args()
 
 
@@ -76,10 +79,10 @@ def main() -> None:
     random.seed(seed)
     np.random.seed(seed)
     m0_cfg, ret_cfg, gate_cfg = config["m0"], config["retrieval"], config["gate"]
-    if m0_cfg["split"] == "test":
-        raise ValueError("Refusing to run experiments on the test split.")
+    guard_split(config, args.config, m0_cfg["split"], args.allow_test_split)
 
-    out_path = Path(config["output"]["results_dir"]) / f"{config['experiment_name']}_{m0_cfg['split']}_scores.csv"
+    out_path = stage_path(config, "scores_m1m2",
+                          Path(config["output"]["results_dir"]) / f"{config['experiment_name']}_{m0_cfg['split']}_scores.csv")
     if out_path.exists() and not args.force:
         print(f"{out_path} already exists; use --force to recompute.")
         return

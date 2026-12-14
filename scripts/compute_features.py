@@ -24,6 +24,7 @@ from evidencegate.config import load_config
 from evidencegate.gate.features import (answer_in_passages, mean_top_k, n_distinct_articles, question_overlap,
                                         retrieval_gap, safe_logit)
 from evidencegate.m0 import load_m0, passages_by_id
+from evidencegate.protocol import guard_split, stage_path
 from evidencegate.retrieve import MiniLMEncoder, check_same_passages, load_index, retrieve
 
 FEATURE_COLS = ["m2_logit", "m3_logit", "ret_gap", "ret_mean5", "n_articles5", "answer_in_passages",
@@ -35,6 +36,8 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--config", required=True, help="Path to experiment YAML config")
     parser.add_argument("--force", action="store_true", help="Recompute even if the scores file exists")
+    parser.add_argument("--allow-test-split", action="store_true",
+                        help="Required for the test split (protocol must be committed)")
     return parser.parse_args()
 
 
@@ -63,16 +66,17 @@ def main() -> None:
     random.seed(config["seed"])
     np.random.seed(config["seed"])
     m0_cfg, ret_cfg = config["m0"], config["retrieval"]
-    if m0_cfg["split"] == "test":
-        raise ValueError("Refusing to run experiments on the test split.")
+    guard_split(config, args.config, m0_cfg["split"], args.allow_test_split)
 
-    out_path = Path(config["output"]["results_dir"]) / f"{config['experiment_name']}_{m0_cfg['split']}_scores.csv"
+    out_path = stage_path(config, "scores",
+                          Path(config["output"]["results_dir"]) / f"{config['experiment_name']}_{m0_cfg['split']}_scores.csv")
     if out_path.exists() and not args.force:
         print(f"{out_path} already exists; use --force to recompute.")
         return
 
     m0 = load_m0(m0_cfg["per_question_csv"])
-    base = pd.read_csv(config["base_scores_csv"], dtype={"answer": str}, keep_default_na=False)
+    base_csv = stage_path(config, "scores_m1m3", config.get("base_scores_csv"))
+    base = pd.read_csv(base_csv, dtype={"answer": str}, keep_default_na=False)
     print(f"Loaded {len(m0)} M0 answers and {len(base)} rows of week-4 scores")
 
     index, chunks, _ = load_index(ret_cfg["index_dir"], ret_cfg["embedding_model"])

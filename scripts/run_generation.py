@@ -3,6 +3,7 @@
 Usage:
     python scripts/run_generation.py --config configs/week2_generation_m0.yaml --limit 10   # timing run
     python scripts/run_generation.py --config configs/week2_generation_m0.yaml              # full sample
+    python scripts/run_generation.py --config configs/week6_test.yaml --allow-test-split    # final test run
 
 Writes (gitignored, under run_dir):
     answers.jsonl      one JSON record per question, appended as it goes
@@ -29,6 +30,7 @@ from evidencegate.generate import (
     load_done,
     run_fingerprint,
 )
+from evidencegate.protocol import guard_split
 from evidencegate.retrieve import MiniLMEncoder, load_index, retrieve
 from evidencegate.sampling import balanced_sample, label_sufficiency, split_questions
 from evidencegate.splits import split_titles
@@ -42,6 +44,8 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--config", required=True, help="Path to experiment YAML config")
     parser.add_argument("--limit", type=int, default=None, help="Only process the first N sampled questions")
+    parser.add_argument("--allow-test-split", action="store_true",
+                        help="Required to run on the test split (protocol must be committed)")
     return parser.parse_args()
 
 
@@ -75,8 +79,7 @@ def main() -> None:
     np.random.seed(seed)
     gen_cfg, ret_cfg = config["generation"], config["retrieval"]
     split_name = config["sample"]["split"]
-    if split_name == "test":
-        raise ValueError("Refusing to run experiments on the test split.")
+    guard_split(config, args.config, split_name, args.allow_test_split)
 
     data = load_squad(config["data"]["raw_path"])
     validate_squad(data)

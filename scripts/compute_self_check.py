@@ -25,9 +25,10 @@ import pandas as pd
 from tqdm import tqdm
 
 from evidencegate.config import load_config
-from evidencegate.gate.self_check import SelfCheckGate, self_check_fingerprint
+from evidencegate.gate.self_check import SelfCheckGate, apply_fallback, self_check_fingerprint
 from evidencegate.generate import append_record, check_or_write_fingerprint, load_done
 from evidencegate.m0 import load_m0, passages_by_id
+from evidencegate.protocol import guard_split, stage_path
 from evidencegate.retrieve import load_index
 
 RECORDS_FILE = "self_check.jsonl"
@@ -40,6 +41,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--probe", action="store_true", help="Try both modes on 5 questions; write nothing")
     parser.add_argument("--limit", type=int, default=None, help="Only score the next N questions not yet done")
     parser.add_argument("--force", action="store_true", help="Rewrite the scores CSV even if it exists")
+    parser.add_argument("--allow-test-split", action="store_true",
+                        help="Required to score the test split (protocol must be committed)")
     return parser.parse_args()
 
 
@@ -105,13 +108,16 @@ def print_timing(seconds: list[float], n_total: int, n_done: int) -> None:
           f"about {(n_total - n_done) * mean / 3600:.1f} hours")
 
 
-def build_scores_csv(base_csv: str | Path, ids: list[str], done: dict[str, dict[str, Any]], mode: str) -> pd.DataFrame:
+def build_scores_csv(base_csv: str | Path, ids: list[str], done: dict[str, dict[str, Any]], mode: str,
+                     with_fallback_column: bool = False) -> pd.DataFrame:
     """Week-3 scores CSV (kept as text, so its columns are unchanged) plus the M3 columns."""
     base = pd.read_csv(base_csv, dtype=str, keep_default_na=False)
     if base["id"].tolist() != ids:
         raise ValueError(f"{base_csv} does not have the same questions in the same order as the M0 CSV.")
     recs = [done[i] for i in ids]
     base["m3_score"] = [round(r["score"], 6) for r in recs]
+    if with_fallback_column:
+        base["m3_fallback"] = [bool(r.get("fallback", False)) for r in recs]
     if mode == "logprob":
         base["m3_p_yes"] = [r["p_yes"] for r in recs]
         base["m3_p_no"] = [r["p_no"] for r in recs]
@@ -129,8 +135,9 @@ def main() -> None:
     random.seed(seed)
     np.random.seed(seed)
     m0_cfg, ret_cfg, sc_cfg = config["m0"], config["retrieval"], config["self_check"]
-    if m0_cfg["split"] == "test":
-        raise ValueError("Refusing to run experiments on the test split.")
+    guard_split(config, args.config, m0_cfg["split"], args.allow_test_split)
+    if args.probe and m0_cfg["split"] == "test":
+        raise ValueError("--probe is a design tool for validation; it is never run on the test split.")
 
     df = load_m0(m0_cfg["per_question_csv"])
     _, chunks, _ = load_index(ret_cfg["index_dir"], ret_cfg["embedding_model"])
@@ -173,19 +180,27 @@ def main() -> None:
         done = load_done(records_path)   # later lines replace earlier ones for the same id
     n_retried = sum("retried_top_logprobs" in r for r in done.values())
     print(f"Replies scored after a top-{sc_cfg.get('retry_top_logprobs')} retry: {n_retried}")
-    unusable = [i for i in df["id"] if not done[i]["usable"]]
-    if unusable:
+    ids = df["id"].tolist()
+    unusable = [i for i in ids if not done[i]["usable"]]
+    fallback = sc_cfg.get("unusable_fallback_score")
+    if unusable and fallback is None:
         print(f"{len(unusable)} replies had no usable score (first ids: {unusable[:5]}). "
               f"Inspect {records_path} before evaluating; no scores CSV written.")
         return
+    if fallback is not None:
+        done, used = apply_fallback(done, ids, float(fallback))
+        print(f"Replies still unusable after the retry, given the fallback score {fallback}: {len(used)}"
+              + (f" (ids: {used})" if used else ""))
 
-    out_path = Path(config["output"]["results_dir"]) / f"{config['experiment_name']}_{m0_cfg['split']}_scores.csv"
+    default_out = Path(config["output"]["results_dir"]) / f"{config['experiment_name']}_{m0_cfg['split']}_scores.csv"
+    out_path = stage_path(config, "scores_m1m3", default_out)
     if out_path.exists() and not args.force:
         print(f"{out_path} already exists; use --force to rewrite.")
         return
-    scores = build_scores_csv(config["base_scores_csv"], df["id"].tolist(), done, mode)
+    base_csv = stage_path(config, "scores_m1m2", config.get("base_scores_csv"))
+    scores = build_scores_csv(base_csv, ids, done, mode, with_fallback_column=fallback is not None)
     scores.to_csv(out_path, index=False)
-    print(f"All {len(df)} replies usable. Wrote {out_path}")
+    print(f"Wrote {out_path}")
 
 
 if __name__ == "__main__":

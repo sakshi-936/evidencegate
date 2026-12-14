@@ -3,6 +3,9 @@
 import re
 import string
 from collections import Counter
+from collections.abc import Callable, Hashable, Sequence
+
+import numpy as np
 
 
 def recall_at_k(retrieved_ids: list[list[str]], relevant_ids: list[set[str]], k: int) -> float:
@@ -73,6 +76,8 @@ def abstention_rate(flags: list[bool]) -> float:
     if not flags:
         raise ValueError("No answers to evaluate.")
     return sum(flags) / len(flags)
+
+
 def auroc(scores: list[float], labels: list[bool]) -> float:
     """Chance that a random sufficient question scores higher than a random insufficient one.
 
@@ -117,3 +122,57 @@ def risk_coverage_curve(
         coverages.append(n_kept / n)
         risks.append(wrong / n_kept)
     return coverages, risks
+
+
+def bootstrap_indices(n: int, n_resamples: int, seed: int,
+                      strata: Sequence[Hashable] | None = None) -> np.ndarray:
+    """(n_resamples, n) array of row indices drawn with replacement.
+
+    With strata, each group is redrawn only from itself, so group sizes stay fixed
+    (for example always 266 sufficient and 334 insufficient).
+    """
+    if n < 1:
+        raise ValueError("n must be at least 1.")
+    if n_resamples < 1:
+        raise ValueError("n_resamples must be at least 1.")
+    rng = np.random.default_rng(seed)
+    if strata is None:
+        return rng.integers(0, n, size=(n_resamples, n))
+    if len(strata) != n:
+        raise ValueError("strata must have one label per row.")
+
+    out = np.empty((n_resamples, n), dtype=int)
+    for group in dict.fromkeys(strata):   # groups in order of first appearance
+        rows = np.array([i for i, s in enumerate(strata) if s == group])
+        out[:, rows] = rng.choice(rows, size=(n_resamples, len(rows)), replace=True)
+    return out
+
+
+def bootstrap_ci(statistic: Callable[[np.ndarray], float], n: int, *, n_resamples: int = 10_000,
+                 confidence: float = 0.95, seed: int = 42,
+                 strata: Sequence[Hashable] | None = None) -> dict[str, float]:
+    """Percentile bootstrap confidence interval for statistic(rows).
+
+    estimate = the statistic on all rows; low/high = middle `confidence` share of resamples.
+    """
+    if not 0.0 < confidence < 1.0:
+        raise ValueError("confidence must be between 0 and 1.")
+    idx = bootstrap_indices(n, n_resamples, seed, strata)
+    values = np.array([statistic(rows) for rows in idx])
+    tail = (1.0 - confidence) / 2.0
+    return {
+        "estimate": float(statistic(np.arange(n))),
+        "low": float(np.percentile(values, 100 * tail)),
+        "high": float(np.percentile(values, 100 * (1.0 - tail))),
+    }
+
+
+def paired_bootstrap_diff(statistic_a: Callable[[np.ndarray], float],
+                          statistic_b: Callable[[np.ndarray], float], n: int, *,
+                          n_resamples: int = 10_000, confidence: float = 0.95, seed: int = 42,
+                          strata: Sequence[Hashable] | None = None) -> dict[str, float]:
+    """Confidence interval for statistic_a - statistic_b, using the SAME resampled rows for both."""
+    return bootstrap_ci(lambda rows: statistic_a(rows) - statistic_b(rows), n,
+                        n_resamples=n_resamples, confidence=confidence, seed=seed, strata=strata)
+
+

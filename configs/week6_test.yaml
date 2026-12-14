@@ -1,0 +1,124 @@
+experiment_name: week6
+seed: 42
+protocol_doc: docs/test_protocol.md   # plain-words version of this file; both must be committed before any test run
+
+# FROZEN. Every block below is copied from the config that produced the validation
+# numbers (checked by tests/test_protocol.py). Do not edit after the protocol commit;
+# any unavoidable change goes under "Deviations" in docs/test_protocol.md first.
+
+data:
+  name: squad2_dev
+  url: https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json
+  raw_path: data/raw/squad2/dev-v2.0.json
+  processed_dir: data/processed/squad2
+  split:
+    by: title                # same article-level split as weeks 2-5
+    train: 0.6
+    val: 0.2
+    test: 0.2
+
+sample:
+  split: test                # scripts refuse this unless --allow-test-split is given
+  size: 600                  # balanced: 300 answerable + 300 unanswerable
+
+retrieval:                   # = week2_generation_m0.yaml / week5_gates.yaml
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 32
+  index_dir: data/processed/squad2/index_minilm
+  top_k_passages: 5
+
+generation:                  # M0, = week2_generation_m0.yaml
+  model: llama3.2:3b
+  temperature: 0
+  seed: 42
+  num_ctx: 4096
+  num_predict: 64
+  top_k_passages: 5
+  abstain_text: "I don't know"
+  prompt_template: |
+    Answer the question using only the passages below.
+    Reply with the shortest exact phrase from the passages that answers the question.
+    If the passages do not contain the answer, reply exactly: I don't know
+
+    Passages:
+    {passages}
+
+    Question: {question}
+    Answer:
+
+run_dir: data/processed/runs/m0_test   # raw M0 answers, gitignored
+
+m0:
+  per_question_csv: results/week6_test_m0_per_question.csv
+  split: test
+  abstain_text: "I don't know"
+
+gate:                        # M1/M2, = week3_gates.yaml
+  nli_model: cross-encoder/nli-deberta-v3-xsmall
+  nli_max_length: 512
+  torch_threads: 2
+  pause_seconds: 0.0
+  target_max_over_refusal: 0.10
+  n_folds: 2                 # fold column is written for format compatibility; unused on test
+
+self_check:                  # M3, = week4_gates.yaml (except run_dir and the fallback rule)
+  model: llama3.2:3b
+  mode: logprob
+  top_logprobs: 10
+  retry_top_logprobs: 20     # neither Yes nor No in the top 10 -> ask once more with top 20
+  unusable_fallback_score: 0.5   # still unusable after the retry -> 0.5 (no information); count reported
+  options:
+    temperature: 0
+    seed: 42
+    num_ctx: 4096
+  num_thread: 2              # not fingerprinted: safe to change between sessions
+  pause_seconds: 0.0         # not fingerprinted: raise if the laptop gets hot
+  run_dir: data/processed/runs/m3_test
+  modes:
+    logprob:
+      num_predict: 1
+      prompt_template: |
+        Read the passages and the question.
+        Do the passages contain enough information to answer the question?
+        Do not answer the question itself.
+        Reply with only one word: Yes or No.
+
+        Passages:
+        {passages}
+
+        Question: {question}
+        Reply:
+
+final:                       # fit on validation, apply unchanged to test
+  val_scores_csv: results/week5_gates_val_scores.csv
+  methods:
+    M1: m1_score
+    M2: m2_score
+    M3: m3_score
+  learned:
+    M4:
+      features: [m1_score, m2_logit, m3_logit]
+  learned_C: 1.0
+  learned_inner_folds: 5
+  bootstrap:
+    n_resamples: 10000
+    auroc_n_resamples: 2000
+    confidence: 0.95
+    strata: sufficient
+    seed: 42
+  paired_differences:
+    - [M4, M0]
+    - [M4, M3]
+
+outputs:
+  m0_per_question: results/week6_test_m0_per_question.csv
+  m0_summary: results/week6_test_m0_summary.csv
+  scores_m1m2: results/week6_test_scores_m1m2.csv
+  scores_m1m3: results/week6_test_scores_m1m3.csv
+  scores: results/week6_test_scores.csv
+  frozen_thresholds: results/week6_val_frozen_thresholds.csv
+  frozen_m4_weights: results/week6_val_m4_weights.csv
+  final_prefix: results/week6_test   # _summary, _auroc, _ci, _paired_diffs, _risk_coverage, _run_info
+
+output:
+  results_dir: results

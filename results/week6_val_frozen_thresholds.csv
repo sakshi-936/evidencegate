@@ -1,0 +1,5 @@
+method,threshold,n_val,val_over_refusal,threshold_chosen_on
+M1,0.422429,600,0.0977,"m1_score, all validation questions"
+M2,0.002291,600,0.0977,"m2_score, all validation questions"
+M3,0.180439,600,0.0977,"m3_score, all validation questions"
+M4,0.2993988917419782,600,0.0977,5-fold out-of-fold validation scores
