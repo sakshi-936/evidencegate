@@ -1,0 +1,6 @@
+experiment,split,model,group,n,abstention_rate,exact_match,f1,over_refusal_rate,hallucination_rate
+week6,test,llama3.2:3b,all,600,0.2517,,,,
+week6,test,llama3.2:3b,sufficient,276,0.0181,0.6449,0.7915,0.0181,
+week6,test,llama3.2:3b,insufficient,324,0.4506,,,,0.5494
+week6,test,llama3.2:3b,insufficient_unanswerable,300,0.4367,,,,0.5633
+week6,test,llama3.2:3b,insufficient_retrieval_miss,24,0.625,,,,0.375

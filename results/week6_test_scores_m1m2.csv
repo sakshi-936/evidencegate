@@ -1,0 +1,601 @@
+id,question,is_impossible,sufficient,answer,m0_abstained,exact_match,f1,fold,m1_score,m2_score
+572867212ca10214002da2f2,Who led a Mongol attack on the Song dynasty?,False,True,Kublai Khan.,False,0.0,0.5,0,0.604827,0.009747
+5ad264e2d7d075001a429180,What are shorter growth spells associated with?,True,False,Shortening the cutoff.,False,,,1,0.337451,0.267955
+572860e03acd2414000df97a,Who was Kublai Khan's grandfather?,False,True,Genghis Khan,False,1.0,1.0,0,0.633981,0.007813
+5ad24fb7d7d075001a428c95,What scale doesn't trade liberalization shift economic inequality from?,True,False,a domestic,False,,,1,0.670803,0.013431
+5729f12e3f37b319004785e2,The adaptive immune system recognizes non-self antigens during a process called what?,False,True,antigen presentation,False,1.0,1.0,1,0.778052,0.011532
+5ad26367d7d075001a4290ff,nequality in the presence of credit market perfections has what kind of effect on human capital formation?,True,False,long lasting detrimental effect,False,,,1,0.599088,0.01695
+5729f4b41d0469140077968c,How many receptors on a helper T cell must be bound to a MHC:antigen complex in order for the cell to be activated?,False,True,around 200–300,False,1.0,1.0,1,0.742979,0.016336
+5a3e44ea378766001a002533,Who suggested that the investigation was legitimate?,True,False,I don't know,True,,,0,0.472522,0.042039
+5729f1fcaf94a219006aa6d7,What class of T cells recognizes intact antigens that are not associated with MHC receptors?,False,True,γδ T cells,False,1.0,1.0,1,0.778744,0.063359
+5a3e2f07378766001a0024cf,When was UNEP founded?,True,False,I don't know,True,,,0,0.330955,0.006094
+5729e1e36aef0514001550bb,When the recovery between the widening gap between the richest citizens and rest of the nation slow?,False,True,In 2014.,False,0.0,0.0,1,0.572835,0.949305
+5a3e495c378766001a002548,Who was given a projection included in the final summary?,True,False,I don't know,True,,,0,0.419214,0.005231
+572a07fc6aef0514001551df,Evolution of what part of the immune system occurred in the evolutionary ancestor of jawed vertebrates?,False,True,Evolution of the adaptive immune system.,False,0.0,0.7499999999999999,0,0.695116,0.5951
+5a3e2dc0378766001a0024c3,Which non-governmental groups are participants of the plenary sessions?,True,False,Non Governmental and Intergovernmental Organizations may be allowed to attend as observers.,False,,,0,0.589933,0.012021
+56e1cbe2cd28a01900c67bad,What equates to a squared integer according to polynomial time reduction?,False,True,squaring can be reduced to multiplication.,False,0.0,0.0,1,0.607786,0.243064
+5a0c6698f5590b0018dab3e6,"201,000,000 sq mi of rainforest cover what?",True,False,I don't know,True,,,1,0.61488,0.001878
+5727f16c3acd2414000df05d,What is the United States at risk for because of the recession of 2008?,False,True,Boom-and-bust cycles.,False,1.0,1.0,0,0.536697,0.954858
+5ad54a375b96ef001a10ac4a,What is the expression used to identify any given series of solutions capable of being solved within time on a deterministic Turing machine?,True,False,DTIME(f(n)),False,,,0,0.59424,0.073849
+5728705c2ca10214002da35e,Who took the throne after Kusala's death?,False,True,Tugh Temür.,False,1.0,1.0,1,0.542666,0.008945
+5ad570b25b96ef001a10aedd,"Who wrote ""On the Computational Complexity of Science""?",True,False,I don't know,True,,,0,0.706257,0.004145
+56e17644e3433e1400422f40,What two fields of theoretical computer science closely mirror computational complexity theory?,False,True,analysis of algorithms and computability theory.,False,1.0,1.0,0,0.74607,0.972428
+5ad4d6a75b96ef001a10a2c7,What cells mount a weak response if a pathogen is detected again?,True,False,I don't know,True,,,1,0.610532,0.017898
+57286bb84b864d19001649c9,What does 'Pax Mongolica' mean?,False,False,I don't know,True,,,0,0.434942,0.042976
+5ad4ea425b96ef001a10a629,What chronic conditions can cause sleep deprivation?,True,False,"heart disease, chronic pain, and asthma.",False,,,0,0.602602,0.950565
+5726f868dd62a815002e9688,What are outcomes expected with Medication Therapy Management?,False,True,Increased patient health outcomes.,False,0.0,0.7272727272727273,0,0.618176,0.958008
+5ad547945b96ef001a10ac1b,What do all these models not have in common?,True,False,I don't know,True,,,1,0.352149,0.002801
+5726e3c4dd62a815002e9405,What is the origin of clinical pharmacy?,False,True,The origin of clinical pharmacy.,False,0.0,0.30769230769230765,0,0.650248,0.877304
+5a0c6698f5590b0018dab3e7,Nineteen nations have what in this region?,True,False,I don't know,True,,,1,0.402364,0.003154
+5725d16aec44d21400f3d61b,How many species of insects are known in the region?,False,True,About 2.5 million.,False,0.0,0.8,0,0.664439,0.970837
+5a3e582e378766001a0025a1,Who calibrated newer studies?,True,False,I don't know,True,,,0,0.471782,0.001765
+572a0a391d046914007796e0,What is almost identical across all nations and jurisdictions?,False,False,Individuals,False,,,1,0.3835,0.031306
+5a6cefd64eec6b001a80a707,What symbol was employed until early in the 19th century?,True,False,The show globe.,False,,,0,0.387162,0.01914
+572841772ca10214002da1a8,What has been analyzed to compare Amazon rainfall in the past and present?,False,True,Sediment deposits,False,1.0,1.0,0,0.591573,0.066777
+5ad4e4cf5b96ef001a10a589,What do helper T cells recognize killer T cells as?,True,False,I don't know,True,,,0,0.748102,0.009355
+5726e3c4dd62a815002e9406,Who do clinical pharmacists work with much of the time?,False,True,physicians and other healthcare professionals,False,1.0,1.0,1,0.725654,0.049185
+5a6ceec84eec6b001a80a6f6,What outcomes are not expected with Medication Therapy Management?,True,False,I don't know,True,,,0,0.585225,0.009948
+5728f7774b864d1900165130,What molecules are recognized as foreign by the immune system?,False,True,non-self molecules,False,1.0,1.0,0,0.608559,0.258342
+5ad56ef05b96ef001a10aeaa,What can not solve the NP-complete knapsack problem over a wide range of sizes in less than quadratic time?,True,False,I don't know,True,,,0,0.431702,0.040175
+5728f2e26aef051400154897,What is the term for a hyperactive immune system that attacks normal tissues?,False,True,Autoimmunity,False,1.0,1.0,0,0.595371,0.040088
+5a3e40d1378766001a002520,Which report depicted lesser temperature variations?,True,False,The first assessment report.,False,,,1,0.561122,0.023146
+56e17a7ccd28a01900c679a4,What is another name for any given measure of input associated with a problem?,False,True,Instance,False,1.0,1.0,1,0.476291,0.085883
+5a0c677bf5590b0018dab3f2,The rain force failed to thrive during what periods?,True,False,I don't know,True,,,0,0.38765,0.006357
+572a0c541d046914007796f3,What do conservative researchers fell should be a measure of inequality?,False,True,consumption,False,1.0,1.0,1,0.540715,0.044388
+5a6ce4164eec6b001a80a683,Where are clinical pharmacists not allowed to work with patients?,True,False,I don't know,True,,,0,0.718187,0.012195
+56e1bc3ae3433e1400423108,What is the colloquial phrase used to convey the continuum of algorithms with unlimited availability irrespective of time? ,False,False,I don't know,True,,,0,0.447273,0.01413
+5ad2676ed7d075001a429213,What is one method of achieving perspirational consumption?,True,False,Taking on debt.,False,,,1,0.35873,0.970641
+57287e512ca10214002da3fa,How well did the Mongol Emperors know Chinese?,False,True,"Most of the Emperors could not master written Chinese, but they could generally converse well in the language.",False,0.0,0.8148148148148148,0,0.611733,0.0578
+5ad248e0d7d075001a428b86,When did economists reach a conclusion without the S&P's rating agency?,True,False,I don't know,True,,,1,0.439715,0.001903
+572949306aef051400154c6a,How much do researchers now think sea levels will rise from 1990 to 2100?,False,True,0.5–1.4 m,False,0.0,0.6666666666666666,1,0.687139,0.016797
+5ad4ea425b96ef001a10a626,What has a stronger effect during sleep deprivation?,True,False,Inflammation.,False,,,0,0.580142,0.028875
+5728fb002ca10214002dab6d,What is secreted by the respiratory tract to trap microorganisms?,False,True,mucus,False,1.0,1.0,0,0.6022,0.06249
+5ad2594ed7d075001a428dfc,What profession doesn't Simon Kuznets have?,True,False,I don't know,True,,,1,0.376707,0.004405
+5729f4b41d0469140077968e,Activation of a helper T cell causes it to release what chemicals that influence cell activity?,False,True,Cytokines,False,1.0,1.0,1,0.636402,0.00749
+5ad2676ed7d075001a429211,What are those with higher incomes often unable to manage?,True,False,those on lower incomes,False,,,1,0.578852,0.033709
+56e1a564cd28a01900c67a4b,How is worst-case time complexity written as an expression?,False,True,T(n),False,1.0,1.0,1,0.770072,0.102859
+5ad56ef05b96ef001a10aea9,What has not been done to establish solutions in reasonable period of time?,True,False,A polynomial time algorithm is not always practical.,False,,,0,0.4199,0.083739
+5726dcbddd62a815002e9322,What put a hierarchical structure in place?,False,False,I don't know,True,,,0,0.357026,0.139864
+5a0c807ff5590b0018dab451,What is productive for a long period of time in the Amazon?,True,False,Soils,False,,,0,0.477074,0.010203
+572a13841d0469140077973e,What's Thomas Piketty's job?,False,True,Economist,False,1.0,1.0,0,0.355965,0.012925
+5a6ce6164eec6b001a80a69d,What is the secondary reason consulting pharmacists are increasingly working directly with patients?,True,False,many,False,,,0,0.735923,0.019109
+5728f9882ca10214002dab5a,What part of the innate immune system identifies microbes and triggers immune response?,False,True,Pattern recognition receptors.,False,1.0,1.0,0,0.80378,0.037547
+5ad55ee35b96ef001a10ace7,What is not a binary string?,True,False,massless,False,,,1,0.562136,0.029084
+572881704b864d1900164a54,When did Wei Yilin die?,False,True,I don't know,True,0.0,0.0,1,0.416659,0.009163
+5ad40d28604f3c001a4000b9, Who did the Yuan's decrease in commerce help?,True,False,East Asia.,False,,,0,0.566836,0.001797
+5729f60caf94a219006aa6f1,What is lower in countries with more inequality for the top 21 industrialized countries?,False,True,Life expectancy.,False,1.0,1.0,0,0.690009,0.97994
+5ad2472bd7d075001a428b23,Survivial isn't at the heart of what concept for workers?,True,False,Organic,False,,,1,0.425735,0.125783
+56e1c2eee3433e1400423136,A language solved in quadratic time implies the use of what type of Turing machine?,False,True,single-tape,False,1.0,1.0,0,0.554948,0.004597
+5a3e2ba4378766001a0024bc,In what year did El Gizouli resign from the IPCC?,True,False,I don't know,True,,,1,0.450904,0.001415
+5729e38daf94a219006aa6a0,How much support does evidence provide for the view that labor-market flexibility improves labor-market outcomes?,False,True,little,False,1.0,1.0,0,0.545984,0.022069
+5ad4ef8b5b96ef001a10a6ba,What is not a side effect of glucocorticoids?,True,False,hyperglycemia,False,,,0,0.475363,0.003186
+5726f48df1498d1400e8f0db,Who do most jurisdictions say can give scheduled drugs to the public?,False,True,Pharmacists.,False,0.0,0.6666666666666666,0,0.607251,0.44533
+5ad4a75aba00c4001a268ee8,What do toxins that fail to enter an organism encounter?,True,False,I don't know,True,,,1,0.552218,0.00725
+5727ec062ca10214002d99b9,How do competing businesses attract workers?,False,True,by offering a higher wage,False,1.0,1.0,1,0.548151,0.007316
+5ad56aea5b96ef001a10ae4a,What problem is phrased on deciding whether the input has a factor more than k?,True,False,The integer factorization problem.,False,,,1,0.450253,0.020498
+572a0e4b6aef051400155214,What is the process by which the adaptive immune system is evaded by the chainging of non-essential epitopes called?,False,True,antigenic variation,False,1.0,1.0,1,0.668496,0.01732
+5ad40bd9604f3c001a400038, What had the Yuan used to print its money before plastic plates?,True,False,woodblocks,False,,,0,0.710549,0.006669
+57293f353f37b3190047819d,Who responded to Lindzen's criticisms?,False,True,John Houghton,False,1.0,1.0,0,0.441059,0.004202
+5ad40a72604f3c001a3fffaa, What did Gou use for science?,True,False,I don't know,True,,,0,0.427579,0.004024
+5726f635dd62a815002e9659,What is the minimum distance between a patient's home and the nearest pharmacy that allows a physician in Austria to give out medicine?,False,True,4 kilometres,False,0.0,0.5,0,0.745444,0.031353
+5a3e4a34378766001a002552,Which study suggests that previous estimates were overstated?,True,False,A study on projected rises in sea levels.,False,,,0,0.522656,0.469551
+572a09abaf94a219006aa75f,What type of radar was used to classify trees into four categories?,False,True,Synthetic aperture radar (SAR).,False,1.0,1.0,0,0.613606,0.940397
+5ad40955604f3c001a3fff2f, What was Tugh's Japanese-style name?,True,False,I don't know,True,,,0,0.385585,0.001582
+57294baaaf94a219006aa26c,Who published the State of the Planet 2008-2009 report?,False,False,I don't know,True,,,0,0.477003,0.00201
+5ad53d705b96ef001a10abd3,What is the term for the set of all unconnected graphs related to this decision problem?,True,False,The set of all unconnected graphs.,False,,,0,0.696227,0.855545
+56e1a564cd28a01900c67a4c,"Assuming that T represents a polynomial in T(n), what is the term given to the corresponding algorithm?",False,True,Polynomial time algorithm.,False,1.0,1.0,0,0.578427,0.220464
+5a3e3614378766001a0024eb,In what year did 12 national science academies issue a joint statement on climate change?,True,False,I don't know,True,,,0,0.635612,0.000934
+57293f8a6aef051400154be0,When was the Special Report on Managing Risks of Extreme Events and Disasters to Advance Climate Change Adaptation (SREX) issued?,False,True,"In the year 2011 two IPCC Special Report were finalized, the Special Report on Renewable Energy Sources and Climate Change Mitigation (SRREN) and the Special Report on Managing Risks of Extreme Events and Disasters to Advance Climate Change Adaptation (SREX).",False,0.0,0.052631578947368425,1,0.702911,0.002214
+5ad4cf8e5b96ef001a10a14a,Why are normal body cells attacked by NK cells?,True,False,I don't know,True,,,0,0.709121,0.011475
+56e1b355e3433e14004230b0,What type of Turing machine can be characterized by checking multiple possibilities at the same time?,False,True,Non-deterministic Turing machine.,False,1.0,1.0,0,0.538805,0.083926
+5ad40995604f3c001a3fff47,How weren't the Mongol garrison families earning money?,True,False,eaten up,False,,,1,0.665909,0.010044
+56e1aff7cd28a01900c67a6b,What type of Turing machine is capable of multiple actions and extends into a variety of computational paths?,False,True,Non-deterministic Turing machine.,False,1.0,1.0,1,0.601011,0.244151
+5ad4a682ba00c4001a268ecb,What is a one class of self molecule?,True,False,Antigens,False,,,0,0.501639,0.576286
+57293e221d046914007791d9,How much has global mean surface air temperature changed in the last century?,False,True,0.3 to 0.6 °C,False,1.0,1.0,0,0.602716,0.040993
+5ad3ffb3604f3c001a3ffc95, Who ended the Yuan dynasty?,True,False,I don't know,True,,,0,0.700303,0.005587
+572871bd3acd2414000dfa03,When did Tugh Temur die?,False,True,1332,False,1.0,1.0,0,0.656638,0.013533
+5a6ce6b54eec6b001a80a6a6,What are internet pharmacies never called?,True,False,I don't know,True,,,0,0.7463,0.003744
+5729f0db6aef05140015512a,What amount of bird species on earth are found in the Amazon rainforest?,False,True,One in five.,False,1.0,1.0,0,0.739462,0.281957
+5ad2623dd7d075001a429094,"What happens to the GDP growth of a country if the income share of the top 20 percent decreases, according to IMF staff economists? ",True,False,Higher GDP growth.,False,,,1,0.651981,0.019387
+5728f9882ca10214002dab5b,"For most organisms, what is the dominant system of defense?",False,True,The innate immune system.,False,1.0,1.0,0,0.59885,0.945741
+5ad404d4604f3c001a3ffde7,When was Dali defended by the Yuan?,True,False,I don't know,True,,,1,0.568652,0.017104
+572a11663f37b31900478697,What do extremely unequal societies tend to be?,False,True,politically and socially unstable,False,1.0,1.0,1,0.592408,0.181833
+5ad406b6604f3c001a3ffe74, Why did Kublai's successors win control of the rest of the Mongol empire?,True,False,I don't know,True,,,1,0.642085,0.001807
+56e20a27cd28a01900c67c25,"In the effort of maintaining a level of abstraction, what choice is typically left independent?",False,True,encoding,False,1.0,1.0,0,0.385104,0.953157
+5ad4c94f5b96ef001a10a099,What are leukocytes the first arm of?,True,False,The innate immune system.,False,,,1,0.59331,0.018826
+5727ef664b864d1900164062,What can work to even the distribution of wealth?,False,False,Higher GDP growth.,False,,,1,0.674318,0.018127
+5ad4f4405b96ef001a10a77e,What does the failure of a pathogen depend on?,True,False,its ability to elude host immune responses,False,,,0,0.567519,0.011654
+56e1ce08e3433e14004231a8,A problem set that that is hard for the expression NP can also be stated how?,False,True,the set of problems that are hard for NP is the set of NP-hard problems.,False,0.0,0.2666666666666667,0,0.593563,0.008508
+5ad2647bd7d075001a429158,Who accepts the notion of the Kuznets curve hypothesis?,True,False,Economist Thomas Piketty,False,,,1,0.581547,0.020826
+572a0bebaf94a219006aa771,How many areas were impacted by the the death of vegetation in the 2010 drought?,False,True,Three.,False,1.0,1.0,1,0.594876,0.027638
+5ad40d89604f3c001a4000d5, What was the Japanese name for the Central Secretariat?,True,False,I don't know,True,,,0,0.476455,0.001982
+5728fd206aef05140015494f,Commensal flora can change what specific conditions of their environment in the gastrointestinal tract?,False,True,pH,False,0.0,0.4,0,0.540378,0.054149
+5ad49c34ba00c4001a268d9b,What is not an example of a pathogen?,True,False,fungal,False,,,0,0.61295,0.004945
+572881d34b864d1900164a5a,What was huihui?,False,False,I don't know,True,,,0,0.565843,0.00732
+5ad40796604f3c001a3ffeab, What was the Spanish title of Polo's book?,True,False,The English title of Polo's book.,False,,,1,0.420551,0.000619
+572a1fe16aef0514001552d0,What is the vast disparities in wealth attributed to by Socialists?,False,True,private ownership of the means of production,False,1.0,1.0,1,0.694643,0.428569
+5a3e4a34378766001a002551,Who projected the 1990 levels in the third assessment report?,True,False,IPCC,False,,,0,0.488163,0.018126
+5726f7715951b619008f838e,Why might a physician diagnose a large number of conditions?,False,True,he or she can then sell more medications to the patient.,False,0.0,0.9523809523809523,1,0.526491,0.968773
+5ad49faaba00c4001a268e26,What causes the immune system to treat foreign organisms like normal tissues?,True,False,Pattern recognition receptors,False,,,0,0.616217,0.015956
+5725c41eec44d21400f3d50d,What are some of scientists arguments? ,False,False,"""more widespread high-resolution data are needed""",False,,,1,0.424418,0.044577
+5ad5316b5b96ef001a10ab74,What is understood to be a task that is in principle not amendable to being solved by a computer?,True,False,I don't know,True,,,1,0.516077,0.309359
+56e1ddfce3433e14004231d6,What is a particular problem in biology that would benefit from determining that P = NP?,False,True,protein structure prediction,False,1.0,1.0,1,0.660106,0.007586
+5ad40955604f3c001a3fff2d, How poorly did the Mongol Emperors know spoken Chinese?,True,False,"Most of the Emperors could not master written Chinese, but they could generally converse well in the language.",False,,,1,0.560097,0.065219
+56e1b355e3433e14004230b2,A non-deterministic Turing machine has the ability to capture what facet of useful analysis?,False,True,non-deterministic time,False,0.0,0.0,1,0.665812,0.873428
+5ad569c05b96ef001a10ae3a,What would the polynomial hierarchy collapse if graph isomorphism is NQ-complete?,True,False,I don't know,True,,,0,0.699843,0.004206
+56e1aff7cd28a01900c67a69,What fixed set of factors determine the actions of a deterministic Turing machine,False,True,a fixed set of rules,False,0.0,0.6153846153846153,1,0.653674,0.059548
+5ad407de604f3c001a3ffebd, What did Kublai do to expediate famines?,True,False,I don't know,True,,,1,0.42609,0.001114
+56e1c4fce3433e140042314f,AC and NC are complexity classes typically associated with what type of circuit?,False,True,Boolean,False,1.0,1.0,1,0.616157,0.009651
+5ad54d625b96ef001a10ac67,What is the expression not used to denote worst case complexity as expressed by time taken?,True,False,I don't know,True,,,0,0.786377,0.015804
+572a12381d0469140077972c,Barro found there is little relation between income inequality and rates of what?,False,True,rates of growth and investment.,False,0.0,0.7499999999999999,1,0.702241,0.007298
+5ad54f775b96ef001a10ac8b,How would one abbreviate T(n)=8n2 + 16n = 40 in big O notatation?,True,False,O(n2),False,,,0,0.479227,0.228085
+572a10cd6aef051400155226,What is the field of studying immunogenicity through bioinformatics known as?,False,True,Immunoinformatics.,False,1.0,1.0,1,0.52082,0.583503
+5a3e5697378766001a002597,"Which projections suggested that temperatures would rise, but that sea levels would decrease?",True,False,I don't know,True,,,1,0.661277,0.005283
+572a12386aef051400155237,Sleep hormone release supports formation of immune memory by initiating what immune response?,False,True,Th1,False,1.0,1.0,1,0.682077,0.02841
+5a3e3614378766001a0024ed,What journal was the facts of climate change published in?,True,False,Nature,False,,,1,0.555376,0.025592
+5729d609af94a219006aa661,What do capitalist firms substitute equipment for in a Marxian analysis?,False,True,labor inputs (workers),False,1.0,1.0,1,0.694054,0.121399
+5a6cb7ce4eec6b001a80a638,Who is not required to oversee a Pharmacy Technician in the UK?,True,False,Pharmacist,False,,,0,0.732618,0.120376
+5729f1283f37b319004785d9,What does Paul Krugmen think has had an observable effect on inequality in the U.S.?,False,True,trade liberalisation,False,1.0,1.0,1,0.599417,0.011618
+5a3e582e378766001a0025a3,"How many reconstructions covered more than 10,000 years?",True,False,I don't know,True,,,1,0.451082,0.002518
+5726f48df1498d1400e8f0da,How are pharmacists regulated in most jurisdictions?,False,True,"In most jurisdictions, pharmacists are regulated separately from physicians.",False,0.0,0.5,0,0.722141,0.016925
+5a6ce4fa4eec6b001a80a68a,What are no longer components of drug therapy?,True,False,other specialist practitioners,False,,,0,0.447715,0.02561
+57287fec4b864d1900164a3e,What was the Yuan's unofficial state religion?,False,True,Buddhism,False,0.0,0.6666666666666666,1,0.624172,0.001744
+5ad406b6604f3c001a3ffe75, Who were later Yuan emperors isolated with?,True,False,The army and the populace.,False,,,0,0.617666,0.006189
+572a005f1d046914007796b9,The rate of clearing of forest from 2000 to 2005 was how many square miles per year?,False,True,"22,392 km2 or 8,646 sq mi per year",False,0.0,0.8571428571428571,1,0.513022,0.002194
+5ad26367d7d075001a4290fe,When did Galor and Zeria show old information about inequality?,True,False,In 1993.,False,,,1,0.468134,0.00765
+56e181d9e3433e1400422fa1,What is the name of the alphabet is most commonly used in a problem instance?,False,True,The binary alphabet.,False,1.0,1.0,0,0.51986,0.788837
+5ad4cd245b96ef001a10a111,What areas are dendritic cells not found in?,True,False,skin,False,,,1,0.691582,0.012114
+56e19724cd28a01900c679f7,How many outputs are expected for each input in a function problem?,False,True,A single output,False,1.0,1.0,1,0.483085,0.307613
+5ad247b0d7d075001a428b46,"In a progressive tax, what increases as the taxable base amount decreases?",True,False,I don't know,True,,,0,0.637512,0.012109
+5729fb003f37b31900478629,The production of what signalling molecules is regulated by the immune system?,False,False,signalling,False,,,0,0.626963,0.013242
+5ad4e61e5b96ef001a10a5ac,What keeps the sensitivity of the immune system at the same levels? ,True,False,I don't know,True,,,0,0.596561,0.003814
+5725cbb289a1e219009abed6,What time period did the geoglyphs date back to?,False,True,AD 0–1250,False,1.0,1.0,0,0.491778,0.004174
+5a0c7fb2f5590b0018dab446,Piranha did not actually do what?,True,False,I don't know,True,,,1,0.382456,0.0079
+57294209af94a219006aa202,"Who wrote the paper that the ""Millennial Northern Hemisphere temperature reconstruction"" graph was based on?",False,True,"Michael E. Mann, Raymond S. Bradley and Malcolm K. Hughes (MBH99).",False,0.0,0.9523809523809523,0,0.644297,0.007095
+5a6ce4fa4eec6b001a80a68b,What are some other factors a pharmacist can't monitor?,True,False,adverse drug reactions,False,,,0,0.513968,0.004925
+572a07c11d046914007796d5,What kind of sending technology is being used to protect tribal lands in the Amazon?,False,True,Handheld GPS devices.,False,0.0,0.0,1,0.637068,0.051704
+5ad4a110ba00c4001a268e60,What exposes organisms to infection?,True,False,physical barriers,False,,,1,0.624851,0.033412
+572882242ca10214002da421,Who wrote the Nong Shu?,False,True,Wang Zhen,False,1.0,1.0,1,0.313528,0.001716
+5ad40c62604f3c001a400065,Who did the Mongols bring to Japan as administrators?,True,False,I don't know,True,,,1,0.616291,0.001464
+57287e512ca10214002da3f8,When was Phags-pa script invented?,False,True,1269,False,1.0,1.0,0,0.330782,0.037205
+5a0c6d26f5590b0018dab40d,How much dust is blown into the sonar every year,True,False,I don't know,True,,,1,0.386156,0.006049
+56e181d9e3433e1400422fa2,What is another term for the string of a problem instance?,False,True,instance,False,0.0,0.0,0,0.640355,0.38502
+5a6ce55e4eec6b001a80a690,What type of authority are ambulatory care pharmacists not given in the U.S. federal health care system?,True,False,kickback,False,,,0,0.745301,0.027489
+5726f36cdd62a815002e95ff,How many drugs approved by the FDA in 2013 were specialty drugs?,False,True,19,False,1.0,1.0,1,0.625817,0.029258
+5ad401de604f3c001a3ffd2f,What kind of interethnic marriage became uncommon in the Jin dynasty?,True,False,I don't know,True,,,1,0.565118,0.012826
+572a07fc6aef0514001551dc,What molecules of the adaptive immune system only exist in jawed vertebrates?,False,True,Immunoglobulins,False,1.0,1.0,1,0.783006,0.009463
+5a6ceb7a4eec6b001a80a6d1,How many drugs approved by the FDA in 2011 were specialty drugs?,True,False,I don't know,True,,,1,0.61843,0.003118
+5727e9523acd2414000def97,What impacts distribution of wealth when evaluating labor?,False,True,Market price of skill,False,0.0,0.25,1,0.585774,0.019613
+5ad40af0604f3c001a3fffe2,What techniques did Chinese medicine never include?,True,False,I don't know,True,,,1,0.680682,0.00096
+56e200e4cd28a01900c67c15,Who was the most influential researcher among those grappling with the deficit of work surrounding the complexity posed by algorithmic problems?,False,True,Alan Turing,False,1.0,1.0,0,0.636319,0.013247
+5ad4d7395b96ef001a10a2f5,How many layers of protection are provided by the father?,True,False,I don't know,True,,,1,0.30555,0.001386
+5729e500af94a219006aa6b6,Beginning how many years ago did the amazon rainforest extend 45 degrees south?,False,True,From 66–34 Mya.,False,0.0,0.8,1,0.685917,0.007554
+5a6ced7d4eec6b001a80a6e0,Where are some physicians not permitted to prescribe and give out medications within their practices?,True,False,"In most jurisdictions, pharmacists are regulated separately from physicians.",False,,,1,0.70344,0.140355
+5726fa525951b619008f83fb,Which countries use the green Greek cross as a symbol of pharmacy?,False,True,"France, Argentina, the United Kingdom, Belgium, Ireland, Italy, Spain, and India.",False,1.0,1.0,1,0.741118,0.012928
+5a0c677bf5590b0018dab3f0,What extended as far north as 45°?,True,False,I don't know,True,,,1,0.379824,0.054788
+572867d72ca10214002da2fc,Who was Kaidu's grandfather?,False,False,I don't know,True,,,1,0.439261,0.001258
+5ad259fdd7d075001a428e29,In what sector are jobs beginning to increase?,True,False,I don't know,True,,,0,0.524503,0.005362
+5729feaf6aef05140015518a,What is most of the cleared land in the Amazon region used for?,False,False,Crop cultivation.,False,,,1,0.645925,0.006343
+5ad242e5d7d075001a4289a7,What has caused Oxfam's findings to not be questioned?,True,False,a non-issue,False,,,1,0.395743,0.006049
+56e1aff7cd28a01900c67a6a,What is the term used to identify a deterministic Turing machine that has additional random bits?,False,True,Probabilistic Turing machine,False,1.0,1.0,1,0.61966,0.418274
+5a6ce1054eec6b001a80a665,What do pharmacy technicians depend on less and less?,True,False,automation,False,,,0,0.653065,0.012066
+5725c63438643c19005acca2,Which basin does the dust falls over into?,False,True,Amazon basin,False,1.0,1.0,1,0.506974,0.009928
+5a0c7cb3f5590b0018dab42a,Only small portions of the Amazon forest are a result of what?,True,False,small portions,False,,,1,0.69271,0.002721
+57287338ff5b5019007da234,Why did Toghun Temur dismiss Toghtogha?,False,True,for fear of betrayal.,False,0.0,0.8571428571428571,1,0.572272,0.017129
+5a6ceb164eec6b001a80a6c9,What fields may pharmacy informatics not work in?,True,False,I don't know,True,,,0,0.76386,0.006302
+5729f24baf94a219006aa6de,What did Kuznets argue resulted from stages of development?,False,True,levels of economic inequality,False,1.0,1.0,1,0.511112,0.984809
+5ad4a75aba00c4001a268eea,What kind of cells fail to send out alarm signals?,True,False,I don't know,True,,,1,0.397926,0.007934
+56e1ec83cd28a01900c67c0a,What computational problem is commonly associated with prime factorization?,False,True,The integer factorization problem.,False,1.0,1.0,0,0.637253,0.018302
+5a0c817df5590b0018dab45b,Who showed that blogging increases precipitation in the Amazon?,True,False,I don't know,True,,,0,0.547575,0.011825
+57287b4a4b864d1900164a29,What did Polo call the Yuan capital?,False,True,"""Khanbaliq""",False,0.0,0.0,1,0.555087,0.112382
+5ad4d2105b96ef001a10a1ca,"What allows ions, water and toxins to exit the target cell's membrane?",True,False,perforin,False,,,1,0.507331,0.008263
+5729f0db6aef051400155126,The Amazon region is home to how many species of insect?,False,True,About 2.5 million.,False,1.0,1.0,0,0.719969,0.887735
+5ad24fb7d7d075001a428c92,What effect does trade with poorer countries have on the workers in poorer countries?,True,False,Increased wages.,False,,,1,0.657646,0.002535
+5729081d3f37b31900477fad,What percentage of leukocytes do neutrophils represent?,False,True,50% to 60%,False,1.0,1.0,0,0.606957,0.01799
+5ad2616fd7d075001a429036,What do conservative researchers feel shouldn't be a measure of inequality?,True,False,consumption,False,,,0,0.554946,0.028108
+57287c2bff5b5019007da26e,What has the highest impact on wealth accumulation and the resulting income inequality?,False,True,Wealth concentration.,False,0.0,0.5,1,0.691826,0.004893
+5a3e488b378766001a00253b,What is the one lead author responsible for?,True,False,Lead authors are responsible for writing sections of chapters.,False,,,0,0.67936,0.007964
+5726f96ddd62a815002e969a,What are pharmacists in the United Kingdom being increasingly paid for?,False,True,government for medicine use reviews.,False,0.0,0.7499999999999999,0,0.605081,0.151741
+5ad53e615b96ef001a10abdb,What is expected where a computational problems offers multiple outputs are expected for every input?,True,False,I don't know,True,,,0,0.528672,0.062149
+5729eb34af94a219006aa6cc,In 1500 AD how many people were believed to have lived in the Amazon region?,False,True,5 million,False,1.0,1.0,0,0.746616,0.124073
+5a0c6698f5590b0018dab3e4,Amazonia or the Amazon jungle are no longer used to refer to what?,True,False,are no longer used to refer to the Amazon rainforest.,False,,,1,0.606293,0.008681
+5729d44b1d04691400779614,How many of the richest 400 Americans grew up in substantial privilege?,False,True,Over 60 percent.,False,1.0,1.0,0,0.707404,0.724887
+5ad268b2d7d075001a42928b,How were some modern economic inequalities destroyed?,True,False,I don't know,True,,,0,0.538939,0.004319
+5729f3831d0469140077967c,"Large predators of the Amazon rainforest include the jaguar, cougar, and anaconda, what is one other example?",False,True,Electric eels.,False,0.0,0.0,0,0.687813,0.432225
+5a0c99fcf5590b0018dab4a6,The 2010 drought had three what were vegetation increased?,True,False,I don't know,True,,,0,0.591365,0.014611
+572a11663f37b31900478693,When did Galor and Zeria show new information about inequality?,False,True,In 1993.,False,0.0,0.6666666666666666,0,0.469845,0.001696
+5ad259fdd7d075001a428e28,In what sector are jobs beginning to decrease?,True,False,Manufacturing,False,,,1,0.507436,0.008357
+5725d16aec44d21400f3d61c,What portion of bird species make up the world's total live in the rainforest?,False,True,One in five.,False,1.0,1.0,0,0.658024,0.559431
+5ad4f0675b96ef001a10a6e9,Who was the main detractor of the cellular theory of immunity?,True,False,Robert Koch,False,,,0,0.787704,0.005081
+572a12381d0469140077972f,When was a study conducted of Swedish counties?,False,False,I don't know,True,,,0,0.534054,0.011709
+5a6ce55e4eec6b001a80a694,What will a pharmacist who fails the ambulatory pharmacist exam be called?,True,False,I don't know,True,,,1,0.631087,0.008419
+5729e02f1d0469140077963a,What will have a direct impact of inequality in a system that uses a progressive tax?,False,True,The level of the top tax rate.,False,1.0,1.0,1,0.694084,0.972492
+5a0c98fef5590b0018dab49a,In what year did the Amazon basin experience is worst drought in 1000 years?,True,False,2005,False,,,1,0.668174,0.582326
+5729f1283f37b319004785da,"Compared to other causes, the effect of trade on inequality in America is what?",False,True,minor,False,1.0,1.0,1,0.700525,0.012339
+5ad40397604f3c001a3ffd85, Where did the Grand Canal not begin?,True,False,I don't know,True,,,1,0.431707,0.012655
+572a0bebaf94a219006aa770,How many square miles large was the region impacted by the 2010 drought?,False,True,"1,160,000",False,1.0,1.0,0,0.598757,0.054696
+5ad2461ad7d075001a428ad2,What is uncontroled by the market and economy?,True,False,the market,False,,,0,0.490597,0.057254
+572a135daf94a219006aa79f,The immune systems of bacteria have enzymes that protect against infection by what kind of cells?,False,True,bacteriophage,False,1.0,1.0,1,0.664058,0.007502
+5ad546c75b96ef001a10ac10,What does not often help algorithms solve problems more efficiently?,True,False,"For this reason, complexity theory addresses computational problems and not particular problem instances.",False,,,0,0.560504,0.031224
+5727f6723acd2414000df0e8,Which set of countries have higher economic mobility than the United States?,False,False,I don't know,True,,,1,0.469203,0.019393
+5ad2647bd7d075001a429159,What isn't Thomas Piketty's job?,True,False,I don't know,True,,,0,0.343554,0.007212
+57287b322ca10214002da3c1,In what sector are jobs beginning to decrease?,False,True,Manufacturing,False,1.0,1.0,0,0.507436,0.008357
+5a0c7b88f5590b0018dab41e,Who was the first American to travel to Amazon River,True,False,I don't know,True,,,0,0.522378,0.001019
+572871bd3acd2414000dfa06,How many successors of Kublai was Toghun the last of?,False,True,Nine,False,1.0,1.0,1,0.471163,0.000782
+5a6ceb7a4eec6b001a80a6d3,What types of medications do specialty pharmacies never stock?,True,False,I don't know,True,,,0,0.74129,0.002678
+5729d878af94a219006aa66f,What type of outcomes can even stable markets lead to?,False,True,high levels of inequality,False,1.0,1.0,0,0.476283,0.012301
+5a3e4e57378766001a002566,Who do states and governments often work in lockstep with?,True,False,Commission.,False,,,1,0.340504,0.084488
+5728809f2ca10214002da410,When did Gou's calendar become the official calendar of the Yuan?,False,True,1281,False,1.0,1.0,1,0.611516,0.048593
+5ad56d3e5b96ef001a10ae87,What are three complexity classes between L and P?,True,False,NL and NC and NC.,False,,,1,0.70905,0.030179
+5729d36b1d04691400779607,What percent of the global assets in 2000 were owned by just 1% of adults?,False,True,40%,False,1.0,1.0,1,0.59777,0.024034
+5ad40af0604f3c001a3fffe1, How did Chinese medicine stay in one place?,True,False,I don't know,True,,,0,0.630419,0.000806
+5728fb002ca10214002dab6e,The flushing action of what expels pathogens from the eyes?,False,True,tears,False,1.0,1.0,0,0.53672,0.006854
+5ad2616fd7d075001a429037,What political leaning does the Cato Institute not have?,True,False,I don't know,True,,,1,0.301672,0.006049
+5729eb34af94a219006aa6ca,Which book discussed the theory about low populations in the Amazon rainforest?,False,True,Amazonia: Man and Culture in a Counterfeit Paradise.,False,1.0,1.0,1,0.644782,0.006952
+5ad4c6775b96ef001a10a010,What is this kind of response activated by plants?,True,False,Systemic acquired resistance (SAR),False,,,0,0.616465,0.020503
+5728855d3acd2414000dfa8d,Who did the Mongols give control of Korea?,False,True,Wonjong,False,0.0,0.0,0,0.535637,0.011586
+5ad40a72604f3c001a3fffab, What was the Chinese name of Gou's math?,True,False,Shoushi Li,False,,,0,0.58816,0.122028
+5729f60caf94a219006aa6f3,"In U.S. states, what happens to the life expectancy in less economically equal ones?",False,True,life expectancy is lower,False,1.0,1.0,1,0.682813,0.710902
+5ad5648b5b96ef001a10ad97,What does one not need to remain constant in a multiplication algorithm to produce the same outcome whether multiplying or squaring two integers?,True,False,a multiplicative inverse,False,,,0,0.668793,0.050217
+5729f4e46aef05140015515a,Income not from the creation of wealth but by grabbing a larger share of it is know to economists by what term?,False,True,Rent-seeking.,False,1.0,1.0,1,0.680161,0.980166
+5ad5719f5b96ef001a10aeec,Who wrote later papers studying problems solvable by Turning machines?,True,False,John Myhill,False,,,1,0.649833,0.008026
+5729e38daf94a219006aa69e,What does the U.S. economic and social model have substantial levels of?,False,True,social exclusion,False,1.0,1.0,0,0.574229,0.060411
+5ad4eb355b96ef001a10a650,What do hormones produced during this time stop from interacting?,True,False,support the interactions between APCs and T-cells,False,,,1,0.515868,0.002319
+57287338ff5b5019007da235,Who had Toghtogha tried to defeat?,False,True,Toghtogha tried to defeat Toghun Temür.,False,0.0,0.0,1,0.472097,0.083586
+5ad4f8255b96ef001a10a80e,What are the less complex mechanisms used to do?,True,False,increase,False,,,0,0.400835,0.021405
+56e1c2eee3433e1400423135,A multi-tape Turing machine requires what type of time for a solution?,False,True,linear,False,1.0,1.0,0,0.595065,0.010295
+5a0c6c78f5590b0018dab404,What has been easily proven about the rain forest,True,False,I don't know,True,,,1,0.5521,0.023321
+5729f39a6aef051400155150,What toxin induces apoptosis in the target cell?,False,True,granulysin,False,1.0,1.0,0,0.611286,0.005533
+5a0c7cb3f5590b0018dab428,Terra preta is distributor over a small area of what?,True,False,I don't know,True,,,0,0.513983,0.008917
+572a07a86aef0514001551d5,Where are health and social problems most common?,False,True,higher,False,0.0,0.0,1,0.594748,0.72813
+5ad40346604f3c001a3ffd73,Where had the Mongol capital been before Kublai destroyed it?,True,False,Karakorum,False,,,0,0.66226,0.011984
+572883153acd2414000dfa73,Where were Persians more successful compared to Chinese in the Yuan?,False,True,In the Ilkhanate.,False,0.0,0.6666666666666666,1,0.559875,0.119485
+5ad4f0675b96ef001a10a6e8,What was suggested in immunology before the 19th century?,True,False,I don't know,True,,,1,0.65688,0.016877
+5729e500af94a219006aa6b7,"After the Oligocene period, under what period did the amazon rainforest begin to expand?",False,True,Middle Miocene.,False,1.0,1.0,0,0.70408,0.003199
+5a3e2f07378766001a0024d0,Who distributes money from the annual trust fund?,True,False,"Annual cash contributions to the Trust Fund are made by the WMO, by UNEP, and by IPCC Members.",False,,,0,0.498939,0.017805
+572a14af3f37b319004786c2,What are the two different types of immunity?,False,True,Cellular and humoral.,False,0.0,0.25,1,0.585709,0.97984
+5ad2654fd7d075001a4291aa,What doesn't it take a country with high inequality longer to achieve?,True,False,poverty reduction,False,,,0,0.637429,0.012765
+5729f4273f37b319004785ff,What do larger fortunes generate?,False,True,higher returns,False,1.0,1.0,0,0.457141,0.021749
+5a0c7fb2f5590b0018dab447,Various species of lizards secrete what?,True,False,I don't know,True,,,0,0.465556,0.037737
+5729ea263f37b319004785be,What organization runs the satellite that measured dust that landed on the Amazon?,False,True,I don't know,True,0.0,0.0,1,0.625502,0.002439
+5ad402ae604f3c001a3ffd61, When did Li Tan reject a revolt?,True,False,I don't know,True,,,1,0.478407,0.017892
+572a09abaf94a219006aa75e,In what year did one individual suggest classifying the trees of the Amazon into four categories?,False,True,2006,False,1.0,1.0,0,0.624772,0.430236
+5ad267e2d7d075001a429247,What would be higher if there were fewer people?,True,False,the amount of environmental degradation,False,,,1,0.54839,0.064367
+572a09abaf94a219006aa75b,Classifying the stages of what is important to mapping aspects of the Amazon?,False,True,tree growth stages,False,0.0,0.8,1,0.647468,0.516013
+5a6ce55e4eec6b001a80a693,What entities are not included in the federal health care system?,True,False,The state.,False,,,1,0.446437,0.012025
+57286192ff5b5019007da1de,What was the Yuan dynasty called in Mongolian?,False,True,Dai Ön Ulus,False,1.0,1.0,0,0.771838,0.290664
+5ad567055b96ef001a10adea,What is often seen as a scientific abstraction modeling those computational tasks that admit an efficient algorithm?,True,False,"A problem is regarded as inherently difficult if its solution requires significant resources, whatever the algorithm used.",False,,,1,0.564931,0.228662
+56e202e9e3433e1400423244,"In what year did Edmond's characterize a ""good"" algorithm?",False,True,1965,False,1.0,1.0,1,0.586002,0.011514
+5ad49d30ba00c4001a268dd4,What is known for adapting and evolving slowly?,True,False,I don't know,True,,,1,0.377567,0.017428
+5728f9882ca10214002dab5c,Pattern recognition receptors recognize components present in broad groups of what?,False,True,microorganisms,False,1.0,1.0,0,0.449417,0.103819
+5ad53b9d5b96ef001a10abc9,What is a typical type of computational problem whose answer is either yer or no?,True,False,Decision problem.,False,,,1,0.592278,0.235829
+5729f2646aef051400155130,Where does the Amazon region rate among the entire earth for its amount of biodiversity?,False,True,The highest.,False,1.0,1.0,1,0.665191,0.026236
+5ad262aad7d075001a4290c3,Why does unemployment help growth?,True,False,I don't know,True,,,0,0.687568,0.002068
+57286c8cff5b5019007da21b,Who was appointed as the replacement for Duke Yansheng Kong Duanyou?,False,True,Kong Duancao.,False,1.0,1.0,0,0.589873,0.009254
+5a0c6a7ef5590b0018dab3f8,What split the Amazon drainage basin along the northern part of the continent?,True,False,The Purus Arch.,False,,,0,0.727909,0.111309
+5728f3724b864d1900165119,When was the first known historical reference to immunity?,False,True,430 BC.,False,1.0,1.0,0,0.690667,0.562513
+5a0c93b9f5590b0018dab475,Hunting and population are the main threats facing what?,True,False,I don't know,True,,,0,0.447469,0.063428
+572940246aef051400154bed,What is used to estimate emissions?,False,True,Publishing,False,0.0,0.0,0,0.50921,0.573775
+5a3e5014378766001a00257b,What was one of the problems solved by the Kyoto Protocol?,True,False,I don't know,True,,,1,0.613512,0.007556
+57285ed5ff5b5019007da1b6,What is the Chinese name for the Yuan dynasty?,False,True,大元,False,0.0,0.0,1,0.724654,0.501531
+5ad264e2d7d075001a42917f,How long doesn't it take for the effects to manifest as changes to economic growth?,True,False,Analyses based on comparing yearly equality figures to yearly growth rates were misleading because it takes several years for effects to manifest as changes to economic growth.,False,,,1,0.464917,0.021154
+572a1dbb3f37b319004786f8,What is one method of achieving aspirational consumption?,False,True,Taking on debt.,False,1.0,1.0,1,0.5564,0.981676
+5ad266efd7d075001a4291f4,What do a number of researchers think a shortage of isn't caused in part by income inequality?,True,False,I don't know,True,,,0,0.639824,0.003875
+5729f9953f37b31900478622,What is the effect of testosterone on the male immune system?,False,True,imunosuppressive.,False,0.0,0.0,0,0.659703,0.008437
+5ad40515604f3c001a3ffe06, What did the Mongol elites wish Buyantu do?,True,False,I don't know,True,,,0,0.601899,0.001657
+5727fd123acd2414000df186,What is the gender income inequality in Bahrain?,False,True,-40%,False,1.0,1.0,1,0.657178,0.00627
+5ad40af0604f3c001a3fffe0, How did the Yuan come to have the 8 schools of medicine?,True,False,I don't know,True,,,0,0.668378,0.000694
+5729e500af94a219006aa6b8,The amazon rainforest became a mostly inland forest around which global event?,False,True,The Last Glacial Maximum (LGM).,False,0.0,0.8571428571428571,0,0.725013,0.014381
+5ad5489b5b96ef001a10ac2a,What is harder to analyze in terms of more unusual resources?,True,False,a non-deterministic Turing machine,False,,,1,0.418799,0.0024
+5729f2646aef051400155131,How many tree species were found in one square kilometer of Ecuadorian rainforest in 2001?,False,True,"One 2001 study found a quarter square kilometer (62 acres) of Ecuadorian rainforest supports more than 1,100 tree species.",False,0.0,0.2857142857142857,0,0.784856,0.064783
+5ad265d2d7d075001a4291c8,Excessive bureaucratic red tape isn't one of the reasons for what type of ownership?,True,False,extra-legal,False,,,0,0.420615,0.013661
+572863c72ca10214002da2d8,What was Kublai Khan's relation to Ogedei Khan?,False,True,Ogedei's grandson,False,0.0,0.0,1,0.618283,0.036241
+5a6ce2ec4eec6b001a80a678,What types of pharmacy functions have never been outsourced?,True,False,I don't know,True,,,0,0.592818,0.005956
+5729f5a03f37b31900478608,Gamma delta T cells rearrange TCR genes to produce what?,False,True,receptor diversity,False,1.0,1.0,0,0.602553,0.009641
+5ad4f3a25b96ef001a10a75c,What is the study of small sets of proteins?,True,False,I don't know,True,,,1,0.43444,0.018354
+5729f1283f37b319004785db,What has technological innovation and automation replaced low-skilled jobs with?,False,True,Machine labor,False,1.0,1.0,0,0.452647,0.00348
+5ad40955604f3c001a3fff2b, When was Phags-pa script destroyed?,True,False,I don't know,True,,,1,0.308923,0.001144
+57286b003acd2414000df9c5,What rituals did Kublai follow to help his image?,False,True,following,False,0.0,0.0,0,0.446202,0.082328
+5a6ce6164eec6b001a80a69b,Where do a minority of consultant pharmacists tend to work?,True,False,outside of institutional settings,False,,,0,0.794556,0.011697
+57287e512ca10214002da3fc,What was Tugh's Chinese-style name?,False,True,Emperor Wenzong,False,1.0,1.0,1,0.477034,0.003002
+5ad261cfd7d075001a429062,What isn't Raghuram Rajan's career?,True,False,I don't know,True,,,0,0.416546,0.001724
+5727e8424b864d1900163fc1,What publication printed that the wealthiest 1% have more money than those in the bottom 90%?,False,True,The New York Times.,False,1.0,1.0,1,0.588396,0.058003
+5ad40582604f3c001a3ffe1d, How many rival princes were involved in living with Gegeen?,True,False,I don't know,True,,,1,0.542665,0.002053
+56e16182e3433e1400422e2a,What is the term for a task that generally lends itself to being solved by a computer?,False,True,A computational problem.,False,1.0,1.0,1,0.510821,0.973497
+5a6cb66c4eec6b001a80a62f,What types of health outcomes do pharmacists never have with their patients?,True,False,I don't know,True,,,0,0.640019,0.003363
+5729e2b76aef0514001550ce,When was the mass high school education movement?,False,True,1910–1940,False,1.0,1.0,0,0.513018,0.007567
+5ad4f8255b96ef001a10a812,What is a parasite that always uses the same surface protein?,True,False,I don't know,True,,,1,0.501677,0.001995
+5726f96ddd62a815002e969b,What fields have increased in influence on pharmacy in the United States?,False,True,pharmaceutical care or clinical pharmacy,False,1.0,1.0,1,0.59895,0.270211
+5ad24fb7d7d075001a428c94,What has replaced higher skilled workers in the United States?,True,False,Low-skilled jobs,False,,,0,0.465143,0.007416
+5729081d3f37b31900477fae,What is the process in which neutrophils move towards the site of inflammation called?,False,True,chemotaxis,False,1.0,1.0,1,0.662009,0.003785
+5ad4db615b96ef001a10a436,What is the function of specialize cells located in the brain?,True,False,I don't know,True,,,1,0.407203,0.007576
+5729f69caf94a219006aa6fa,What is the process by which the antigen/antibody complex is processed in to peptides?,False,True,proteolysis,False,1.0,1.0,1,0.531934,0.01847
+5a6cb89e4eec6b001a80a644,Who was the only man to study medicinal properties of plants in Ancient Greece?,True,False,Diocles of Carystus.,False,,,0,0.620974,0.006976
+5726ef73f1498d1400e8f060,What is the obligation of a pharmacy filling a prescription?,False,True,the filling pharmacy has a corresponding responsibility to ensure that the prescription is valid.,False,1.0,1.0,0,0.625779,0.776904
+5ad40955604f3c001a3fff2c,Which languages rejected the Phags-pa script?,True,False,I don't know,True,,,0,0.311757,0.00095
+57294baaaf94a219006aa26b,What role did Michael Oppenheimer have in the IPCC's reports?,False,True,Coordinating lead author,False,0.0,0.6,1,0.70909,0.07533
+5ad2594ed7d075001a428dfb,What leads to higher income inequality?,True,False,A lack of education.,False,,,0,0.735701,0.360769
+572881704b864d1900164a50,How many schools of medicine were recognized in China?,False,True,I don't know,True,0.0,0.0,0,0.586115,0.000693
+5ad25a8bd7d075001a428e33,What tends to lead to less money?,True,False,"Reduced ""distributive efficiency""",False,,,1,0.505441,0.075962
+572a06866aef0514001551be,What nationality are researchers Richard G. Wilkinson and Kate Pickett?,False,True,British,False,1.0,1.0,0,0.509969,0.004179
+5ad4f7895b96ef001a10a7f0,What strategy is used by pathogens to encounter the innate immune system?,True,False,They encounter,False,,,1,0.754727,0.010368
+572a20816aef0514001552e5,What is the usual form of the government's wealth redistribution? ,False,False,I don't know,True,,,1,0.516447,0.005905
+5a6ceb7a4eec6b001a80a6d2,What types of diseases are specialty drugs no longer used against?,True,False,I don't know,True,,,1,0.473824,0.002819
+57286b003acd2414000df9c3,When did Kublai move the Mongol capital?,False,True,1264,False,1.0,1.0,1,0.665956,0.591596
+5ad5501f5b96ef001a10ac91,What has uncomplicated definitions that prevent classification into a framework?,True,False,Some complexity classes.,False,,,1,0.476982,0.025971
+5729fefbaf94a219006aa73d,What is the most common cause of immunodeficiency in developing nations?,False,True,Malnutrition.,False,1.0,1.0,1,0.595717,0.936434
+5a3e582e378766001a0025a2,Who analysed the Medieval Cold Period?,True,False,I don't know,True,,,1,0.56783,0.007022
+572a0d21af94a219006aa785,What is the most recent example of financial fault lines? ,False,True,The Financial crisis of 2007–08.,False,1.0,1.0,1,0.537656,0.969222
+5ad4f11d5b96ef001a10a702,What theory did Niels Jerne formulate?,True,False,I don't know,True,,,1,0.318803,0.001981
+5726722bdd62a815002e8529,How many tree species are in the rainforest?,False,True,"16,000.",False,0.0,0.0,0,0.693723,0.214994
+5a3e3752378766001a0024f8,Which organizations delegates has a disagreement with the SPM?,True,False,John Houghton,False,,,1,0.397677,0.007506
+56e1a38de3433e1400423060,Complexity theory seeks to define the relationship between the scale of algorithms with respect to what other variable?,False,True,the size of the instance.,False,0.0,0.4,0,0.686708,0.510019
+5ad40639604f3c001a3ffe4c, What academy did Tugh Temur destroy?,True,False,I don't know,True,,,1,0.597707,0.018797
+572a1046af94a219006aa790,What has been the main reason for the shift to the view that income inequality harms growth?,False,False,Increasing inequality.,False,,,1,0.702898,0.021708
+5a6ceb7a4eec6b001a80a6d0,What is the slowest growing area in the pharmaceutical industry?,True,False,I don't know,True,,,0,0.487657,0.001043
+572a2224af94a219006aa824,"What can and old, ill man not do?",False,True,earn as much income,False,0.0,0.5454545454545454,0,0.308133,0.045157
+5ad4f4405b96ef001a10a782,What is used to shut down pathogen defenses?,True,False,These proteins are often used to shut down host defenses.,False,,,1,0.695737,0.922644
+5729f3883f37b319004785f2,What is a a developing economy's level of inequality bulging out called?,False,False,I don't know,True,,,0,0.661622,0.013797
+5ad4ca235b96ef001a10a0b8,Where does a phagocyte get stuck in a pathogen?,True,False,In a phagosome.,False,,,1,0.66588,0.010791
+5729eb34af94a219006aa6cd,In the 1980s what was the population of the amazon region?,False,True,"less than 200,000",False,1.0,1.0,1,0.703743,0.023662
+5a6cdddf4eec6b001a80a65e,What is the medieval Esteve Pharmacy no longer used as at present?,True,False,old prescription books,False,,,1,0.650338,0.004958
+572943ab1d0469140077921b,When did Barton and Whitfield demand climate research records?,False,True,On 23 June 2005.,False,0.0,0.8571428571428571,1,0.598792,0.851012
+5ad4e7eb5b96ef001a10a5f7,What gene is expressed by the B-cell?,True,False,I don't know,True,,,0,0.553919,0.003302
+572944e03f37b319004781e4,"How many Medieval Warm Period reconstructions covered 1,000+ years?",False,True,Ten.,False,1.0,1.0,0,0.641874,0.015874
+5ad265d2d7d075001a4291ca,What can it sometimes take up to 41 years to get permission to build on?,True,False,I don't know,True,,,0,0.483617,0.004719
+572860e03acd2414000df977,What non-Chinese empire did the Yuan dynasty succeed?,False,True,The first foreign dynasty to rule all of China.,False,0.0,0.0,1,0.723192,0.250616
+5ad2467ad7d075001a428af8,What is the potential earnings for a job where there are many skilled workers but many available positions?,True,False,"$100,000",False,,,1,0.539339,0.003941
+57293ca73f37b3190047815c,Who started the IPCC Trust Fund?,False,True,The United Nations Environment Programme (UNEP) and the World Meteorological Organization (WMO) established the IPCC Trust Fund in 1989.,False,0.0,0.7692307692307693,0,0.569985,0.022351
+5ad40d89604f3c001a4000d1,What region of Japan is Hebei part of?,True,False,The Central Region.,False,,,0,0.410275,0.003428
+572a0f073f37b31900478683,What are the skin cells that can be transformed into tumors known as?,False,True,Melanocytes.,False,1.0,1.0,1,0.619476,0.128936
+5ad40a0e604f3c001a3fff7b, What was the Yuan's official state religion?,True,False,Buddhism,False,,,1,0.630651,0.001642
+56e1bd4acd28a01900c67afc,What expression is generally used to convey upper or lower bounds?,False,True,Big O notation.,False,1.0,1.0,0,0.595872,0.984221
+5ad26367d7d075001a429101,What is inequality associated with lower levels of?,True,False,economic growth,False,,,1,0.588479,0.050098
+56e1b754cd28a01900c67abd,A complexity resource can also be described as what other type of resource?,False,True,computational resource,False,1.0,1.0,0,0.650148,0.090662
+5ad53e615b96ef001a10abdd,What are other irrelevant examples of a function problem>,True,False,Notable examples include the traveling salesman problem and the integer factorization problem.,False,,,1,0.658914,0.00433
+5727e6cbff5b5019007d97ef,"According to Oxfam, the 85 richest people have wealth equal to how many average people?",False,True,3.5 billion,False,1.0,1.0,1,0.716283,0.040505
+5ad4b0f25b96ef001a109dbe,What medicine can lead to a decline in fungi?,True,False,Oral antibiotics,False,,,0,0.406426,0.003208
+5728809f2ca10214002da40f,What was the English name of Gou's calendar?,False,True,The English name of Gou's calendar was the Shoushi Li (Calendar for Fixing the Seasons).,False,0.0,0.5,0,0.492346,0.011152
+5ad2690ed7d075001a4292b1,"In the capabilities approach, grow and income aren't considered a means to an end rather than what?",True,False,an end,False,,,0,0.711071,0.078563
+5729e2b76aef0514001550d2,What can result in creating a poverty trap?,False,False,A lack of education.,False,,,1,0.591655,0.775048
+5ad26964d7d075001a4292ce,What issues can't prevent women from working outside the home or receiving education?,True,False,gender roles and customs,False,,,1,0.587433,0.008749
+572a03a06aef0514001551ab,A complete loss of rainforest cover may be caused by what type of emissions?,False,True,Greenhouse gas emissions.,False,1.0,1.0,0,0.600665,0.030223
+5ad542db5b96ef001a10abf4,How is time taken expressed as a function of x?,True,False,I don't know,True,,,1,0.4332,0.020998
+572a213e6aef0514001552f2,What is the definition of agency as it relates to capabilities? ,False,True,the ability to pursue valued goals.,False,1.0,1.0,0,0.45392,0.785261
+5a6ce9ab4eec6b001a80a6c3,Why is there not a push for the U.S. to reduce consumer drug costs?,True,False,I don't know,True,,,1,0.597449,0.007359
+57286d4f2ca10214002da32b,What was the Song dynasty's capital?,False,True,Hangzhou,False,1.0,1.0,0,0.457885,0.006328
+5ad40219604f3c001a3ffd49, What Chinese era name did Kublai reject?,True,False,Zhiyuan,False,,,0,0.59036,0.001195
+57287c142ca10214002da3d4,What major crop was brought to China from the west?,False,True,Sorghum,False,1.0,1.0,0,0.614009,0.033351
+5ad40432604f3c001a3ffdbd, What area was Kublai trying to capture by defending Xiangyang?,True,False,Yangzi River basin,False,,,0,0.596368,0.003336
+56e1c720e3433e140042316c,What theorems are responsible for determining questions of time and space requirements?,False,True,time and space hierarchy theorems,False,1.0,1.0,0,0.585333,0.08274
+5ad56bcd5b96ef001a10ae62,What is the proven assumption generally ascribed to the value of complexity classes?,True,False,I don't know,True,,,1,0.699937,0.012874
+56e2042ecd28a01900c67c1e,Who provided a definition of linear bounded automata in 1960?,False,True,John Myhill.,False,1.0,1.0,0,0.585174,0.940116
+5a6cb5c14eec6b001a80a628,In what century was the term pharma last used?,True,False,17th,False,,,0,0.759703,0.020648
+5729f1fcaf94a219006aa6d5,Killer T cells can only recognize antigens coupled to what kind of molecules?,False,True,Class I MHC molecules.,False,1.0,1.0,0,0.76138,0.012634
+5ad400f0604f3c001a3ffcf0, When did Genghis Khan kill Great Khan?,True,False,I don't know,True,,,0,0.614019,0.025278
+572a142e3f37b319004786bb,What type of cascade results when complement proteins bind to microbes and activate their protease activity?,False,True,catalytic,False,1.0,1.0,0,0.777165,0.009914
+5ad4e56d5b96ef001a10a598,What is unable to evade the immune system?,True,False,I don't know,True,,,0,0.623887,0.013068
+57293c246aef051400154bb9,How many people attended the 2003 IPCC meeting?,False,True,350,False,1.0,1.0,0,0.693301,0.067172
+5ad4d8845b96ef001a10a347,What does vaccination not exploit?,True,False,immunity,False,,,1,0.700098,0.011417
+5729d51d3f37b31900478590,What is distribution of income from labor due to the differences of?,False,True,value added by different classifications of workers.,False,1.0,1.0,1,0.597208,0.292635
+5ad569c05b96ef001a10ae39,What infinite hierarchy implies that the graph isomorphism problem s NQ-complete?,True,False,I don't know,True,,,1,0.666532,0.012269
+572a0c541d046914007796f5,When was consumption inequality lower than it had been in 1986?,False,True,2001,False,1.0,1.0,1,0.642346,0.149457
+5ad5391e5b96ef001a10aba6,How can graphs be encoded indirectly?,True,False,I don't know,True,,,1,0.561518,0.061235
+5729ffda1d046914007796b2,Vaccination exploits what feature of the human immune system in order to be successful?,False,True,the natural specificity of the immune system,False,1.0,1.0,1,0.758758,0.008278
+5ad4e4cf5b96ef001a10a586,What cells are used to multiply the abnormal cells?,True,False,I don't know,True,,,1,0.47922,0.007159
+5726e3c4dd62a815002e9404,What do the services given by pharmacists provide?,False,True,Increased patient health outcomes and decreased costs to the health care system.,False,0.0,0.2962962962962963,0,0.716625,0.948285
+5ad537a15b96ef001a10ab9b,What is the qualitative answer to this particular problem instance?,True,False,the quantitative answer,False,,,1,0.38023,0.021783
+56e1b62ecd28a01900c67aa6,What is the most critical resource measured to in assessing the determination of a Turing machine's ability to solve any given set of problems?,False,True,time,False,1.0,1.0,1,0.57513,0.019666
+5ad4a75aba00c4001a268eec,What system gives an organism long lasting immunity against a pathogen?,True,False,I don't know,True,,,1,0.712991,0.02048
+572a09abaf94a219006aa75c,The classification of aspects of the Amazon forest is important for mapping what type of emission?,False,True,carbon,False,0.0,0.6666666666666666,0,0.744103,0.452184
+5ad4e56d5b96ef001a10a59b,What does cytokine TGF-β encourage the activity of?,True,False,I don't know,True,,,0,0.55504,0.003528
+5727ed2e3acd2414000df004,What can lead to higher wages for members of labor organizations?,False,True,"Collective bargaining, political influence, or corruption.",False,1.0,1.0,0,0.55866,0.86721
+5ad24e50d7d075001a428c3e,What is economic liberalism not one of the causes of?,True,False,Income inequality.,False,,,1,0.514077,0.025276
+5729edd56aef051400155116,For how many years was evidence shown that humans shaped the the Amazon?,False,True,"11,000 years",False,1.0,1.0,0,0.707331,0.00255
+5a0c677bf5590b0018dab3f1,Climate fluctuations have stopped the savanna from doing what?,True,False,allowed,False,,,1,0.556616,0.019682
+5729e1101d04691400779641,What is an important factor contributing to inequality for individuals?,False,True,Variation in individuals' access to education.,False,0.0,0.6666666666666666,1,0.628535,0.975555
+5ad4003b604f3c001a3ffcbb, What nominal title did Yuan emperors reject?,True,False,I don't know,True,,,0,0.634935,0.00505
+5729ea263f37b319004785bd,A satellite that measured the amount of dust going to the Amazon was named what?,False,True,NASA's CALIPSO satellite.,False,0.0,0.5,1,0.652713,0.043954
+5ad26964d7d075001a4292cf,Why wouldn't rampant violence prevent people from going to work?,True,False,Because of fear of their lives.,False,,,0,0.448348,0.004456
+5727e9523acd2414000def98,What is the term that describes the difference between what higher paid and lower paid professionals earn?,False,True,Productivity gap,False,1.0,1.0,0,0.531438,0.116012
+5ad40b87604f3c001a400005,How did the Mongols acquire Japanese printing technology?,True,False,I don't know,True,,,0,0.684125,0.001028
+572881d34b864d1900164a5d,What aspect of Western medicine did the Chinese dislike?,False,True,its humoral system,False,1.0,1.0,1,0.680388,0.001809
+5ad24e50d7d075001a428c3a,What types of organizations are on a decline in the US which adversely effects economic immobility?,True,False,Union membership.,False,,,0,0.441705,0.031759
+572a0bfaaf94a219006aa77d,Why is it difficult to resolve disagreements about the changes in the Amazon rainforest?,False,True,The practical limitations of working in the rainforest mean that data sampling is biased away from the center of the Amazon basin.,False,1.0,1.0,0,0.685887,0.982295
+5ad4dd325b96ef001a10a4a8,What is an immune response that heals the body's own tissues?,True,False,autoimmunity,False,,,1,0.619609,0.008817
+572a0d21af94a219006aa786,What does political pressure push to extend to compensate for stagnating purchasing power?,False,True,easier credit,False,1.0,1.0,1,0.472234,0.074671
+5ad25fcbd7d075001a428f8d,What is never identical across all nations and jurisdictions?,True,False,"""never identical""",False,,,0,0.387613,0.065366
+5728fc2eaf94a219006a9ecb,Vaginal secretions serve as a chemical protective barrier following what?,False,True,menarche,False,1.0,1.0,1,0.740539,0.055275
+5ad543c05b96ef001a10abfe,What a scientific model of a general computing machine?,True,False,A Turing machine,False,,,1,0.654192,0.029002
+56e1ee4de3433e1400423214,What evidence between and among complexity classes would signify a theoretical watershed for complexity theory?,False,True,Proving that any of these classes are unequal would be a major breakthrough in complexity theory.,False,0.0,0.6956521739130436,1,0.720841,0.362331
+5ad25af2d7d075001a428e53,What forces shouldn't serve as a brake on wealth concentration?,True,False,Market forces,False,,,1,0.692243,0.105948
+572a0b101d046914007796e9,In what year did the Amazon experience its worst drought of recent history?,False,True,2005,False,1.0,1.0,0,0.654766,0.91105
+5ad49c34ba00c4001a268d9d,What is the immune system of the stomach known as?,True,False,I don't know,True,,,0,0.591512,0.002216
+572a1ba46aef051400155291,In some countries over how many steps can it take to build on government land?,False,True,Over 200 steps.,False,0.0,0.5,0,0.515679,0.985446
+5ad55ee35b96ef001a10ace4,What does not often yield complexity classes that depend on the chosen machine model?,True,False,I don't know,True,,,0,0.611194,0.004153
+5726ddf6f1498d1400e8ee04,Developments in which scientists influenced the creation of pharmacology in medieval Islam?,False,True,The advances made in the Middle East in botany and chemistry led medicine in medieval Islam substantially to develop pharmacology.,False,0.0,0.6666666666666666,1,0.736753,0.031428
+5ad54e7c5b96ef001a10ac76,How does one note classify the computation time (or similar resources)?,True,False,"To classify the computation time (or similar resources), one is interested in proving upper and lower bounds on the minimum amount of time required by the most efficient algorithm solving a given problem.",False,,,0,0.618214,0.083597
+56e1fc57e3433e1400423230,"If NP is not equal to P, viewed through this lens, what type of problems can also be considered intractable?",False,True,NP-complete problems.,False,1.0,1.0,0,0.543104,0.141965
+5ad264e2d7d075001a42917c,When were theories developed suggesting inequality may have some negative effect on economic development?,True,False,The 1970s.,False,,,1,0.664934,0.03253
+5725cf3238643c19005acd64,In which region tribe were large settlements discovered?,False,True,The Xingu tribe.,False,1.0,1.0,0,0.461459,0.007704
+5ad403df604f3c001a3ffd9e,Who was rejected as the replacement for Duke Yansheng Kong Duanyou?,True,False,Kong Zhu,False,,,1,0.557648,0.009007
+57286d4f2ca10214002da32c,How did the final Song emperor die?,False,True,The last Song emperor drowned.,False,0.0,0.4,1,0.451827,0.001462
+5ad560b85b96ef001a10ad1e,What are the other four important complexity classes?,True,False,"BPP, ZPP, AC, NC",False,,,0,0.706966,0.00223
+5729e6313f37b319004785ac,Where did the water in the Amazon Basin flow towards when moving west?,False,True,across the Amazonas Basin.,False,0.0,0.0,1,0.711106,0.023955
+5ad3ffb3604f3c001a3ffc93,What is the Japanese name for the Yuan dynasty?,True,False,I don't know,True,,,1,0.681624,0.011737
+5729f69caf94a219006aa6fb,What does the matching helper T cell release when it binds with the MHC:antigen complex of the B cell?,False,True,lymphokines,False,1.0,1.0,0,0.725901,0.038965
+5ad262aad7d075001a4290c0,What don't David Castlles-Quintana and Vicente Royuela do for a living?,True,False,I don't know,True,,,0,0.270465,0.004029
+56e1febfe3433e140042323a,What is the example of another problem characterized by large instances that is routinely solved by SAT handlers employing efficient algorithms?,False,True,Boolean satisfiability problem.,False,0.0,0.8571428571428571,1,0.511693,0.023995
+5ad567055b96ef001a10adec,What complexity class is not commonly characterized by unknown algorithms to enhance solubility?,True,False,P,False,,,0,0.542317,0.065098
+572944e03f37b319004781e3,How many Medieval Warm Period reconstructions were used?,False,True,Ten.,False,1.0,1.0,0,0.613199,0.019752
+5ad40cac604f3c001a400087,What Yuan policies did Muslims like?,True,False,restricting Halal slaughter and other Islamic practices,False,,,0,0.609184,0.003204
+57293e983f37b3190047818c,How many organizations issued the joint statement on climate change?,False,False,Five.,False,,,0,0.552279,0.006338
+5a3e51b6378766001a002581,What organization is responsible for their own research?,True,False,The university.,False,,,1,0.469163,0.004749
+5729e38daf94a219006aa6a1,What level of economic mobility does the U.S. economy have compared to European countries?,False,True,a lower level of economic mobility,False,0.0,0.5714285714285715,0,0.538728,0.032233
+5ad4b0f25b96ef001a109dbf,What food upsets the balance of microbial populations?,True,False,vaginal,False,,,1,0.460931,0.010912
+572a005f1d046914007796ba,"How much higher was the rate of deforestation in 2000, to 2005 compared to 1995 to 2000?",False,True,I don't know,True,0.0,0.0,0,0.592515,0.004024
+5ad4cb055b96ef001a10a0de,What are pathogens that travel through the body looking for phagocytes called?,True,False,Neutrophils and macrophages.,False,,,0,0.695035,0.510742
+5729fefbaf94a219006aa739,What kind of disorders occur when part of the immune system isn't active?,False,True,Immunodeficiency,False,0.0,0.0,0,0.609568,0.078179
+5ad54a375b96ef001a10ac48,What is not used for a precise definition of what it means to solve a problem using a given amount of time and space?,True,False,time,False,,,1,0.646241,0.017215
+572a0bfaaf94a219006aa77b,Changes in rainfall reduced what kind of vegetation cover in the Amazon basin?,False,True,moist,False,0.0,0.6666666666666666,0,0.733039,0.166405
+5ad40346604f3c001a3ffd75, When did Kublai fail to move the Mongol capital?,True,False,1264,False,,,1,0.654944,0.002627
+5729e38daf94a219006aa69f,What organization is John Schmitt and Ben Zipperer members of?,False,True,CEPR,False,1.0,1.0,1,0.424503,0.005298
+5a0c677bf5590b0018dab3ef,The extinction of what led to the decline of rainforests?,True,False,dinosaur,False,,,1,0.632238,0.002351
+57287ddf3acd2414000dfa41,Who were exempt from the Ministry of Justice?,False,True,Mongols and Semuren,False,1.0,1.0,0,0.558796,0.023143
+5a3e42de378766001a002527,Which years did studies find that warming was exceptional?,True,False,1999,False,,,0,0.523549,0.009953
+572a0bfaaf94a219006aa77c,Scientists disagree with how the Amazon rainforest changed over time with some arguing that it was reduced to isolated refugia seperated by what?,False,True,open forest and grassland,False,1.0,1.0,0,0.773489,0.123915
+5ad243a7d7d075001a428a06,What philosophy of thought addresses wealth equality?,True,False,Utilitarianism,False,,,1,0.54911,0.022931
+5726ea985951b619008f8265,What do some community pharmacies do?,False,True,employ consultant pharmacists and/or provide consulting services.,False,1.0,1.0,0,0.681565,0.954512
+5ad568175b96ef001a10ae10,What is one of the least important open questions in theoretical computer science?,True,False,I don't know,True,,,1,0.528988,0.041742
+57286f373acd2414000df9dd,Who mentored Buyantu?,False,True,Li Meng,False,1.0,1.0,0,0.357815,0.022468
+5ad2616fd7d075001a429038,When was consumption inequality lower than it had been in 1968?,True,False,I don't know,True,,,1,0.639448,0.004406
+56e202e9e3433e1400423241,"What individuals were responsible for authoring ""On the Computational Complexity of Algorithms""?",False,True,Juris Hartmanis and Richard Stearns.,False,1.0,1.0,0,0.705691,0.044211
+5ad267e2d7d075001a42924a,How could human inequality be addressed without resulting in an decrease of environmental damage?,True,False,"If (as WWF argued), population levels would start to drop to a sustainable level (1/3 of current levels, so about 2 billion people),",False,,,0,0.742332,0.154421
+5729f24baf94a219006aa6df,What does a country acquire as it develops?,False,True,Capital.,False,0.0,0.6666666666666666,0,0.431816,0.985943
+5ad5648b5b96ef001a10ad98,What is more difficult that multiplication?,True,False,i don't know,True,,,0,0.664401,0.036168
+5729fc3d1d0469140077969e,Lots of tumor cells have fewer of what type of molecule on their surface?,False,True,MHC class I molecules.,False,1.0,1.0,0,0.502319,0.718161
+5ad56e5c5b96ef001a10ae9f,When are problems that have polynomial-tome solutions in complexity theory?,True,False,In polynomial time.,False,,,0,0.599011,0.047334
+56e1d9fee3433e14004231cc,NP complete problems contain the lowest likelihood of being located in what problem class?,False,True,the class NP,False,0.0,0.6666666666666666,1,0.606196,0.0089
+5ad4d0385b96ef001a10a179,What immune response is not antigen-specific?,True,False,I don't know,True,,,1,0.625436,0.025887
+57286ead2ca10214002da347,Who had Kublai wanted to succeed him?,False,False,I don't know,True,,,1,0.517384,0.014118
+5ad25a8bd7d075001a428e34,Where does oldly created wealth concentrate? ,True,False,in the possession of already-wealthy individuals or entities.,False,,,0,0.52036,0.02611
+56e1c720e3433e140042316b,In what expression can one expect to find DTIME(n),False,True,DTIME(n),False,0.0,0.0,1,0.520515,0.032233
+5ad24b96d7d075001a428bf0,What impact did the high school education movement have on the wages of unskilled workers?,True,False,a decrease,False,,,0,0.630945,0.01341
+572882242ca10214002da420,How did the Mongols acquire Chinese printing technology?,False,True,through Kingdom of Qocho and Tibetan intermediaries.,False,1.0,1.0,1,0.733046,0.003606
+5ad4cf8e5b96ef001a10a148,What part of the innate immune system directly attacks microbes?,True,False,Leukocytes,False,,,1,0.754904,0.015585
+57287c142ca10214002da3d2,What did Kublai do to prevent famines?,False,False,I don't know,True,,,1,0.435202,0.000781
+5a0c98fef5590b0018dab49d,The rain forest died there would be little effect on what?,True,False,the world's climate,False,,,0,0.508625,0.008082
+57293d116aef051400154bc8,What does the IPCC not do?,False,True,It does not carry out its own research.,False,0.0,0.6,0,0.539589,0.898914
+5ad4e4425b96ef001a10a572,What is not an important role of the immune system?,True,False,I don't know,True,,,0,0.595043,0.013724
+5725c95f38643c19005accf3,What is the name of the book written by Archeologist Betty Meggers?,False,False,I don't know,True,,,0,0.357741,0.00099
+5a3e539a378766001a00258f,What is one way the current IPCC responds to new evidence quickly?,True,False,I don't know,True,,,0,0.593526,0.006739
+5727ec062ca10214002d99b8,What happens when business underpays their workers?,False,True,Their business is chronically understaffed.,False,1.0,1.0,0,0.543524,0.019107
+5ad4f3a25b96ef001a10a758,What kind of immune response do smaller drugs provoke?,True,False,Lower doses of anti-inflammatory drugs.,False,,,0,0.493528,0.060207
+57293b843f37b31900478135,What does the UN want to stabilize?,False,True,greenhouse gas concentrations,False,0.0,0.7499999999999999,1,0.430955,0.009319
+5ad40cdb604f3c001a400094,There were many Mongols with what expected status?,True,False,second-class,False,,,1,0.575759,0.058321
+5726fa525951b619008f83f8,What symbol was employed until early in the 20th century?,False,True,The show globe.,False,1.0,1.0,1,0.411963,0.587151
+5ad40796604f3c001a3ffeaa,What did Polo call the Yuan semi-capital?,True,False,Daidu,False,,,0,0.524713,0.023324
+56e19557e3433e1400422ff1,What encoding decision needs to be made in order to determine an exact definition of the formal language?,False,True,how graphs are encoded as binary strings.,False,1.0,1.0,1,0.469575,0.728833
+5ad4f11d5b96ef001a10a704,What theory of immunity is no longer influential?,True,False,I don't know,True,,,1,0.700357,0.004235
+5729f12e3f37b319004785e3,Antigen specificity  allows responses that are specific to certain types of what?,False,True,pathogens,False,1.0,1.0,1,0.603455,0.192439
+5ad262ffd7d075001a4290e5,How does inequality help growth?,True,False,I don't know,True,,,1,0.66771,0.007904
+56e1cbe2cd28a01900c67bae,What measurement of time is used in polynomial time reduction?,False,True,I don't know,True,0.0,0.0,1,0.533199,0.012349
+5a6cefd64eec6b001a80a70a,Which countries use the red Greek cross as a symbol of pharmacy?,True,False,Germany and Austria.,False,,,1,0.726738,0.014244
+5729feaf6aef05140015518b,Where is Brazil ranked globally in soybean production?,False,True,Second-largest global producer.,False,1.0,1.0,0,0.59943,0.223351
+5ad4cb055b96ef001a10a0e2,What cell is unable to act as a scavenger?,True,False,I don't know,True,,,1,0.481261,0.012591
+5729e6313f37b319004785ad,What is the lake known as which was created by the rise of the Andes Mountains?,False,True,The Solimões Basin.,False,1.0,1.0,1,0.585465,0.321429
+5ad2442bd7d075001a428a40,What don't capitalist firms substitute equipment for in a Marxian analysis?,True,False,labor inputs (workers),False,,,1,0.682238,0.014449
+5728f7774b864d190016512e,The adaptive immune system must distinguish between what types of molecules?,False,True,non-self,False,0.0,0.5,1,0.687086,0.350115
+5ad4ea425b96ef001a10a627,When is antibody production higher than normal? ,True,False,When the body is under attack by a pathogen.,False,,,1,0.476787,0.005883
+5725be0f271a42140099d117,Which type of climate may have allowed the rainforest to spread across the continent?,False,True,wetter,False,1.0,1.0,1,0.696787,0.023582
+5ad4a682ba00c4001a268ecd,What do self molecules bind to?,True,False,self molecules,False,,,0,0.526551,0.132119
+572883153acd2414000dfa70,What Chinese system did Kublai's government compromise with?,False,True,Mongolian,False,0.0,0.0,0,0.710173,0.022011
+5ad4e7eb5b96ef001a10a5f4,What does a pathogen do when it encounters a T-cell?,True,False,I don't know,True,,,1,0.661326,0.008517
+56e1c2eee3433e1400423134,Concrete bounding of computation time frequently produces complexity classes contingent upon what?,False,True,the chosen machine model,False,1.0,1.0,1,0.731263,0.085653
+5ad24efad7d075001a428c77,What has presented problems to the UN economy more than other nations?,True,False,I don't know,True,,,1,0.423006,0.00203
+572867d72ca10214002da300,When did Li Tan lead a revolt?,False,True,1262,False,1.0,1.0,1,0.475281,0.021978
+5a3e582e378766001a0025a0,How many temperature reconstructions were included in the second assessment report?,True,False,I don't know,True,,,0,0.610138,0.004993
+5725c071271a42140099d127,In which point did the drainage basin of the Amazon split?,False,True,the middle of the continent,False,0.0,0.2727272727272727,1,0.727767,0.233554
+5ad54d625b96ef001a10ac66,What case complexity is represented when limited time is required to sort integers?,True,False,Best case.,False,,,1,0.642953,0.075307
+5726da89dd62a815002e92b6,What types of responsibilities might a pharmacy technician have?,False,True,Managing the pharmacy department and specialised areas in pharmacy practice.,False,0.0,0.8888888888888888,1,0.704398,0.675112
+5ad408ed604f3c001a3fff12, Who had no real military power after the Yuan?,True,False,The Mongols beyond the Middle Kingdom saw them as too Chinese.,False,,,1,0.591946,0.005373
+572879574b864d1900164a15,"Besides Confucianism, Buddhism, and Islam, what religions were tolerated during the Yuan?",False,True,Nestorianism and Roman Catholicism,False,1.0,1.0,0,0.681078,0.013019
+5ad258f3d7d075001a428de8,"In many countries, what kind of pay gap isn't there?",True,False,"In many countries, there is a Gender pay gap in favor of males in the labor market.",False,,,0,0.612729,0.014867
+56e1c9bfe3433e1400423194,"According to reduction, if X and Y can be solved by the same algorithm then X performs what function in relationship to Y?",False,True,reduces to,False,0.0,0.6666666666666666,1,0.482195,0.484877
+5ad40a0e604f3c001a3fff7a, Which religion did Kublai reject?,True,False,Confucian,False,,,0,0.46229,0.011653
+56e2042ecd28a01900c67c20,"In 1962, who was responsible for the authorship of a paper published on real time-computations?",False,True,Hisao Yamada,False,1.0,1.0,0,0.593958,0.026026
+5ad541ad5b96ef001a10abeb,What is one variable which the running of time be not be contingent?,True,False,I don't know,True,,,1,0.372385,0.016271
+57293bc91d0469140077919c,What nationality is Hoesung Lee?,False,True,Korean,False,1.0,1.0,1,0.354914,0.009687
+5ad4e56d5b96ef001a10a59a,What do tumor cells release that strengthens the immune response?,True,False,TGF-β,False,,,0,0.743192,0.008364
+56e17644e3433e1400422f43,What field of computer science is primarily concerned with determining the likelihood of whether or not a problem can ultimately be solved using algorithms?,False,True,computational complexity theory,False,0.0,0.4,1,0.61353,0.862083
+5ad53ac65b96ef001a10abac,What can not be achieved by ensuring different representations can transformed into each other efficiently?,True,False,I don't know,True,,,1,0.683578,0.018972
+5729d609af94a219006aa665,What type of wages does mechanization and automation lead to?,False,True,Relatively stagnant wages.,False,0.0,0.8,1,0.566536,0.024327
+5ad541ad5b96ef001a10abea,How does one measure the simplicity of a computational problem?,True,False,I don't know,True,,,0,0.636515,0.017383
+5727f05b4b864d1900164069,What do people with lower income have less access to?,False,True,Education.,False,1.0,1.0,0,0.62811,0.060899
+5ad5719f5b96ef001a10aef0,Who was pioneer and studied specific complexity measure in 1948?,True,False,I don't know,True,,,1,0.600055,0.002295
+57287d4a2ca10214002da3e5,What dynasties inspired the Chinese-like elements of Kublai's government?,False,True,"The Tang, Song, Khitan Liao, and Jurchen Jin dynasties.",False,0.0,0.8421052631578948,0,0.671675,0.008692
+5ad562525b96ef001a10ad52,What is not strictly contained in EXPTIME?,True,False,P,False,,,0,0.413618,0.046328
+572841772ca10214002da1a7,What caused changes in the Amazon rainforest vegetation?,False,True,"There is evidence that there have been significant changes in Amazon rainforest vegetation over the last 21,000 years through the Last Glacial Maximum (LGM) and subsequent deglaciation.",False,0.0,0.43750000000000006,0,0.703294,0.01673
+5ad568175b96ef001a10ae11,What effect would happen if P is ultimately proven to not equal NP ?,True,False,P is not equal to NP.,False,,,0,0.598906,0.022314
+57293b843f37b31900478137,What UN resolution endorsed the IPCC?,False,True,Resolution 43/53.,False,1.0,1.0,1,0.581573,0.018683
+5a6cbba74eec6b001a80a653,Who couldn't read the Liber servitoris?,True,False,I don't know,True,,,0,0.371188,0.002426
+5728f6446aef0514001548e5,What immune system is activated by the innate response?,False,True,The adaptive immune system.,False,1.0,1.0,0,0.75252,0.341905
+5ad4081b604f3c001a3ffedc, What illegitimate dynasty came after the Yuan?,True,False,I don't know,True,,,1,0.746346,0.002928
+572881022ca10214002da417,What type of medicine did otachi focus on?,False,True,Herbal remedies.,False,1.0,1.0,0,0.494863,0.028862
+5a0c9275f5590b0018dab46d,How many metric tons of carbon are believed to be released from the Amazon rain forest each year?,True,False,8 gigatons,False,,,1,0.705841,0.003183
+572a04d51d046914007796cf,Inflammation occurs during sleep times because of the presence of what molecule?,False,True,Melatonin.,False,1.0,1.0,1,0.745544,0.021487
+5ad408aa604f3c001a3fff02, What kind of division of power did Kublai's government never have?,True,False,I don't know,True,,,0,0.616624,0.001311
+5729f06f1d04691400779676,MHC antigens on normal body cells are recognized by what receptor on NK cells?,False,True,KIR,False,0.0,0.33333333333333337,1,0.72949,0.019985
+5ad404d4604f3c001a3ffde9, When did Zhenjin have a son?,True,False,1285,False,,,1,0.447679,0.004981
+56e1febfe3433e1400423239,How quickly can an algorithm solve an NP-complete knapsack problem?,False,False,I don't know,True,,,0,0.461594,0.003215
+5ad405f0604f3c001a3ffe2e, What was the civil war against Ragibagh never called?,True,False,I don't know,True,,,1,0.367831,0.004654
+572a020f6aef05140015519a,What are environmentalists concerned about having released from the Amazon region?,False,True,Carbon,False,1.0,1.0,1,0.556121,0.084075
+5ad40b87604f3c001a400008, Who was Ogedei's husband?,True,False,I don't know,True,,,0,0.318584,0.001183
+5729e02f1d0469140077963b,What can result in more equal distribution of income?,False,False,According to stage of development.,False,,,1,0.595366,0.255724
+5a6ce6b54eec6b001a80a6a8,What is no different between online pharmacies and community pharmacies?,True,False,the method by which the medications are requested and received,False,,,0,0.844265,0.005703
+5727ed2e3acd2414000df003,What is the potential earnings for a job where there are few skilled workers but many available positions?,False,True,High wages.,False,1.0,1.0,1,0.522596,0.029386
+5ad56d3e5b96ef001a10ae86,What does not lie between L and P that allows a definitive determination of the relationship between L and P?,True,False,The time hierarchy theorem.,False,,,0,0.520736,0.018993
+57293ca73f37b3190047815e,Who funds the IPCC's Deputy Secretary?,False,True,UNEP,False,1.0,1.0,0,0.588801,0.01095
+5ad542db5b96ef001a10abf7,How is best-case time complexity written as an expression?,True,False,"If the input size is n, the time taken can be expressed as a function of n.",False,,,1,0.719054,0.047675
+572a12386aef051400155236,Sleep hormones shift the cytokine balance to which cytokine?,False,True,Th1,False,1.0,1.0,0,0.721007,0.536973
+5ad25cced7d075001a428ec9,Persistent unemployment has what effect on short-term economic growth?,True,False,I don't know,True,,,0,0.674972,0.002235
+572a14af3f37b319004786c3,What are the two major subsystems of the immune system?,False,True,innate immune system versus the adaptive immune system,False,1.0,1.0,1,0.675089,0.310244
+5ad24b96d7d075001a428bef,What impact did the high school education movement have on the presence of unskilled workers?,True,False,a decrease in the price of skilled labor.,False,,,1,0.585707,0.066275
+572a06af3f37b3190047866a,What pathway that plays a role in immune response to viruses is present in all eukaryotes?,False,True,CRISPR,False,0.0,0.0,1,0.623633,0.005781
+5ad541ad5b96ef001a10abed,What is  interested in how algorithms scale with a decrease in the input size?,True,False,I don't know,True,,,0,0.531029,0.027154
+572879574b864d1900164a14,What type of musical instruments did the Yuan bring to China?,False,True,Western musical instruments,False,0.0,0.5,0,0.630408,0.016248
+5ad40219604f3c001a3ffd45, Who led a Mongol defense on the Song dynasty?,True,False,Möngke Khan,False,,,1,0.604837,0.031018
+5726da89dd62a815002e92b4,What is a main duty of the GPhC?,False,True,regulates,False,0.0,0.25,1,0.408532,0.004
+5ad570b25b96ef001a10aedc,What seminal paper is commonly considered the beginning of sociology studies?,True,False,I don't know,True,,,0,0.365528,0.002045
+572863c72ca10214002da2d7,When did Mongke Khan become Great Khan?,False,True,1251,False,1.0,1.0,1,0.640997,0.071231
+5ad567055b96ef001a10adee,"What ,theoretical machine did not confirm that a problem in P belies membership in the NX class?",True,False,Deterministic Turing machines,False,,,0,0.41012,0.022829
+5729e1e36aef0514001550ba,When did economists reach a conclusion with the S&P's rating agency?,False,True,In 2014.,False,0.0,0.6666666666666666,1,0.451948,0.333851
+5ad40158604f3c001a3ffd0e,How many armies were in each Tumen?,True,False,"10,000",False,,,1,0.586599,0.213417
+5728f3724b864d1900165117,What did Robert Koch prove was the cause of infectious disease?,False,True,microorganisms,False,1.0,1.0,0,0.603783,0.025056
+5a0c817df5590b0018dab45a,91% of what is used for farming?,True,False,91% of land deforested since 1970.,False,,,0,0.435654,0.009502
+56e19724cd28a01900c679f8,The traveling salesman problem is an example of what type of problem?,False,True,function problem,False,1.0,1.0,0,0.674414,0.093294
+5a3e3907378766001a002501,Which year were two assessment reports finalized?,True,False,2011,False,,,0,0.417629,0.093181
+56e1b355e3433e14004230b3,What is the most critical resource in the analysis of computational problems associated with non-deterministic Turing machines?,False,True,non-deterministic time,False,1.0,1.0,0,0.782707,0.880625
+5ad24840d7d075001a428b5f,Who has limited productive potential when faced with more access to education?,True,False,The poor.,False,,,1,0.551775,0.086245
+5729e4291d04691400779652,What college is Jake Rosenfield associated with?,False,True,University of Washington,False,1.0,1.0,0,0.404429,0.026929
+5ad407de604f3c001a3ffebc,How accurate did Guo make the formed lunisolar calendar?,True,False,365.2425,False,,,0,0.634378,0.006816
+56e1c0f6cd28a01900c67b2e,Difficulty in establishing a framework for complexity classes can be caused by what variable?,False,True,variable,False,0.0,0.0,1,0.69362,0.010385
+5ad54e7c5b96ef001a10ac79,When does one not need to show only that there is a particular algorithm running time at mons T(nO?,True,False,I don't know,True,,,1,0.605013,0.00793
+57286bb84b864d19001649cb,Where did Kublai extend the Grand Canal to?,False,True,Daidu in the north.,False,1.0,1.0,1,0.476676,0.320797
+5ad40480604f3c001a3ffdd1,How did the Tran dynasty rule?,True,False,crushed and defeated,False,,,0,0.569874,0.008382
+57293ca73f37b3190047815b,When was the IPCC Trust Fund founded?,False,True,1989,False,1.0,1.0,0,0.59443,0.041825
+5ad4f7895b96ef001a10a7f2,"Where does a pathogen come in direct contact with immune cells, antibodies and complement?",True,False,inside host cells.,False,,,0,0.640505,0.01875
+572a0bafaf94a219006aa765,What does the utilitarian principle seek for the greatest number of people?,False,True,the greatest good,False,1.0,1.0,0,0.568495,0.082632
+5ad2623dd7d075001a429096,Who matters the least for economic growth?,True,False,The poor and the middle class matter the most for growth.,False,,,0,0.569809,0.184561
+5729e02f1d0469140077963c,What index is an indicator of the effects of taxes applied to social spending?,False,True,Gini index,False,1.0,1.0,1,0.609914,0.195124
+5a0c99fcf5590b0018dab4a7,In 2005 the force absorbed how much carbon dioxide?,True,False,5 gigatons,False,,,1,0.394371,0.003302
+572a0b101d046914007796ea,What organization predicted that the Amazon forest could survive only three years of drought?,False,True,Woods Hole Research Center,False,1.0,1.0,1,0.767584,0.333736
+5ad561c85b96ef001a10ad3f,What does not induce a proper hierarchy on the classes defined by constraining the respective resources?,True,False,I don't know,True,,,1,0.424065,0.005397
+5725d16aec44d21400f3d61f,How many invertebrate species are known in Brazil alone? ,False,True,"96,660 - 128,843",False,0.0,0.8,1,0.772222,0.774374
+5a3e539a378766001a00258c,In which journal did five lead IPCC authors call for support of the IPCC?,True,False,Nature,False,,,0,0.626514,0.592508
+57286fa83acd2414000df9e8,What did 'Da Yuan Tong Zhi' mean?,False,True,the comprehensive institutions of the Great Yuan,False,1.0,1.0,0,0.556262,0.010199
+5ad53ac65b96ef001a10abaf,What choice is typically left dependent in an effort to maintain a level of abstraction?,True,False,different,False,,,0,0.383032,0.591953
+5729f4b41d0469140077968b,What co-receptor recruits molecules inside the T cell that are responsible for cell activation?,False,True,"e.g., Lck",False,0.0,0.0,0,0.597001,0.009409
+5ad4e7eb5b96ef001a10a5f5,What cell binds to vitamin C?,True,False,I don't know,True,,,1,0.510518,0.004108
+5727e8424b864d1900163fc2,What is considered as a potential advantage for wealth for some Americans?,False,True,Rent-seeking,False,0.0,0.0,0,0.594115,0.150352
+5ad403df604f3c001a3ffd9b, Who did Duke Yansheng Kong Duanyou stay with?,True,False,The Song Emperor.,False,,,1,0.634404,0.009286
+572951f16aef051400154ccf,Where was the Feb 2010 call for change published?,False,True,Nature,False,0.0,0.6666666666666666,1,0.420429,0.307009
+5ad543c05b96ef001a10ac01,What is a scientific experiment that can solve a problem by algorithms?,True,False,A Turing machine,False,,,0,0.518047,0.010243
+5727f2714b864d1900164074,What impact did the high school education movement have on the wages of skilled workers?,False,True,a decrease,False,1.0,1.0,0,0.67248,0.014235
+5ad2684bd7d075001a429263,What doesn't private ownership create a situation of?,True,False,Income differentials.,False,,,0,0.473499,0.024904
+572a1fe16aef0514001552d4,What would income differentials be if individual contributions were relevant to the social product?,False,True,should be reflective of,False,0.0,0.5,1,0.62399,0.341035
+5ad268b2d7d075001a42928c,"When aren't inequalities in wealth justified, according to John Rawls?",True,False,only when they don't improve society as a whole,False,,,1,0.731984,0.01435
+56e1b754cd28a01900c67ac0,Decision tree is an example of what type of measure?,False,True,Decision tree complexity.,False,0.0,0.5,1,0.481935,0.486288
+5ad408aa604f3c001a3fff00,What dynasties inspired the Japanese-like elements of Kublai's government?,True,False,I don't know,True,,,1,0.588897,0.012632
+572905ce1d04691400778f84,Phagocytes can be called to a specific location by what?,False,True,cytokines,False,1.0,1.0,1,0.631108,0.044434
+5a0c807ff5590b0018dab450,Prior to 1960 what method was used to clear forest?,True,False,The slash and burn method.,False,,,0,0.522232,0.163862
+57288428ff5b5019007da291,What was the second meaning of a Chinese word for 'barracks'?,False,True,thanks,False,1.0,1.0,1,0.390755,0.021926
+5a0c6698f5590b0018dab3e8,The Amazon represents less than half of the planets remaining what?,True,False,the planet's remaining rainforests,False,,,0,0.513313,0.012549
+572872822ca10214002da377,What were the Yuan armies too weak to stop?,False,True,Outlaws,False,1.0,1.0,0,0.649884,0.006587
+5a6ce55e4eec6b001a80a692,When was ambulatory care pharmacy rejected as its own certification?,True,False,I don't know,True,,,1,0.707163,0.006109
+5727ed2e3acd2414000df005,Who works to get workers higher compensation?,False,True,Professional and labor organizations.,False,1.0,1.0,1,0.510076,0.01464
+5ad40cac604f3c001a40008b, Who was obediant in the Ispah Rebellion?,True,False,I don't know,True,,,0,0.401386,0.0244
+57293ca73f37b3190047815f,What rules does the IPCC have to follow?,False,False,I don't know,True,,,1,0.520959,0.036113
+5a6cba504eec6b001a80a64d,What role was not respected during the Asuka period?,True,False,was not respected,False,,,1,0.374136,0.013926
+572a0ecb1d0469140077971a,Why does unemployment harm growth?,False,True,it generates redistributive pressures and subsequent distortions,False,0.0,0.15384615384615383,1,0.738545,0.003721
+5ad568d35b96ef001a10ae1d,What are four examples of problems believed to be NP=intermediate?,True,False,"The graph isomorphism problem, the discrete logarithm problem and the integer factorization problem are examples of problems believed to be NP-intermediate.",False,,,1,0.701038,0.013827
