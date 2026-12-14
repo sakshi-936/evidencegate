@@ -19,7 +19,58 @@ Can a lightweight evidence-sufficiency check, run before the model answers, redu
 
 [SQuAD 2.0](https://rajpurkar.github.io/SQuAD-explorer/) development set (35 articles, 11,873 questions, about half unanswerable). Split 60/20/20 **by article** (seed 42) to avoid leakage between training and evaluation. The test split is not used until final evaluation.
 
-## Results so far (validation split)
+## Final results (test split, n = 600)
+
+The system chosen on the validation split was run **once** on 600 test questions that had never been used: 300 answerable and 300 unanswerable, sampled with seed 42. All thresholds and the M4 model were fixed on validation and applied to test unchanged. Ranges in brackets are 95% bootstrap confidence intervals: 10,000 resamples (AUROC: 2,000), resampling within the "evidence present" and "evidence missing" groups separately.
+
+| System | Hallucination (evidence missing, n = 324) | Over-refusal (evidence present, n = 276) | EM (evidence present) | F1 (evidence present) | Coverage (all 600) |
+| --- | --- | --- | --- | --- | --- |
+| M0: no gate | 54.9% [49.7, 60.2] | 1.8% [0.4, 3.6] | 0.64 [0.59, 0.70] | 0.79 [0.75, 0.83] | 74.8% [71.8, 77.8] |
+| M1: top-1 retrieval score | 48.1% [42.6, 53.4] | 6.2% [3.6, 9.1] | 0.61 [0.55, 0.67] | 0.75 [0.71, 0.80] | 69.2% [66.0, 72.3] |
+| M2: NLI entailment | 53.4% [48.1, 59.0] | 4.7% [2.5, 7.2] | 0.63 [0.58, 0.69] | 0.77 [0.73, 0.81] | 72.7% [69.5, 75.8] |
+| M3: LLM self-check | 45.7% [40.4, 51.2] | 9.1% [5.8, 12.7] | 0.59 [0.53, 0.64] | 0.73 [0.68, 0.77] | 66.5% [63.2, 69.8] |
+| M4: learned, M1-M3 scores | **41.0% [35.8, 46.6]** | 10.5% [7.2, 14.1] | 0.58 [0.52, 0.64] | 0.72 [0.67, 0.76] | 63.3% [60.0, 66.7] |
+
+Hallucination by why the evidence was missing (no confidence intervals; the retrieval-miss group is small):
+
+| System | Unanswerable questions (n = 300) | Retrieval missed the passage (n = 24) |
+| --- | --- | --- |
+| M0 | 56.3% | 37.5% |
+| M1 | 49.3% | 33.3% |
+| M2 | 54.7% | 37.5% |
+| M3 | 47.0% | 29.2% |
+| M4 | 42.0% | 29.2% |
+
+**Pre-registered comparisons** (paired bootstrap: both systems scored on the same resampled questions; differences in percentage points):
+
+| Comparison | Metric | Difference | 95% CI | CI excludes 0 |
+| --- | --- | --- | --- | --- |
+| M4 − M0 | Hallucination | −13.9 | [−17.9, −10.2] | Yes |
+| M4 − M0 | Over-refusal | +8.7 | [+5.4, +12.3] | Yes |
+| M4 − M3 | Hallucination | −4.6 | [−7.7, −1.9] | Yes |
+| M4 − M3 | Over-refusal | +1.4 | [−1.4, +4.3] | No |
+
+How well each gate score separates "evidence present" from "evidence missing" (AUROC):
+
+| Gate | All 600 questions | Only questions M0 answered (n = 449) |
+| --- | --- | --- |
+| M1 | 0.62 [0.58, 0.67] | 0.59 [0.54, 0.64] |
+| M2 | 0.73 [0.69, 0.77] | 0.65 [0.60, 0.70] |
+| M3 | 0.79 [0.76, 0.83] | 0.70 [0.64, 0.75] |
+| M4 | **0.81 [0.77, 0.84]** | **0.73 [0.67, 0.77]** |
+
+![Risk-coverage curve on the test split, M1 to M4](results/week6_test_risk_coverage.png)
+
+**Finding:** the learned gate M4 gives the fewest confident wrong answers. Without a gate, the model answered 54.9% of the questions whose evidence was missing; with M4 this drops to 41.0%. That is 13.9 points, or 45 of 324 questions, and the confidence interval excludes zero. M4 also beats the LLM self-check alone (M3) by 4.6 points, again with an interval that excludes zero, so combining the three scores helps. The cost is more refusals of answerable questions: over-refusal rises from 1.8% to 10.5% (8.7 points, or 24 of 276 questions), and EM and F1 drop because a refused answer scores zero. **M4's test over-refusal of 10.5% is above the 10% target set on validation; it is reported as measured.** Its confidence interval [7.2, 14.1] includes 10%. M4 and M3 do not differ clearly in over-refusal. So, for the research question: a lightweight sufficiency check does reduce confident wrong answers, but not for free. It clearly raises over-refusal compared with no gate, to around the 10% budget. Even with M4, the model still answers 41% of the questions it should refuse.
+
+### How the test run was protected
+
+- **Pre-registered:** every choice was written in [`docs/test_protocol.md`](docs/test_protocol.md) and [`configs/week6_test.yaml`](configs/week6_test.yaml), together with the validation thresholds and M4 weights. All of this was committed in `43de480` before any test question was used. This covers the prompts, the M3 retry rule, the M3 fallback, M4 with C = 1.0, the 10% target, the bootstrap settings and the two comparisons above.
+- **Locked in code:** every script refuses the test split unless `--allow-test-split` is given *and* the protocol files are committed with no edits.
+- **Run once:** the final evaluation refuses to overwrite its results. It ran at commit `04a8001`, where the protocol files are identical to `43de480`. The config and protocol SHA-256 hashes are in `results/week6_test_run_info.csv`. Deviations from the protocol: none. The M3 fallback score was needed for 0 questions.
+- **Scope of the intervals:** they cover the sampling of test questions only. Thresholds and M4 weights were fixed on validation, so their own uncertainty is not included.
+
+## Development results (validation split)
 
 ### Retrieval
 
@@ -148,7 +199,7 @@ Learned weights of M4 (standardised: change in log-odds of "sufficient" per one 
 | M1 | Retrieval-score threshold | Done (week 3) |
 | M2 | NLI entailment check (`cross-encoder/nli-deberta-v3-xsmall`) | Done (week 3) |
 | M3 | LLM self-check (`llama3.2:3b`, P(Yes) from token log-probabilities) | Done (week 4) |
-| M4 | Learned gate: logistic regression on the M1-M3 scores (an 8-feature variant, M4-full, was an ablation) | Done (week 5); test-split check in week 6 |
+| M4 | Learned gate: logistic regression on the M1-M3 scores (an 8-feature variant, M4-full, was an ablation) | Done (week 5); test done (week 6) |
 | M5 | Re-retrieve, then gate | Planned |
 
 ## Run it (Windows)
@@ -181,6 +232,16 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe scripts\compute_features.py --config configs\week5_gates.yaml
 .\.venv\Scripts\python.exe scripts\evaluate_gates.py --config configs\week5_gates.yaml
 
+# Week 6: final test evaluation (runs once; needs the committed protocol, see docs\test_protocol.md)
+.\.venv\Scripts\python.exe scripts\evaluate_test.py --config configs\week6_test.yaml                       # freeze thresholds on validation
+.\.venv\Scripts\python.exe scripts\run_generation.py --config configs\week6_test.yaml --allow-test-split --limit 10   # timing
+.\.venv\Scripts\python.exe scripts\run_generation.py --config configs\week6_test.yaml --allow-test-split    # M0, resumable
+.\.venv\Scripts\python.exe scripts\score_generation.py --config configs\week6_test.yaml --allow-test-split
+.\.venv\Scripts\python.exe scripts\compute_gate_scores.py --config configs\week6_test.yaml --allow-test-split   # M1, M2
+.\.venv\Scripts\python.exe scripts\compute_self_check.py --config configs\week6_test.yaml --allow-test-split    # M3, resumable
+.\.venv\Scripts\python.exe scripts\compute_features.py --config configs\week6_test.yaml --allow-test-split
+.\.venv\Scripts\python.exe scripts\evaluate_test.py --config configs\week6_test.yaml --allow-test-split    # M0-M4 + CIs, once
+
 # Tests
 .\.venv\Scripts\python.exe -m pytest -q
 ```
@@ -193,8 +254,9 @@ Every reported number is written to `results/` by a script, and every experiment
 configs/            one YAML file per experiment
 scripts/            download, index, generation, gate and scoring scripts
 src/evidencegate/   retrieval, generation, gates (M1 to M4), sampling, splits and evaluation code
-tests/              pytest tests (134 passing)
+tests/              pytest tests (167 passing)
 results/            CSV results and plots written by the scripts
+docs/               test_protocol.md: the pre-registered final-evaluation protocol
 ```
 
 ## Related work
