@@ -78,6 +78,21 @@ def out_of_fold_scores(X: np.ndarray, y: np.ndarray, n_folds: int, seed: int, fi
     return oof
 
 
+def fit_learned_with_threshold(
+    X: np.ndarray, y: np.ndarray, m0_abstained: list[bool], max_over_refusal: float,
+    inner_folds: int, seed: int, fit: FitFn, score: ScoreFn,
+) -> tuple[Any, float, list[float]]:
+    """Train a learned gate on (X, y) and pick its threshold without scoring any row with its own model.
+
+    (1) out-of-fold scores on these rows, (2) threshold from those scores,
+    (3) final model trained on all rows. Returns (model, threshold, out-of-fold scores).
+    """
+    y = np.asarray(y, dtype=bool)
+    oof = out_of_fold_scores(X, y, inner_folds, seed, fit, score).tolist()
+    t = choose_threshold(oof, y.tolist(), list(m0_abstained), max_over_refusal)
+    return fit(X, y), t, oof
+
+
 def crossfit_learned(
     X: np.ndarray, sufficient: list[bool], m0_abstained: list[bool], folds: list[int], max_over_refusal: float,
     inner_folds: int, seed: int, fit: FitFn, score: ScoreFn, weights: WeightsFn,
@@ -98,11 +113,9 @@ def crossfit_learned(
     log, weight_rows = [], []
     for k in sorted(set(folds)):
         train, held = np.flatnonzero(fold_arr != k), np.flatnonzero(fold_arr == k)
-        oof = out_of_fold_scores(X[train], y[train], inner_folds, seed, fit, score).tolist()
         y_tr, m0_tr = y[train].tolist(), [m0_abstained[i] for i in train]
-        t = choose_threshold(oof, y_tr, m0_tr, max_over_refusal)
-
-        model = fit(X[train], y[train])
+        model, t, oof = fit_learned_with_threshold(X[train], y[train], m0_tr, max_over_refusal,
+                                                   inner_folds, seed, fit, score)
         held_scores = [float(s) for s in score(model, X[held])]
         y_held, m0_held = y[held].tolist(), [m0_abstained[i] for i in held]
         for i, s, flag in zip(held, held_scores, gated_abstentions(held_scores, m0_held, t)):

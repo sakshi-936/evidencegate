@@ -25,6 +25,7 @@ import pandas as pd
 from evidencegate.config import load_config
 from evidencegate.evaluate import abstention_rate, exact_match, f1_score, is_abstention
 from evidencegate.generate import ANSWERS_FILE, load_done
+from evidencegate.protocol import guard_split, stage_path
 from evidencegate.sampling import balanced_sample, split_questions
 from evidencegate.splits import split_titles
 from evidencegate.squad import load_squad
@@ -34,6 +35,8 @@ def parse_args() -> argparse.Namespace:
     """Parse command-line arguments."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--config", required=True, help="Path to experiment YAML config")
+    parser.add_argument("--allow-test-split", action="store_true",
+                        help="Required to score the test split (protocol must be committed)")
     return parser.parse_args()
 
 
@@ -110,6 +113,7 @@ def main() -> None:
     args = parse_args()
     config = load_config(args.config)
     split_name = config["sample"]["split"]
+    guard_split(config, args.config, split_name, args.allow_test_split)
     ids = sample_ids(config)
     done = load_done(Path(config["run_dir"]) / ANSWERS_FILE)
     missing = [i for i in ids if i not in done]
@@ -126,8 +130,8 @@ def main() -> None:
     results_dir = Path(config["output"]["results_dir"])
     results_dir.mkdir(parents=True, exist_ok=True)
     prefix = f"{config.get('experiment_name', 'generation')}_{split_name}"
-    summary_path = results_dir / f"{prefix}_summary.csv"
-    per_q_path = results_dir / f"{prefix}_per_question.csv"
+    summary_path = stage_path(config, "m0_summary", results_dir / f"{prefix}_summary.csv")
+    per_q_path = stage_path(config, "m0_per_question", results_dir / f"{prefix}_per_question.csv")
     summary.to_csv(summary_path, index=False)
     per_q.to_csv(per_q_path, index=False)
     print(summary.to_string(index=False))

@@ -106,6 +106,22 @@ class SelfCheckGate:
         return math.nan if result["score"] is None else float(result["score"])
 
 
+def apply_fallback(done: Mapping[str, Mapping[str, Any]], ids: Sequence[str],
+                   fallback: float) -> tuple[dict[str, dict[str, Any]], list[str]]:
+    """Give every still-unusable reply the pre-registered fallback score; return new records and their ids.
+
+    Week 6 protocol: a reply with neither Yes nor No even after the top-20 retry
+    scores 0.5 (no information either way). The records on disk are not changed.
+    """
+    out = {k: dict(v) for k, v in done.items()}
+    used = []
+    for i in ids:
+        if not done[i]["usable"]:
+            out[i] = {**done[i], "score": float(fallback), "fallback": True}
+            used.append(i)
+    return out, used
+
+
 def self_check_fingerprint(sc_cfg: dict[str, Any], m0_csv: str) -> dict[str, Any]:
     """Everything that changes M3's scores. A resumed run must match it exactly."""
     mode_cfg = sc_cfg["modes"][sc_cfg["mode"]]
