@@ -1,0 +1,2 @@
+experiment,split,git_commit,config_sha256,protocol_sha256,n_test,n_sufficient,n_m3_fallback,run_at_utc
+week6,test,04a800198b83354cc5eec4a6de986e9bba134cf9,5e8066cd850dbbf7151790859262ac5afa18ab39ce01731c1b46f03f841c5e6c,860d0ad74679f824cb99fcb33b3974e4a144ef52078e42896643156fe2c778e1,600,276,0,2026-12-14T14:17:42+00:00

@@ -526,3 +526,85 @@ different information. NLI (M2) adds very little.
 
 &#x20; give the fair final check.
 
+
+
+
+
+
+
+\## Week 6: Final test (run once)
+
+
+
+\*\*Pre-registration:\*\* Before touching any test question, I wrote down every
+
+choice (prompts, the M3 extra line and retry rule, M4 = 3 scores with C = 1.0,
+
+the 10% target, seed 42) in docs/test\_protocol.md and committed it to GitHub.
+
+The scripts refuse the test split unless a flag is given AND the protocol is
+
+committed unchanged. The final evaluation can only run once.
+
+
+
+\*\*Thresholds:\*\* chosen on all 600 validation questions and frozen in a file
+
+before the test run. M4 was trained on all 600 validation questions.
+
+Nothing was tuned on test.
+
+
+
+\*\*Bootstrap (I wrote it):\*\* Redraw the 600 test questions with replacement
+
+10,000 times, recompute the result each time, and keep the middle 95%. That is
+
+the confidence interval. Sufficient and insufficient questions are redrawn
+
+separately (strata) so group sizes stay fixed. For comparing two systems I used
+
+a PAIRED bootstrap: both are judged on the same redraws, which is fairer.
+
+
+
+\*\*Final results (test, n = 600):\*\*
+
+\- No guard (M0): hallucination 54.9% (CI 49.7-60.2), over-refusal 1.8%
+
+\- M3 self-check: hallucination 45.7%, over-refusal 9.1%
+
+\- M4 learned: hallucination 41.0% (CI 35.8-46.6), over-refusal 10.5%,
+
+&#x20; AUROC 0.81
+
+
+
+\*\*Paired comparisons:\*\*
+
+\- M4 vs M0: hallucination -13.9 points (CI -17.9 to -10.2), a clear reduction;
+
+&#x20; over-refusal +8.7 points, a clear cost.
+
+\- M4 vs M3: hallucination -4.6 points (CI -7.7 to -1.9), clear; over-refusal
+
+&#x20; difference not clear (CI includes 0).
+
+
+
+\*\*Answer to my research question:\*\* A lightweight learned gate clearly reduces
+
+confident wrong answers when evidence is missing, but it is not free: it also
+
+refuses more good answers. M4's test over-refusal (10.5%) was slightly above
+
+the 10% target set on validation; I reported it as measured.
+
+
+
+\*\*What I learned:\*\* Single guards varied between validation and test (M2 got
+
+better, M1 got worse); the combined M4 was the most stable. Freezing choices
+
+before testing is what makes the final numbers trustworthy.
+
