@@ -263,7 +263,7 @@ docs/               test_protocol.md: the pre-registered final-evaluation protoc
 
 - Joren et al., [Sufficient Context: A New Lens on Retrieval Augmented Generation Systems](https://arxiv.org/abs/2411.06037), ICLR 2025
 - Chen et al., [Benchmarking Large Language Models in Retrieval-Augmented Generation](https://arxiv.org/abs/2309.01431), AAAI 2024
-- Rajpurkar et al., Know What You Don't Know: Unanswerable Questions forte SQuAD, ACL 2018
+- Rajpurkar et al., Know What You Don't Know: Unanswerable Questions for SQuAD, ACL 2018
 
 ## Author
 
