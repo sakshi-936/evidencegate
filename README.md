@@ -70,6 +70,30 @@ How well each gate score separates "evidence present" from "evidence missing" (A
 - **Run once:** the final evaluation refuses to overwrite its results. It ran at commit `04a8001`, where the protocol files are identical to `43de480`. The config and protocol SHA-256 hashes are in `results/week6_test_run_info.csv`. Deviations from the protocol: none. The M3 fallback score was needed for 0 questions.
 - **Scope of the intervals:** they cover the sampling of test questions only. Thresholds and M4 weights were fixed on validation, so their own uncertainty is not included.
 
+## Error analysis (test split, M4, descriptive)
+
+After the single test run, I looked at *why* M4 fails. Nothing was changed or rerun. M4 was rebuilt from the frozen validation weights, and the script checked that it reproduces the reported week-6 numbers (hallucination 0.4105, over-refusal 0.1051, EM 0.5797) before sampling.
+
+I sampled 50 M4 failures with seed 42, separately for each failure type: 25 of 133 hallucinations, 15 of 29 over-refusals, and 10 of 87 wrong answers on questions with sufficient evidence.
+
+**Label provenance.** I labelled row 1 myself. For rows 2-50, an LLM suggested a category; I reviewed every suggestion and accepted each one as my final label. The `label_source` column in `results/week7_error_analysis_test.csv` records this per row. These are single-annotator labels.
+
+| Failure type (sampled / all on test) | Most common categories (share of sample) |
+| --- | --- |
+| Hallucination (25 / 133) | negation or antonym swap 52%, entity or attribute distractor 32%, retrieval miss 8% |
+| Over-refusal (15 / 29) | paraphrase 33%, M0 itself abstained 20%, score just under threshold 20% |
+| Wrong answer (10 / 87) | correct but phrased differently 50%, plausible distractor 30%, gold-label issue 20% |
+
+Full counts: `results/week7_error_analysis_summary.csv`.
+
+**How to read this.** The shares come from small samples drawn per failure type (10–25 rows each). They are *not* rates over the test set, and I chose the mix of failure types in the sample. With n = 10–25, a share can easily be off by 10–20 points.
+
+Observations (preliminary):
+
+- Most sampled hallucinations are SQuAD 2.0 adversarial rewrites (negations, antonyms, swapped entities) where the passage is on-topic, so retrieval and NLI scores stay high.
+- Half the sampled wrong answers are arguably correct (extra words, a full sentence, a spelling variant), so EM understates M0's accuracy.
+- In one over-refusal the self-check replied with text instead of Yes or No, which forced M3 to 0.
+
 ## Development results (validation split)
 
 ### Retrieval
@@ -242,6 +266,10 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe scripts\compute_features.py --config configs\week6_test.yaml --allow-test-split
 .\.venv\Scripts\python.exe scripts\evaluate_test.py --config configs\week6_test.yaml --allow-test-split    # M0-M4 + CIs, once
 
+# Week 7: error analysis of M4 on test (descriptive; reads week-6 outputs only)
+.\.venv\Scripts\python.exe scripts\make_error_sheet.py --config configs\week7_error_analysis.yaml         # labelling sheet; refuses to overwrite
+.\.venv\Scripts\python.exe scripts\summarize_error_labels.py --config configs\week7_error_analysis.yaml   # counts the labels
+
 # Tests
 .\.venv\Scripts\python.exe -m pytest -q
 ```
@@ -254,7 +282,7 @@ Every reported number is written to `results/` by a script, and every experiment
 configs/            one YAML file per experiment
 scripts/            download, index, generation, gate and scoring scripts
 src/evidencegate/   retrieval, generation, gates (M1 to M4), sampling, splits and evaluation code
-tests/              pytest tests (167 passing)
+tests/              pytest tests (179 passing)
 results/            CSV results and plots written by the scripts
 docs/               test_protocol.md: the pre-registered final-evaluation protocol
 ```
