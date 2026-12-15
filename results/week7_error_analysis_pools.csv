@@ -1,0 +1,4 @@
+failure_type,pool_size,sample_size,seed
+hallucination,133,25,42
+over_refusal,29,15,42
+wrong_answer,87,10,42

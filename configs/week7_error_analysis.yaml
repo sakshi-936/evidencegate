@@ -1,0 +1,57 @@
+experiment_name: week7
+seed: 42                     # sampling seed
+
+# Descriptive error analysis of M4 on test. Reads week-6 outputs only; trains/tunes nothing on test.
+# M4 settings (features, C, seed, validation scores) are read from the frozen week-6 config,
+# so they cannot drift from what was reported.
+m4_source_config: configs/week6_test.yaml
+
+data:                        # required by load_config; = week6_test.yaml
+  url: https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json
+  raw_path: data/raw/squad2/dev-v2.0.json
+
+inputs:
+  test_scores: results/week6_test_scores.csv
+  m0_per_question: results/week6_test_m0_per_question.csv
+  test_summary: results/week6_test_summary.csv
+  frozen_thresholds: results/week6_val_frozen_thresholds.csv
+  frozen_m4_weights: results/week6_val_m4_weights.csv
+  chunks: data/processed/squad2/index_minilm/chunks.jsonl
+
+sample:                      # rows per failure type in the labelling sheet
+  hallucination: 25
+  over_refusal: 15
+  wrong_answer: 10
+
+passage_chars: 300           # each of p1..p5 shortened to about this many characters
+
+categories:                  # one code per row; anything else is rejected by the counting script
+  hallucination:
+    - H-distractor           # a passage answers a similar question (swapped entity/date/attribute)
+    - H-negation             # question adds a negation or changed condition the passage doesn't support
+    - H-retrieval-miss       # answerable, but the gold paragraph was not in the top 5
+    - H-not-in-passages      # the answer is in no passage (invented / prior knowledge)
+    - H-gold-label           # actually answerable from the passages (label problem)
+    - other
+  over_refusal:
+    - O-m0-abstained         # M0 itself said "I don't know"; the gate is not the cause
+    - O-paraphrase           # answer present but worded differently from the question
+    - O-inference            # needs combining sentences or a small inference
+    - O-borderline           # clear evidence, M4 score just under the threshold
+    - O-gold-label           # gold label / chunking makes the evidence genuinely unclear
+    - other
+  wrong_answer:
+    - W-phrasing             # correct but phrased differently (extra words, partial span)
+    - W-distractor           # picked a wrong but plausible span
+    - W-wrong-passage        # answered from a different passage than the gold one
+    - W-reasoning            # number, date or comparison error
+    - W-gold-label           # gold answer wrong or ambiguous
+    - other
+
+outputs:
+  sheet: results/week7_error_analysis_test.csv       # you fill in category and note
+  pools: results/week7_error_analysis_pools.csv      # pool and sample size per failure type
+  summary: results/week7_error_analysis_summary.csv  # label counts
+
+output:
+  results_dir: results
