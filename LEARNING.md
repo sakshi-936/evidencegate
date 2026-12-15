@@ -608,3 +608,85 @@ better, M1 got worse); the combined M4 was the most stable. Freezing choices
 
 before testing is what makes the final numbers trustworthy.
 
+
+
+
+
+
+
+\## Week 7: error analysis of M4 on the test split
+
+
+
+\- \*\*Why look at failures at all?\*\* The week-6 numbers say \*how often\* M4 fails, not \*why\*.
+
+&#x20; Reading individual failures shows which kinds of questions fool the gate, which is what
+
+&#x20; suggests the next method to try.
+
+
+
+\- \*\*Why sample per failure type?\*\* A plain random sample of the 249 failures would be mostly
+
+&#x20; hallucinations (133 of them). Fixing the number per type (25 / 15 / 10) gives enough rows of
+
+&#x20; each kind. The catch: the shares then describe the mix \*within\* one failure type, not rates
+
+&#x20; over the whole test set.
+
+
+
+\- \*\*Why rebuild M4 and check it first?\*\* Week 6 never saved M4's score per question. The script
+
+&#x20; retrains M4 on validation with the frozen settings, checks the weights equal the frozen file,
+
+&#x20; and checks the resulting rates equal the week-6 summary. If any check fails it stops, so the
+
+&#x20; sheet is guaranteed to describe the exact system that was reported.
+
+
+
+\- \*\*Is looking at test failures allowed?\*\* Yes, as long as nothing is tuned on them. Any idea
+
+&#x20; this gives me (for example a feature that detects negation) must be built and evaluated on
+
+&#x20; validation. A new claim about test performance would need a fresh held-out set or a logged
+
+&#x20; deviation in the protocol.
+
+
+
+\- \*\*Label provenance is part of the method.\*\* I labelled row 1; for rows 2-50 an LLM suggested a
+
+&#x20; category and I reviewed and accepted each one. Suggestions can anchor a reviewer, so who
+
+&#x20; produced each label is recorded per row (`label\_source`) and stated in the README.
+
+
+
+\- \*\*Small samples are noisy.\*\* With 10-25 rows per type, one row moves a share by 4-10 points.
+
+&#x20; Report counts next to shares, and treat the result as a direction, not a measurement.
+
+
+
+\- \*\*What I learned about the failures:\*\*
+
+&#x20; - Hallucinations: SQuAD 2.0 unanswerable questions are mostly on-topic rewrites (negation,
+
+&#x20;   antonym, swapped entity). The passage is relevant, so similarity- and entailment-style scores
+
+&#x20;   stay high: the gate has to notice a small change in meaning, not missing information.
+
+&#x20; - Wrong answers: half were arguably correct but failed exact match (extra word, full sentence,
+
+&#x20;   "kilometres" vs "kilometers"). EM is strict; read it as a lower bound and look at F1 too.
+
+&#x20; - Over-refusals: often the answer is there but phrased differently from the question, or the
+
+&#x20;   score sits just under the threshold. One came from the self-check replying with text instead
+
+&#x20;   of Yes or No.
+
+
+
