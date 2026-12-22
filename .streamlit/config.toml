@@ -1,12 +1,17 @@
 # Calm light theme for the demo app. Colours from the validated reference palette:
-# blue accent, white surface, near-black text (#191919 on #ffffff passes WCAG AA).
+# blue accent, very light grey page with white cards (drawn in app CSS), near-black text
+# (#191919 on #f4f6f9 and on #ffffff passes WCAG AA).
 [theme]
 base = "light"
 primaryColor = "#257de0"
-backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f5f7fa"
+backgroundColor = "#f4f6f9"
+secondaryBackgroundColor = "#eef1f5"
 textColor = "#191919"
 font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f9"
 
 [client]
 toolbarMode = "minimal"   # hide developer menu items; keeps the page clean
