@@ -398,10 +398,10 @@ def show_result_card(r: DemoResult) -> None:
     """Result card with M0's answer and the final output side by side; icon + label + colour."""
     m4_vs_t = f"M4 = <code>{r.m4:.3f}</code> vs threshold <code>{r.threshold:.3f}</code>"
     if r.m0_abstained:
-        cls, badge = "idk", "✋ I don't know · M0 abstained"
+        cls, badge = "idk", "? I don't know · M0 abstained"
         detail = f"The model itself said it could not answer, so the gate keeps the abstention ({m4_vs_t})."
     elif r.gate_abstained:
-        cls, badge = "idk", "✋ I don't know · withheld by the gate"
+        cls, badge = "idk", "? I don't know · withheld by the gate"
         detail = f"{m4_vs_t}: below the threshold, so the evidence looks insufficient and M0's answer is withheld."
     else:
         cls, badge = "ok", "✓ Answered · evidence looks sufficient"
@@ -409,8 +409,8 @@ def show_result_card(r: DemoResult) -> None:
     st.markdown('<div class="eg-section">Result</div>'
                 f'<div class="eg-card {cls}" role="status"><div class="eg-badge">{badge}</div>'
                 f'<div class="eg-compare">'
-                f'<div class="eg-cell"><span>💬 M0 said</span><div>{html.escape(r.m0_answer)}</div></div>'
-                f'<div class="eg-cell final"><span>🏁 Final output</span><div>{html.escape(r.final_output)}</div>'
+                f'<div class="eg-cell"><span>M0 said</span><div>{html.escape(r.m0_answer)}</div></div>'
+                f'<div class="eg-cell final"><span>→ Final output</span><div>{html.escape(r.final_output)}</div>'
                 f'</div></div><div class="eg-detail">{detail}</div></div>', unsafe_allow_html=True)
 
 
@@ -472,7 +472,7 @@ def show_saved(row: pd.Series, pipe: DemoPipeline, r: DemoResult | None) -> None
 
 def main() -> None:
     """Header and stepper, question card, then welcome card or result | scores and passages."""
-    st.set_page_config(page_title="EvidenceGate demo", page_icon="🔎", layout="wide",
+    st.set_page_config(page_title="EvidenceGate demo", layout="wide",
                        initial_sidebar_state="expanded")
     show_header()
     strip = st.empty()   # the stepper; redrawn as each step finishes
@@ -538,7 +538,7 @@ def main() -> None:
             show_result_card(result)
         else:
             st.markdown('<div class="eg-section">Result</div>', unsafe_allow_html=True)
-            st.error(error, icon="⚠️")
+            st.error(error)   # the bold first words say what went wrong; no icon needed
         if example_row is not None:   # left column, under the result, to balance the two columns
             show_saved(example_row, pipe, result)
     with col_scores, st.container(key="card_scores"):

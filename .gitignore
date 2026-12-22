@@ -19,5 +19,4 @@ models/
 .env
 .streamlit/secrets.toml
 
-
 # NOTE: results/ is tracked on purpose: reported numbers live there.
