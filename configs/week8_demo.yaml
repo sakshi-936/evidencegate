@@ -1,0 +1,12 @@
+experiment_name: week8_demo
+seed: 42
+
+# The demo is not an experiment: it writes nothing to results/ and changes no number.
+# Every model setting (retrieval, M0 prompt, NLI model, M3 prompt + retry + fallback,
+# M4 features, C, inner folds, over-refusal target) comes from the frozen week-6 config,
+# so the demo runs exactly the system that was evaluated.
+base_config: configs/week6_test.yaml
+
+examples:                    # drawn at random (seeded) from the VALIDATION scores CSV, never test
+  n_per_group: 3             # 3 answerable + 3 unanswerable
+  seed: 42

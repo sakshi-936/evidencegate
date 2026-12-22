@@ -25,7 +25,8 @@ import pandas as pd
 from tqdm import tqdm
 
 from evidencegate.config import load_config
-from evidencegate.gate.self_check import SelfCheckGate, apply_fallback, self_check_fingerprint
+from evidencegate.gate.self_check import apply_fallback, self_check_fingerprint
+from evidencegate.gate.self_check import make_self_check_gate as make_gate
 from evidencegate.generate import append_record, check_or_write_fingerprint, load_done
 from evidencegate.m0 import load_m0, passages_by_id
 from evidencegate.protocol import guard_split, stage_path
@@ -44,18 +45,6 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--allow-test-split", action="store_true",
                         help="Required to score the test split (protocol must be committed)")
     return parser.parse_args()
-
-
-def make_gate(sc_cfg: dict[str, Any], mode: str, top_logprobs: int | None = None, client: Any = None) -> SelfCheckGate:
-    """Build the gate for one mode from the config (options + that mode's num_predict and prompt)."""
-    if client is None:
-        import ollama
-
-        client = ollama
-    mode_cfg = sc_cfg["modes"][mode]
-    options = {**sc_cfg["options"], "num_predict": mode_cfg["num_predict"], "num_thread": sc_cfg["num_thread"]}
-    return SelfCheckGate(client, sc_cfg["model"], options, mode_cfg["prompt_template"], mode,
-                         top_logprobs or sc_cfg.get("top_logprobs", 10))
 
 
 def retry_unusable(df: pd.DataFrame, texts: list[list[str]], done: dict[str, dict[str, Any]],

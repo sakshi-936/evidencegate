@@ -689,4 +689,24 @@ before testing is what makes the final numbers trustworthy.
 &#x20;   of Yes or No.
 
 
+## Week 8: Demo app
+
+What I built: a small Streamlit web page where you type a question and see every step of the system.
+
+How the demo works, in order:
+1. Retrieve: MiniLM turns the question into numbers, and FAISS finds the 5 closest Wikipedia passages.
+2. M0: llama3.2:3b answers using only those passages.
+3. Score the evidence: M1 (top-1 retrieval similarity), M2 (NLI: do the passages support the answer?), M3 (the LLM's own P(Yes) that the passages are enough).
+4. M4: my logistic regression combines M1, M2 and M3 into one score. If the score is below the threshold (0.299), the app says "I don't know" instead of M0's answer.
+
+Important: M4 and its threshold are frozen from the validation split in Week 6. The demo changes nothing and is not part of any reported result.
+
+Example where the gate helps: "What position was Walter Camp on Harvard's football team?" M0 said "former", but the passage says Camp was captain of Yale. M3 was low (0.079), M4 = 0.221 < 0.299, so the app said "I don't know".
+
+Example where the gate fails: "What percentage of monks and priests died from the Black Death?" M0 said "At least 60%", a number taken from a nearby sentence about Hamburg and Bremen. M4 = 0.431 let it through. This is the H-distractor error type from Week 7.
+
+What I learned:
+- Live scores can differ very slightly from saved ones (0.221 vs 0.218 for Walter Camp) because llama on a CPU is not perfectly deterministic. The decision stayed the same.
+- A demo is useful for explaining the project, but the real evidence is the pre-registered test results.
+
 

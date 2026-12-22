@@ -4,7 +4,10 @@
 
 A retrieval-augmented QA system answers questions from documents it retrieves. When those documents do not contain the answer, language models often answer anyway. EvidenceGate adds a gate between retrieval and generation that checks whether the retrieved passages are enough, and makes the system say "I don't know" when they are not.
 
-> Status: in progress. Project planned in November 2026; implementation started and code was first pushed to GitHub in December 2026.
+**Summary.** On 600 held-out test questions, run once with every choice frozen on validation, the learned gate M4 cut hallucination (answering when the evidence is missing) from 54.9% to 41.0%: a difference of −13.9 points, paired 95% CI [−17.9, −10.2]. The cost: over-refusal of answerable questions rose from 1.8% to 10.5% (+8.7 points, CI [+5.4, +12.3]). A lightweight sufficiency check helps, but it is not free, and the model still answers 41% of the questions it should refuse.
+
+> Status: complete. Planned in November 2026; implemented, evaluated and written up in December 2026.
+
 ## Research question
 
 Can a lightweight evidence-sufficiency check, run before the model answers, reduce confident wrong answers when the evidence is missing, without making the system refuse questions it could have answered?
@@ -12,7 +15,7 @@ Can a lightweight evidence-sufficiency check, run before the model answers, redu
 ## Pipeline
 
 1. **Retrieve:** questions and passages are embedded with `all-MiniLM-L6-v2`; FAISS returns the top 5 passages.
-2. **Gate:** a sufficiency score decides whether the evidence is enough. If the score is below a threshold, the answer is replaced by "I don't know". M1 to M4 are evaluated; M5 is in progress.
+2. **Gate:** a sufficiency score decides whether the evidence is enough. If the score is below a threshold, the answer is replaced by "I don't know". M0 to M4 were evaluated (M5 was not built; see Future work).
 3. **Answer or abstain:** a local `llama3.2:3b` model (via Ollama) answers from the passages, or the system replies "I don't know".
 
 ## Data
@@ -93,6 +96,39 @@ Observations (preliminary):
 - Most sampled hallucinations are SQuAD 2.0 adversarial rewrites (negations, antonyms, swapped entities) where the passage is on-topic, so retrieval and NLI scores stay high.
 - Half the sampled wrong answers are arguably correct (extra words, a full sentence, a spelling variant), so EM understates M0's accuracy.
 - In one over-refusal the self-check replied with text instead of Yes or No, which forced M3 to 0.
+
+## Demo
+
+A small Streamlit app runs one question through the whole pipeline: it retrieves the top 5 passages, gets M0's answer from `llama3.2:3b`, computes the M1, M2 and M3 scores, and applies M4 to decide between the answer and "I don't know". It shows the passages, all four scores, the frozen thresholds and the final output. You can pick from six example questions, drawn at random (seed 42) from the **validation** split (3 answerable, 3 unanswerable), or type your own.
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app\streamlit_app.py   # needs Ollama running with llama3.2:3b
+```
+
+![EvidenceGate demo: one validation question, its passages, the four gate scores and the M4 decision](docs/images/demo.png)
+
+*One illustrative validation question, not a representative one.*
+
+- **Nothing is tuned.** All settings come from the frozen [`configs/week6_test.yaml`](configs/week6_test.yaml). On start-up, M4 is refitted on the validation scores with the same code as the test run, and the app refuses to start unless the weights and threshold equal `results/week6_val_m4_weights.csv` and `results/week6_val_frozen_thresholds.csv`.
+- For the example questions, the app also shows the scores saved in the validation run next to the live ones.
+- Answers from the demo are not part of any reported result, and the app writes nothing to `results/`.
+- If Ollama is not running, the app still shows the passages and M1, and says how to start Ollama.
+
+## Limitations
+
+- **Small local model.** M0 and the M3 self-check both use `llama3.2:3b` on a CPU laptop. Larger models may hallucinate less, or judge sufficiency better, so the size of the gain may not transfer.
+- **SQuAD 2.0 only.** Wikipedia paragraphs, short extractive answers and adversarially written unanswerable questions. Other domains, longer answers or naturally occurring unanswerable questions may behave differently.
+- **Single annotator for the error analysis.** The week-7 labels were mine; for rows 2-50 an LLM suggested the category and I reviewed and accepted each suggestion. There was no second annotator and no agreement measure.
+- **The confidence intervals cover test sampling only.** Thresholds and M4 weights were fixed on validation, so their own uncertainty is not in the intervals.
+- **Over-refusal budget.** M4's test over-refusal (10.5%) is slightly above the 10% target set on validation. Exact match also understates accuracy, because correct answers phrased differently score 0.
+
+## Future work
+
+- **A negation-aware feature.** Negation or antonym swaps were the most common category among the sampled hallucinations (52%). A feature that checks whether the question's polarity matches the passage could target them.
+- **Bigger or different models** for answering and for the self-check, to see whether the gain from the gate shrinks or grows.
+- **Other datasets,** e.g. Natural Questions or multi-hop QA, where missing evidence arises more naturally.
+- **M5: re-retrieve, then gate.** When the gate fires, retrieve again (more passages or a rewritten query) before giving up.
+- **More stable thresholds.** M3's threshold moved between validation halves, and M4 overshot its budget on test. Calibrating the gate score, or choosing the threshold with a safety margin, could help.
 
 ## Development results (validation split)
 
@@ -224,7 +260,7 @@ Learned weights of M4 (standardised: change in log-odds of "sufficient" per one 
 | M2 | NLI entailment check (`cross-encoder/nli-deberta-v3-xsmall`) | Done (week 3) |
 | M3 | LLM self-check (`llama3.2:3b`, P(Yes) from token log-probabilities) | Done (week 4) |
 | M4 | Learned gate: logistic regression on the M1-M3 scores (an 8-feature variant, M4-full, was an ablation) | Done (week 5); test done (week 6) |
-| M5 | Re-retrieve, then gate | Planned |
+| M5 | Re-retrieve, then gate | Not built (see Future work) |
 
 ## Run it (Windows)
 
@@ -270,6 +306,9 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe scripts\make_error_sheet.py --config configs\week7_error_analysis.yaml         # labelling sheet; refuses to overwrite
 .\.venv\Scripts\python.exe scripts\summarize_error_labels.py --config configs\week7_error_analysis.yaml   # counts the labels
 
+# Week 8: demo app (requires Ollama with llama3.2:3b; changes no results)
+.\.venv\Scripts\python.exe -m streamlit run app\streamlit_app.py
+
 # Tests
 .\.venv\Scripts\python.exe -m pytest -q
 ```
@@ -281,10 +320,11 @@ Every reported number is written to `results/` by a script, and every experiment
 ```
 configs/            one YAML file per experiment
 scripts/            download, index, generation, gate and scoring scripts
-src/evidencegate/   retrieval, generation, gates (M1 to M4), sampling, splits and evaluation code
-tests/              pytest tests (179 passing)
+src/evidencegate/   retrieval, generation, gates (M1 to M4), sampling, splits, evaluation and demo pipeline code
+app/                streamlit_app.py: the demo (display only)
+tests/              pytest tests (198 passing)
 results/            CSV results and plots written by the scripts
-docs/               test_protocol.md: the pre-registered final-evaluation protocol
+docs/               test_protocol.md (the pre-registered final-evaluation protocol); images/demo.png (demo screenshot)
 ```
 
 ## Related work

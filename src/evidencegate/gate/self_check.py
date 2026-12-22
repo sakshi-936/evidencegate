@@ -106,6 +106,22 @@ class SelfCheckGate:
         return math.nan if result["score"] is None else float(result["score"])
 
 
+def make_self_check_gate(sc_cfg: dict[str, Any], mode: str, top_logprobs: int | None = None,
+                         client: Any = None) -> SelfCheckGate:
+    """Build the gate for one mode from the self_check config (options + that mode's num_predict and prompt).
+
+    `client` is injectable for tests; defaults to the ollama package.
+    """
+    if client is None:
+        import ollama
+
+        client = ollama
+    mode_cfg = sc_cfg["modes"][mode]
+    options = {**sc_cfg["options"], "num_predict": mode_cfg["num_predict"], "num_thread": sc_cfg["num_thread"]}
+    return SelfCheckGate(client, sc_cfg["model"], options, mode_cfg["prompt_template"], mode,
+                         top_logprobs or sc_cfg.get("top_logprobs", 10))
+
+
 def apply_fallback(done: Mapping[str, Mapping[str, Any]], ids: Sequence[str],
                    fallback: float) -> tuple[dict[str, dict[str, Any]], list[str]]:
     """Give every still-unusable reply the pre-registered fallback score; return new records and their ids.
